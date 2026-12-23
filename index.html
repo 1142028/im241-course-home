@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>IM241 課程首頁改版</title>
+<meta name="claude:search" content="A redesigned course home page for a university digital marketing course, built as a student proposal. It opens on this week's tasks and upcoming deadlines with countdowns, then a table of where each assignment is submitted, an 18-week schedule with filters, grading rules and key links. Looks like a clean planning-office timetable with brick-red accents. Also known as a course website, class schedule or syllabus page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#221f1c);--ink:light-dark(#141210,#eee8e1);--mute:light-dark(#5d5750,#a79f96);--rule:light-dark(#cfc9c1,#3a3530);--brick:light-dark(#c8371e,#ec6a4e);--brick-soft:light-dark(#f6ddd6,#3b231d);--ok:light-dark(#2f5f4f,#8cc5b0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+h1,h2,h3{margin:0;line-height:1.1}
+p{margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.note{background:var(--ink);color:var(--bg);font-size:14px;padding:8px max(5vw,16px)}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:10px max(5vw,16px)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.top b{font-weight:800;margin-inline-end:auto}
+.top nav{display:flex;gap:4px;overflow-x:auto}
+.top nav a{flex:none;text-decoration:none;padding:10px 10px;border-radius:6px;font-size:15px}
+.top nav a:hover{background:var(--panel)}
+</style>
+<p class="note">學生改版提案，非官方頁面。內容整理自課程網站、Portal、Padlet 與 Teams（2026/12/23）。各處說法不一致的地方標成「待確認」。日期與期限以 Portal 課綱和老師公告為準。</p>
+<header class="top"><div class="wrap">
+  <b>IM241 數位行銷實務</b>
+  <nav aria-label="頁內導覽"><a href="#now">本週</a><a href="#where">交件地點</a><a href="#weeks">週次表</a><a href="#rules">規則與評分</a><a href="#links">連結</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--bg)}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;letter-spacing:-.01em}
+.hero .sub{color:var(--mute);margin-top:10px;max-width:62ch}
+.src{color:var(--mute);font-size:13px;margin-top:6px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:15px}
+.facts span{white-space:nowrap}
+@media(max-width:600px){.facts span{white-space:normal}html{scroll-padding-top:120px}}
+.facts b{font-weight:700}
+.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;margin-top:28px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:clamp(18px,2.4vw,28px)}
+.wk{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.wk .n{font-size:clamp(56px,9vw,96px);font-weight:800;line-height:.9;color:var(--brick)}
+.wk h2{font-size:clamp(22px,2.6vw,30px)}
+.wk .d{color:var(--mute);width:100%}
+.todo{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.todo li{border-top:1px solid var(--rule);padding-top:10px}
+.todo small{display:block;color:var(--mute);font-size:14px}
+.dl h2{font-size:20px;margin-bottom:12px}
+.dl ol{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.dl li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--rule)}
+.dl .left{font-weight:800;font-size:22px;line-height:1;color:var(--brick)}
+.dl .left small{display:block;font-size:13px;font-weight:500;color:var(--mute);margin-top:4px}
+.dl .past .left{color:var(--mute)}
+.dl small.w{color:var(--mute);font-size:14px;display:block}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:99px;background:var(--brick-soft);color:var(--brick);margin-inline-start:6px;white-space:nowrap}
+</style>
+<section class="band hero" id="now"><div class="wrap">
+  <h1>數位行銷實務 IM241</h1>
+  <p class="sub">Digital Marketing in Practice。打開就看得到這週要做什麼、什麼時候截止、交到哪裡。</p>
+  <p class="src" id="src">內容來源：內建資料</p>
+  <div class="facts">
+    <span><b>上課</b> 週三 14:10–17:00</span><span><b>教室</b> 1109</span><span><b>學期</b> 115 學年第 1 學期（1151）</span><span><b>學分</b> 3</span><span><b>老師研究室</b> 1416，週五 13:00–17:00（需預約）</span>
+  </div>
+  <div class="grid">
+    <article class="card" aria-live="polite">
+      <div class="wk"><span class="n" id="wkNum"></span><h2 id="wkTitle"></h2><p class="d" id="wkDate"></p></div>
+      <ul class="todo" id="wkTodo"></ul>
+    </article>
+    <aside class="card dl">
+      <h2>期限總覽</h2>
+      <ol id="deadlines"></ol>
+    </aside>
+  </div>
+</div></section>
+
+<style>
+.where{background:var(--panel);border-block:1px solid var(--rule)}
+.where h2,.weeks h2,.rules h2,.links h2{font-size:clamp(26px,3vw,36px);font-weight:800}
+.lead{color:var(--mute);margin-top:8px;max-width:70ch}
+table{border-collapse:collapse;width:100%;margin-top:18px}
+th,td{text-align:start;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--rule)}
+th{font-size:14px;color:var(--mute);font-weight:500}
+td:first-child{font-weight:700}
+</style>
+<section class="band where" id="where"><div class="wrap">
+  <h2>交件地點一覽</h2>
+  <p class="lead">一樣東西只交一個地方。下表把目前規定的位置整理在一起；老師 10/23 在 Teams 也提醒過「Please submit to a fix place」。</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>要交的東西</th><th>交到哪裡</th><th>期限</th><th>備註</th></tr></thead><tbody id="whereRows"></tbody></table></div>
+</div></section>
+
+<style>
+.weeks{background:var(--bg)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.filters button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{margin-top:18px;display:grid;gap:10px}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) minmax(0,22em);gap:18px;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px 18px}
+@media(max-width:760px){.row{grid-template-columns:5.5em minmax(0,1fr)}.row .res{grid-column:2}}
+.row .no{font-weight:800;font-size:26px;line-height:1}
+.row .no small{display:block;font-size:14px;font-weight:500;color:var(--mute);margin-top:6px}
+.row h3{font-size:18px}
+.row .en{color:var(--mute);font-size:14px}
+.row ul{margin:8px 0 0;padding-inline-start:1.1em}
+.row .due{margin-top:8px}
+.row .due b{color:var(--brick)}
+.row .warn{margin-top:8px;font-size:15px;border-inline-start:3px solid var(--brick);padding-inline-start:10px}
+.row .res{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-size:15px;font-weight:500;text-decoration:none}
+.btn:hover{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn.ph{background:transparent;color:var(--mute);border:1px dashed var(--rule);cursor:default}
+.btn.ph small{font-size:12px;border:1px solid var(--rule);border-radius:99px;padding:0 6px}
+.row.now{border-color:var(--brick);box-shadow:0 0 0 2px var(--brick) inset}
+.row.past .no{color:var(--mute)}
+.row.fold{grid-template-columns:7.5em minmax(0,1fr) auto;align-items:center;padding:10px 18px}
+.row.fold .no{font-size:20px}.row.fold .no small{display:inline;margin:0 0 0 8px}
+.row.fold .en{display:none}
+.row .open{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+@media(max-width:760px){.row.fold{grid-template-columns:5.5em minmax(0,1fr)}.row.fold .open{grid-column:2;justify-self:start}}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.search{flex:1 1 280px;display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--mute)}
+.search input{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--rule);background:var(--panel);color:var(--ink)}
+#foldBtn{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer;align-self:flex-end}
+#foldBtn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.count{margin-top:10px;font-size:14px;color:var(--mute)}
+.phnote{margin-top:10px;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.phnote .btn{min-height:32px;font-size:13px;pointer-events:none}
+.row .close{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer;margin-top:10px}
+.empty{color:var(--mute);padding:16px 0}
+</style>
+<section class="band weeks" id="weeks"><div class="wrap">
+  <h2>18 週週次表</h2>
+  <p class="lead">日期取自 Portal 官方課綱（每週三），主題以投影片頁為準。這週會自動標紅框。每週的教材都做成按鈕。</p>
+  <p class="phnote"><span class="btn ph" aria-hidden="true">範例<small>待補</small></span>虛線「待補」按鈕是還沒搬過來的連結，不是沒有教材；教材請先到<a href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">原課程網站</a>找。</p>
+  <div class="filters" role="group" aria-label="篩選週次">
+    <button id="fAll" data-f="all" aria-pressed="true">全部</button>
+    <button id="fDue" data-f="due" aria-pressed="false">有要交的週</button>
+    <button id="fNext" data-f="next" aria-pressed="false">從本週開始</button>
+    <button id="fWarn" data-f="warn" aria-pressed="false">待確認</button>
+  </div>
+  <div class="tools">
+    <label class="search"><span>搜尋週次</span><input id="q" type="search" placeholder="輸入關鍵字，例如 SEO、Padlet、小考" autocomplete="off"></label>
+    <button id="foldBtn" type="button" aria-pressed="false">展開過去週次</button>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="list" id="weekList"></div>
+</div></section>
+
+<style>
+.rules{background:var(--ink);color:var(--bg)}
+.rules .lead{color:inherit;opacity:.8}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:22px}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}}
+.bar{display:flex;min-height:56px;border-radius:8px;overflow:hidden;font-weight:700}
+.bar div{display:flex;align-items:center;padding:8px 14px}
+.bar div:first-child{background:var(--brick);color:#fff}
+.bar div:last-child{background:var(--bg);color:var(--ink)}
+.rules ul{margin:0;padding-inline-start:1.1em;display:grid;gap:10px}
+.rules h3{font-size:18px;margin:0 0 12px}
+.small{font-size:14px;opacity:.8;margin-top:10px}
+</style>
+<section class="band rules" id="rules"><div class="wrap">
+  <h2>規則與評分</h2>
+  <p class="lead">來自課程網站課綱與 Portal 課綱。兩份寫法不同，但沒有互相矛盾。</p>
+  <div class="split">
+    <div>
+      <h3>學期成績</h3>
+      <div class="bar"><div style="width:50%">50% 小考、作業、討論與參與</div><div style="width:50%">50% 小組報告與簡報</div></div>
+      <p class="small">Portal 的寫法是「作業成績 50%、平時成績 50%，期中考與期末考 0%」。</p>
+      <h3 style="margin-top:22px">加分</h3>
+      <ul><li>參加競賽 +5，得獎再 +5（一般為 5–15 分）</li><li>填期末課程問卷 +2</li></ul>
+    </div>
+    <div>
+      <h3>一定要知道的規定</h3>
+      <ul>
+        <li>小考在上課時隨時出，遲到或缺席就沒有那次分數，不能補考。</li>
+        <li>考題至少九成出自教材（每週的 Overview 與投影片）。</li>
+        <li>出席率要達 80%，所有成績才算數。</li>
+        <li>成績有問題，要在拿到成績後一小時內提出。</li>
+        <li>期末報告用 Word 撰寫；簡報為討論形式。</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.links{background:var(--bg)}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px;margin-top:18px}
+.lgrid a{display:block;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px;text-decoration:none;min-height:44px}
+.lgrid a:hover{border-color:var(--brick)}
+.lgrid b{display:block;font-size:17px}
+.lgrid span{color:var(--mute);font-size:14px}
+.foot{border-top:1px solid var(--rule);margin-top:36px;padding-top:20px;color:var(--mute);font-size:14px;display:grid;gap:6px}
+</style>
+<section class="band links" id="links"><div class="wrap">
+  <h2>常用連結</h2>
+  <div class="lgrid" id="linkGrid"></div>
+  <h3 style="font-size:20px;margin-top:32px">每週重點整理（INFOGRAPHIC）</h3>
+  <p class="lead">小考範圍。原圖放在課程網站，點開會在新分頁顯示。</p>
+  <div class="lgrid" id="infoGrid"></div>
+  <div class="foot">
+    <p>往年資料（2018–2025 的專題說明、範本與舊教材）不放在這一頁，需要時到原課程網站的 Group project 頁查看。</p>
+    <p>怎麼更新：週次、交件地點、期限都放在一份 Google 試算表，一週一列。在格子裡改字、貼網址，重新整理網頁就會更新，不用碰程式碼。按鈕網址留空，就會顯示成「待補」按鈕。</p>
+  </div>
+</div></section>
+
+<script>
+{
+/* ===== 內容來源設定 =====
+   在 Google 試算表選「檔案 → 共用 → 發布到網路」，每個工作表選「逗號分隔值（.csv）」，
+   把三個網址貼進下面。留空就使用下方 COURSE 的內建資料。 */
+const SHEETS = {
+  weeks: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQGgiXbQy8-ckhuHfS-HFs8ToVPviisja_gLjjWAm9SLGJNJrVjMmWeeZJBhrEvZUvSGP6KHbylm7lB/pub?single=true&output=csv&gid=0',             // 工作表「週次」
+  where: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQGgiXbQy8-ckhuHfS-HFs8ToVPviisja_gLjjWAm9SLGJNJrVjMmWeeZJBhrEvZUvSGP6KHbylm7lB/pub?single=true&output=csv&gid=614372399',     // 工作表「交件地點」
+  deadlines: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQGgiXbQy8-ckhuHfS-HFs8ToVPviisja_gLjjWAm9SLGJNJrVjMmWeeZJBhrEvZUvSGP6KHbylm7lB/pub?single=true&output=csv&gid=514330681'  // 工作表「期限」
+};
+/* ===== COURSE：內建資料（沒有設定試算表時使用） ===== */
+const SITE = 'http://celesteng.mis.yzu.edu.tw/im241/';
+const IMG = SITE + '2027%20AI%20image/IM241/';
+const L = {
+  padlet: 'https://padlet.com/celestespng/2026-im241-competition-notice-s023epvy986sv03t6sdn',
+  doc: 'https://docs.google.com/document/d/1BpmOsBBllma9OjOQnP8wJVYriSE2KkvRgFbStHVdUkc/edit',
+  portal: 'https://portalx.yzu.edu.tw/PortalSocialVB/',
+  teams: 'https://teams.microsoft.com/',
+  comp: 'https://dm.takming.edu.tw/p/406-1018-16251,r11.php',
+  canvas: 'https://share.gemini.google/ZuwndqCG3tZR'
+};
+const I = {
+  dm: IMG + '1%20Digital%20Marketing%20%E6%95%B8%E4%BD%8D%E8%A1%8C%E9%8A%B7%E5%AF%A6%E6%88%B0%E5%85%A8%E6%94%BB%E7%95%A5.png',
+  journey: IMG + '2n3%20Funnel%20n%20Cus%20Journey%20%E5%AE%A2%E6%88%B6%E6%97%85%E7%A8%8B%E8%88%87%E8%A1%8C%E9%8A%B7%E7%AD%96%E7%95%A5%E7%9F%A9%E9%99%A3.png',
+  persona: IMG + 'IM241%20Project%20Niche%20to%20Persona%20Bil.jpeg',
+  strategy: IMG + 'Competition%20PROJ%20Strategic_Market_Development_Guide.png',
+  content: IMG + '4.%20Content%20Marketing%20%E5%85%A7%E5%AE%B9%E8%A1%8C%E9%8A%B7%E7%AD%96%E7%95%A5%E6%8C%87%E5%8D%97.png',
+  site: IMG + '5%20Online%20Stores%20%E5%BB%BA%E7%AB%8B%E5%B0%88%E6%A5%AD%E7%B6%B2%E7%AB%99%E6%8C%87%E5%8D%97.png',
+  shop: IMG + '5%20Online%20Stores%20Req%20%E7%B6%B2%E8%B7%AF%E9%96%8B%E5%BA%97%E8%88%87%E8%87%AA%E6%9E%B6%E7%B6%B2%E7%AB%99%E5%85%A8%E6%94%BB%E7%95%A5.png',
+  seo: IMG + '6%20SEO%20%E6%90%9C%E5%B0%8B%E5%BC%95%E6%93%8E%E8%A1%8C%E9%8A%B7%E8%88%87%E5%84%AA%E5%8C%96%E6%94%BB%E7%95%A5.png',
+  geo: IMG + '7%20SEO%20GEO%20AEO%20%E6%90%9C%E5%B0%8B%E5%BC%95%E6%93%8E%E6%9C%80%E4%BD%B3%E5%8C%96%E6%BC%94%E9%80%B2%E6%8C%87%E5%8D%97.png'
+};
+// 每週按鈕：['按鈕文字', '網址']；網址留空 '' 會顯示成「待補」按鈕，之後填進網址即可
+const COURSE = {
+  start: [2026, 9, 9],           // 第 1 週上課日（週三）
+  links: [
+    {t: '原課程網站（投影片頁）', d: '所有講義與工具連結', u: SITE + 'slides.htm'},
+    {t: 'Padlet：2026 IM241 Competition Notice', d: '每週小組作業；密碼見 Teams 9/9 公告', u: 'https://padlet.com/celestespng/2026-im241-competition-notice-s023epvy986sv03t6sdn'},
+    {t: 'Web APP、e-Shop、影片繳交文件', d: 'Google 文件，每組填一列', u: 'https://docs.google.com/document/d/1BpmOsBBllma9OjOQnP8wJVYriSE2KkvRgFbStHVdUkc/edit'},
+    {t: 'YZU Portal', d: '心得報告上傳、官方課綱、教材區', u: 'https://portalx.yzu.edu.tw/PortalSocialVB/'},
+    {t: 'Microsoft Teams', d: '團隊：Teams-(1151-IM241-C)數位行銷實務', u: 'https://teams.microsoft.com/'},
+    {t: 'AI 助教（Gemini Notebook）', d: '用課程內容問答、自學', u: 'https://notebook.google.com/notebook/10d27c4c-a45b-43fc-a74e-91a117926053/preview'},
+    {t: '各組進度表', d: 'Group performance', u: 'https://docs.google.com/spreadsheets/d/188t47MRXfNhWpNKuKZUHLInQM8BcQs1S_wyhqg4ITLg/edit'},
+    {t: '跨文化便利商店創新設計競賽', d: '競賽簡章與企劃書範例', u: 'https://dm.takming.edu.tw/p/406-1018-16251,r11.php'},
+    {t: 'Group project 說明（含往年資料）', d: '期末報告與簡報規定', u: SITE + '2026%20IM241%20project%20description.htm'}
+  ],
+  info: [
+    {t: '數位行銷實戰全攻略', w: '第 2 週', u: IMG + '1%20Digital%20Marketing%20%E6%95%B8%E4%BD%8D%E8%A1%8C%E9%8A%B7%E5%AF%A6%E6%88%B0%E5%85%A8%E6%94%BB%E7%95%A5.png'},
+    {t: '客戶旅程與行銷策略矩陣', w: '第 4 週', u: IMG + '2n3%20Funnel%20n%20Cus%20Journey%20%E5%AE%A2%E6%88%B6%E6%97%85%E7%A8%8B%E8%88%87%E8%A1%8C%E9%8A%B7%E7%AD%96%E7%95%A5%E7%9F%A9%E9%99%A3.png'},
+    {t: '從利基市場到 Persona', w: '第 4 週', u: IMG + 'IM241%20Project%20Niche%20to%20Persona%20Bil.jpeg'},
+    {t: 'Strategic Market Development Guide', w: '第 4 週', u: IMG + 'Competition%20PROJ%20Strategic_Market_Development_Guide.png'},
+    {t: '內容行銷策略指南', w: '第 6–7 週', u: IMG + '4.%20Content%20Marketing%20%E5%85%A7%E5%AE%B9%E8%A1%8C%E9%8A%B7%E7%AD%96%E7%95%A5%E6%8C%87%E5%8D%97.png'},
+    {t: '建立專業網站指南', w: '第 14 週', u: IMG + '5%20Online%20Stores%20%E5%BB%BA%E7%AB%8B%E5%B0%88%E6%A5%AD%E7%B6%B2%E7%AB%99%E6%8C%87%E5%8D%97.png'},
+    {t: '網路開店與自架網站全攻略', w: '第 14 週', u: IMG + '5%20Online%20Stores%20Req%20%E7%B6%B2%E8%B7%AF%E9%96%8B%E5%BA%97%E8%88%87%E8%87%AA%E6%9E%B6%E7%B6%B2%E7%AB%99%E5%85%A8%E6%94%BB%E7%95%A5.png'},
+    {t: '搜尋引擎行銷與優化攻略', w: '第 14 週', u: IMG + '6%20SEO%20%E6%90%9C%E5%B0%8B%E5%BC%95%E6%93%8E%E8%A1%8C%E9%8A%B7%E8%88%87%E5%84%AA%E5%8C%96%E6%94%BB%E7%95%A5.png'},
+    {t: '搜尋引擎最佳化演進指南（SEO、GEO、AEO）', w: '第 14 週', u: IMG + '7%20SEO%20GEO%20AEO%20%E6%90%9C%E5%B0%8B%E5%BC%95%E6%93%8E%E6%9C%80%E4%BD%B3%E5%8C%96%E6%BC%94%E9%80%B2%E6%8C%87%E5%8D%97.png'}
+  ],
+  // where：交件地點一覽
+  where: [
+    ['心得報告（四題，每題 100 字內）', 'Portal 上傳＋紙本交到教室', '2026/12/23 17:00', '兩邊都要交'],
+    ['期末報告初稿', '課堂上給老師檢查', '2026/12/23 上課', '內容：全家報告＋Padlet 所有作業'],
+    ['Web APP、e-Shop、品牌故事影片連結', 'Google 文件（每組一列）', '第 16 週', '投影片頁也寫要貼 Padlet，但 Padlet 沒有對應欄位，待確認'],
+    ['每週小組作業', 'Padlet 各組欄位', '各週上課前', '老師的週次說明在第一欄'],
+    ['期末報告正式版', '待確認', '第 18 週（2027/1/6）', '只有 Portal 課綱寫第 18 週交，課程網站沒寫'],
+    ['自學報告（參與度被評為 LOW 者）', '第 18 週當面交', '2027/1/6', '名單尚未公布，有問題 12/23 前問老師']
+  ],
+  // weeks：w 週次（跨週寫 [起,迄]）、t 主題、en 英文、todo 要交、res 教材、warn 待確認
+  weeks: [
+    {w: [1], t: '課程介紹、競賽說明', en: 'Introduction to the Course; Competition guidelines', todo: ['分組並建立團隊名單（Padlet Assignment 1）'], res: [['課程簡介', ''], ['競賽說明', L.comp], ['分組（Padlet）', L.padlet]]},
+    {w: [2], t: '數位行銷概論', en: 'Digital Marketing', todo: ['問題探索與門市觀察：完成第一、二章（Padlet）', '至少 10 份訪談或 30 份問卷'], res: [['講義', ''], ['重點整理', I.dm], ['作業（Padlet）', L.padlet]]},
+    {w: [3], t: '品牌概念', en: 'Brand Concepts', todo: ['訪談與問卷結果、STP、Persona、現在與未來的顧客旅程（Padlet）'], res: [['講義', ''], ['影片（中）', ''], ['影片（英）', ''], ['作業（Padlet）', L.padlet]]},
+    {w: [4], t: '行銷漏斗與顧客旅程、策略與規劃', en: 'Marketing Funnel & Customer Journey; Strategy and Plan', todo: ['解決方案與價值主張（Padlet）'], res: [['講義', ''], ['重點整理：顧客旅程', I.journey], ['重點整理：Persona', I.persona], ['重點整理：市場策略', I.strategy], ['作業（Padlet）', L.padlet]]},
+    {w: [5], t: '實作：數位行銷與商業模式', en: 'Hands-on: Digital Marketing + Business Model', todo: ['數位行銷與商業模式（Padlet，可用 Business Model Canvas）'], res: [['商業模式畫布範例', ''], ['作業（Padlet）', L.padlet]]},
+    {w: [6], t: '內容行銷與 AI 工具', en: 'Content Marketing & GenAI', todo: [], res: [['講義', ''], ['重點整理', I.content], ['工具清單', '']]},
+    {w: [7], t: '內容行銷與 AI 工具（續）', en: 'Content Marketing & GenAI (cont.)', todo: [], res: [['講義', ''], ['重點整理', I.content], ['作業（Padlet）', L.padlet]], warn: '原課綱把第 6–7 週寫成同一單元，這週的細項未確認。'},
+    {w: [8], t: '期中：不考試、不上課，交期中報告', en: 'Mid-term: no exam, no class, submit report', todo: ['10/28 15:10 到 1109 交小組報告紙本（Teams 10/27 公告）'], res: [['報告範本', ''], ['Teams 公告', L.teams]], warn: '課程網站寫「不上課」，Teams 公告則要求上課時間到 1109 交紙本。'},
+    {w: [9], t: '品牌線上形象：網站與 App', en: 'Brand Online Presence – Website / APP', todo: ['課堂小考（Teams 10/27 公告）', 'Buyer persona、顧客旅程、內容創作（Padlet，第 9–10 週）'], res: [['講義', ''], ['作業（Padlet）', L.padlet]]},
+    {w: [10], t: '品牌線上形象：網站與 App（續）', en: 'Brand Online Presence – Website / APP (cont.)', todo: ['Buyer persona、顧客旅程、內容創作（Padlet，第 9–10 週）'], res: [['講義', ''], ['作業（Padlet）', L.padlet]], warn: 'Portal 課綱把第 10–11 週排為分組討論，課程網站課綱把第 10–11 週排為網路開店。'},
+    {w: [11], t: '品牌線上形象：網站與 App（續）', en: 'Brand Online Presence – Website / APP (cont.)', todo: ['列出所有創新概念（Padlet）'], res: [['講義', ''], ['作業（Padlet）', L.padlet]], warn: 'Portal 課綱把第 10–11 週排為分組討論，課程網站課綱把第 10–11 週排為網路開店。'},
+    {w: [12], t: '品牌線上形象：Vibe Coding', en: 'Brand Online Presence – Vibe Coding', todo: [], res: [['講義', ''], ['工具教學', '']], warn: '原課綱把第 9–13 週寫成同一單元，這週的細項未確認。'},
+    {w: [13], t: '品牌線上形象：Gemini Canvas 互動網站', en: 'Brand Online Presence – Gemini Canvas', todo: ['用 Gemini Canvas 做互動網站'], res: [['講義', ''], ['Gemini Canvas 範例', L.canvas], ['作業（Padlet）', L.padlet]]},
+    {w: [14], t: '網路商店；SEM、SEO、GEO', en: 'Online Shops; Search Engine Marketing, SEO, GEO', todo: [], res: [['講義', ''], ['重點整理：建站', I.site], ['重點整理：開店', I.shop], ['重點整理：SEO', I.seo], ['重點整理：GEO', I.geo]]},
+    {w: [15], t: '自主學習週（無實體課）', en: 'Self-revision & self-directed learning', todo: ['心得報告：學到什麼、最喜歡、最不喜歡、建議，每題 100 字內', '補完 Padlet 所有作業', '準備第 16 週小考'], res: [['上傳心得報告（Portal）', L.portal], ['作業（Padlet）', L.padlet]], due: '心得報告 12/23 17:00 前上傳 Portal，並交紙本'},
+    {w: [16], t: '小考、期末報告初稿檢查', en: 'Exam / Quiz; Preliminary Final Report checking', todo: ['課堂小考（範圍：各週 Overview 與投影片）', '期末報告初稿給老師檢查', 'Web APP、e-Shop、影片連結填進 Google 文件'], res: [['填 Web APP 連結', L.doc], ['報告封面與目錄範本', ''], ['作業（Padlet）', L.padlet]], warn: '課程網站課綱寫第 16 週「不考試、不上課」；投影片頁與 Portal 都寫要考試。'},
+    {w: [17], t: '網紅行銷、社群行銷', en: 'Influencer Marketing; Social Media Marketing', todo: [], res: [['講義：網紅行銷', ''], ['講義：社群行銷', ''], ['講義：行動行銷', '']], warn: '三份週次表寫的主題不同；投影片頁第 17 週的「SEO best practices」等三個檔案目前打不開。'},
+    {w: [18], t: '彈性學習週：不考試、不上課', en: 'Flexible learning week', todo: ['參與度被評為 LOW 的同學，當面交自學報告'], res: [['自學報告格式', ''], ['LOW 名單', '']], warn: 'Portal 課綱寫本週交期末報告，課程網站沒寫期末報告期限。'}
+  ],
+  deadlines: [
+    {at: [2026, 12, 23, 17, 0], t: '心得報告', w: 'Portal 上傳＋紙本'},
+    {at: [2026, 12, 23, 14, 10], t: '期末報告初稿檢查、課堂小考', w: '1109 教室'},
+    {at: [2027, 1, 6, 14, 10], t: '期末報告正式版（待確認）', w: '只有 Portal 課綱寫第 18 週'},
+    {at: [2027, 1, 6, 14, 10], t: '自學報告（LOW 名單）', w: '當面交，名單未公布'}
+  ]
+};
+/* ===== 以下是版面程式，不需要改 ===== */
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const DAY = 864e5;
+const start = new Date(COURSE.start[0], COURSE.start[1] - 1, COURSE.start[2]);
+const dateOf = n => new Date(start.getTime() + (n - 1) * 7 * DAY);
+const md = d => (d.getMonth() + 1) + '/' + d.getDate();
+const ymd = d => d.getFullYear() + '/' + (d.getMonth() + 1) + '/' + d.getDate();
+const now = new Date();
+const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+const cur = Math.floor((today - start) / DAY / 7) + 1;
+
+const span = w => w.length > 1 ? w[0] + '–' + w[1] : String(w[0]);
+const last = w => w[w.length - 1];
+const state = w => last(w) < cur ? 'past' : (w[0] <= cur && cur <= last(w) ? 'now' : 'next');
+
+/* 本週卡片 */
+const drawNow = () => {
+const wk = COURSE.weeks.find(x => state(x.w) === 'now');
+$('wkTodo').innerHTML = '';
+if (cur < 1) {
+  $('wkNum').textContent = '—'; $('wkTitle').textContent = '學期還沒開始'; $('wkDate').textContent = '第 1 週：' + ymd(start);
+} else if (cur > 18) {
+  $('wkNum').textContent = '—'; $('wkTitle').textContent = '本學期課程已結束'; $('wkDate').textContent = '最後一週：' + ymd(dateOf(18));
+} else if (wk) {
+  $('wkNum').textContent = cur;
+  $('wkTitle').textContent = wk.t;
+  $('wkDate').textContent = '第 ' + cur + ' 週 · ' + ymd(dateOf(cur)) + '（三）· ' + wk.en;
+  const items = wk.todo.map(t => '<li>' + esc(t) + '</li>');
+  if (wk.due) items.unshift('<li><b>' + esc(wk.due) + '</b></li>');
+  if (wk.warn) items.push('<li><small>待確認：' + esc(wk.warn) + '</small></li>');
+  $('wkTodo').innerHTML = items.join('') || '<li>這週沒有要交的作業。</li>';
+}
+};
+
+/* 期限倒數 */
+const fmtLeft = ms => {
+  if (ms <= 0) return ['已截止', ''];
+  if (ms < 36e5) return [Math.ceil(ms / 6e4) + ' 分鐘', '後截止'];
+  const h = Math.floor(ms / 36e5);
+  if (h < 48) return [h + ' 小時', '後截止'];
+  return [Math.ceil(ms / DAY) + ' 天', '後截止'];
+};
+const drawDeadlines = () => {
+  const t = Date.now();
+  const rows = COURSE.deadlines.map(d => ({...d, time: new Date(d.at[0], d.at[1] - 1, d.at[2], d.at[3], d.at[4])}))
+    .sort((a, b) => ((a.time <= t) - (b.time <= t)) || (a.time - b.time));
+  $('deadlines').innerHTML = rows.map(d => {
+    const [big, small] = fmtLeft(d.time - t);
+    const when = ymd(d.time) + ' ' + String(d.time.getHours()).padStart(2, '0') + ':' + String(d.time.getMinutes()).padStart(2, '0');
+    return '<li class="' + (d.time - t <= 0 ? 'past' : '') + '"><span class="left">' + esc(big) + '<small>' + esc(small) + '</small></span><span><b>' + esc(d.t) + '</b><small class="w">' + esc(when) + ' · ' + esc(d.w) + '</small></span></li>';
+  }).join('');
+};
+const tick = setInterval(drawDeadlines, 60000);
+
+/* 交件地點 */
+const drawWhere = () => $('whereRows').innerHTML = COURSE.where.map(r => '<tr>' + r.map(c => '<td>' + esc(c) + '</td>').join('') + '</tr>').join('');
+
+/* 週次表 */
+let filter = 'all', query = '', showPast = false;
+const opened = new Set(), closed = new Set();
+const hay = x => [x.t, x.en, x.due || '', x.warn || '', 'w' + span(x.w), ...x.todo, ...x.res.map(r => r[0])].join(' ').toLowerCase();
+const drawWeeks = () => {
+  const q = query.trim().toLowerCase();
+  const list = COURSE.weeks.filter(x =>
+    (filter === 'all' ||
+    (filter === 'due' && (x.todo.length || x.due)) ||
+    (filter === 'next' && last(x.w) >= cur) ||
+    (filter === 'warn' && x.warn)) && (!q || hay(x).includes(q)));
+  $('count').textContent = '顯示 ' + list.length + '／' + COURSE.weeks.length + ' 週' + (q ? '（搜尋「' + query.trim() + '」）' : '');
+  $('weekList').innerHTML = list.map(x => {
+    const s = state(x.w);
+    const d = x.w.length > 1 ? md(dateOf(x.w[0])) + '–' + md(dateOf(x.w[1])) : md(dateOf(x.w[0]));
+    const tag = s === 'now' ? '<span class="tag">本週</span>' : '';
+    const todo = x.todo.length ? '<ul>' + x.todo.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul>' : '';
+    const due = x.due ? '<p class="due"><b>期限</b>：' + esc(x.due) + '</p>' : '';
+    const warn = x.warn ? '<p class="warn">待確認：' + esc(x.warn) + '</p>' : '';
+    const res = x.res.map(([t, u]) => u
+      ? '<a class="btn" href="' + esc(u) + '" target="_blank" rel="noopener" aria-label="' + esc(t) + '（開新分頁）">' + esc(t) + '</a>'
+      : '<span class="btn ph" role="note" aria-label="' + esc(t) + '：連結待補，尚未放上" title="連結待補，尚未放上">' + esc(t) + '<small>待補</small></span>').join('');
+    const key = span(x.w);
+    const folded = s === 'past' && !q && (showPast ? closed.has(key) : !opened.has(key));
+    if (folded)
+      return '<article class="row past fold"><div class="no">W' + esc(key) + '<small>' + esc(d) + '</small></div>' +
+        '<div><h3>' + esc(x.t) + '</h3></div><button class="open" type="button" data-k="' + esc(key) + '" aria-label="展開第 ' + esc(key) + ' 週">展開</button></article>';
+    return '<article class="row ' + s + '"><div class="no">W' + esc(span(x.w)) + '<small>' + esc(d) + '</small></div>' +
+      '<div><h3>' + esc(x.t) + tag + '</h3><p class="en">' + esc(x.en) + '</p>' + todo + due + warn +
+      (s === 'past' && !q ? '<button class="close" type="button" data-k="' + esc(key) + '" aria-label="收合第 ' + esc(key) + ' 週">收合這週</button>' : '') + '</div>' +
+      '<div class="res">' + res + '</div></article>';
+  }).join('') || '<p class="empty">沒有符合的週次。</p>';
+  for (const b of document.querySelectorAll('.filters button')) b.setAttribute('aria-pressed', String(b.dataset.f === filter));
+  $('foldBtn').setAttribute('aria-pressed', String(showPast));
+  $('foldBtn').textContent = showPast ? '收合過去週次' : '展開過去週次';
+};
+for (const b of document.querySelectorAll('.filters button')) b.addEventListener('click', () => { filter = b.dataset.f; drawWeeks(); });
+$('q').addEventListener('input', e => { query = e.target.value; drawWeeks(); });
+$('foldBtn').addEventListener('click', () => { showPast = !showPast; opened.clear(); closed.clear(); drawWeeks(); });
+$('weekList').addEventListener('click', e => {
+  const o = e.target.closest('.open'), c = e.target.closest('.close');
+  if (o) { opened.add(o.dataset.k); closed.delete(o.dataset.k); drawWeeks(); }
+  if (c) { opened.delete(c.dataset.k); closed.add(c.dataset.k); drawWeeks(); }
+});
+
+/* 連結 */
+const drawLinks = () => {
+$('linkGrid').innerHTML = COURSE.links.map(l => '<a href="' + esc(l.u) + '" target="_blank" rel="noopener"><b>' + esc(l.t) + '</b><span>' + esc(l.d) + '</span></a>').join('');
+$('infoGrid').innerHTML = COURSE.info.map(l => '<a href="' + esc(l.u) + '" target="_blank" rel="noopener"><b>' + esc(l.t) + '</b><span>' + esc(l.w) + '</span></a>').join('');
+};
+
+const renderAll = () => { drawNow(); drawDeadlines(); drawWhere(); drawWeeks(); drawLinks(); };
+renderAll();
+
+/* 讀 Google 試算表（CSV） */
+const parseCSV = t => {
+  const rows = []; let row = [], f = '', q = false;
+  t = t.replace(/^\uFEFF/, '');
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+    else f += c;
+  }
+  if (f || row.length) { row.push(f); rows.push(row); }
+  return rows.map(r => r.map(x => x.trim()));
+};
+const fromSheet = {
+  weeks: rows => rows.slice(1).filter(r => r[0]).map(r => {
+    const a = +r[0], b = +r[1] || a, res = [];
+    for (let i = 7; i < r.length; i += 2) if (r[i]) res.push([r[i], r[i + 1] || '']);
+    return {w: b > a ? [a, b] : [a], t: r[2] || '', en: r[3] || '', todo: (r[4] || '').split('｜').map(x => x.trim()).filter(Boolean), due: r[5] || '', warn: r[6] || '', res};
+  }),
+  where: rows => rows.slice(1).filter(r => r[0]).map(r => [r[0], r[1] || '', r[2] || '', r[3] || '']),
+  deadlines: rows => rows.slice(1).filter(r => r[0]).map(r => {
+    const [y, m, d] = r[0].split(/[\/\-.]/).map(Number), [hh, mm] = (r[1] || '23:59').split(':').map(Number);
+    return {at: [y, m, d, hh || 0, mm || 0], t: r[2] || '', w: r[3] || ''};
+  }).filter(x => x.at[0] && x.at[1] && x.at[2])
+};
+const used = Object.entries(SHEETS).filter(([, u]) => u);
+if (used.length) {
+  $('src').textContent = '正在讀取 Google 試算表…';
+  Promise.all(used.map(async ([k, u]) => {
+    const r = await fetch(u, {cache: 'no-store'});
+    if (!r.ok) throw new Error(k);
+    const data = fromSheet[k](parseCSV(await r.text()));
+    if (!data.length) throw new Error(k);
+    return [k, data];
+  })).then(results => {
+    /* 三張都讀成功才一起換，避免畫面一半試算表、一半內建資料 */
+    for (const [k, data] of results) COURSE[k] = data;
+    renderAll();
+    $('src').textContent = '內容來源：Google 試算表（' + new Date().toLocaleString('zh-TW', {hour12: false}) + ' 讀取）';
+  }).catch(() => { $('src').textContent = '試算表讀取失敗，目前顯示內建資料。'; });
+}
+}
+</script>
+</body>
+</html>

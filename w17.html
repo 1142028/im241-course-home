@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>第 17 週中文重點（試做）｜IM241</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#221f1c);--ink:light-dark(#141210,#eee8e1);--mute:light-dark(#5d5750,#a79f96);--rule:light-dark(#cfc9c1,#3a3530);--brick:light-dark(#c8371e,#ec6a4e);--brick-soft:light-dark(#f6ddd6,#3b231d);--ok:light-dark(#2f5f4f,#8cc5b0)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+h1,h2{margin:0;line-height:1.15}
+p{margin:0}
+.wrap{max-width:880px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px) 64px}
+.back{display:inline-block;margin-bottom:18px;font-size:15px}
+h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;letter-spacing:-.01em}
+.lead{margin-top:10px;color:var(--mute);max-width:62ch}
+.ai-box{margin-top:18px;padding:14px 16px;border-left:4px solid var(--brick);background:var(--brick-soft);border-radius:0 8px 8px 0}
+.ai-box b{display:block;margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:15px;color:var(--mute)}
+.stats b{color:var(--ink);font-size:18px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav.toc a{padding:6px 12px;border:1px solid var(--rule);border-radius:99px;background:var(--panel);text-decoration:none;font-size:14px}
+nav.toc a:hover{border-color:var(--brick)}
+.find{margin-top:16px}
+.find input{width:100%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}
+.grp{margin-top:36px}
+.grp h2{font-size:22px;font-weight:700;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.grp h2 small{font-size:14px;font-weight:400;color:var(--mute);margin-left:6px}
+.gnote{margin-top:8px;color:var(--mute);font-size:14px}
+.item{border-bottom:1px solid var(--rule);background:transparent}
+.item summary{display:flex;align-items:center;gap:10px;min-height:52px;padding:10px 2px;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary::before{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);transition:transform .15s}
+.item[open] summary::before{transform:rotate(45deg)}
+.item .t{flex:1;font-weight:500}
+.flag:empty{display:none}
+.flag{flex:none;font-size:12px;color:var(--brick);border:1px solid var(--brick);border-radius:99px;padding:0 8px}
+.body{padding:2px 2px 18px 21px}
+.src{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:10px}
+.ai{font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-size:14px;font-weight:500;text-decoration:none}
+.btn:hover{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn.ph{background:transparent;color:var(--mute);border:1px dashed var(--rule)}
+.dead{color:var(--brick)}
+.body p{margin:8px 0}
+.body ol,.body ul{margin:6px 0;padding-left:1.3em}
+.body li{margin:3px 0}
+.body code{font-size:.9em;padding:0 4px;border-radius:4px;background:var(--panel)}
+.body table{border-collapse:collapse;font-size:14px}
+.body h4,.body h5{margin:12px 0 4px;font-size:15px}
+.hide{display:none}
+footer{margin-top:48px;color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="./">← 回課程首頁</a>
+<h1>第 17 週中文重點（試做）</h1>
+<p class="lead">把第 17 週的英文講義整理成中文重點，方便先看懂再讀原文。每份都附老師原始講義的連結。</p>
+<div class="ai-box"><b>AI 輔助整理，僅供參考，以原文講義為準。</b>由 Gemini 從講義文字整理、Claude 抽查數字。講義裡的圖表多半是截圖，讀不到的地方標「未確認」，沒有用猜的補。</div>
+<p class="stats"><span><b>57</b> 份講義</span><span><b>51</b> 份原文可開</span><span><b>4</b> 份原連結失效</span><span><b>2</b> 份有密碼</span></p>
+<p class="gnote">週次說明：投影片頁把 SEO／Google Analytics 和網紅／社群行銷都列在第 17 週；Portal 課綱第 17 週只寫網紅與社群行銷。這頁兩邊都收。</p>
+<nav class="toc" aria-label="分類"><a href="#seo">SEO 與 Google Analytics（12）</a>
+<a href="#inf">網紅行銷（2）</a>
+<a href="#smm">社群行銷：概念與策略（10）</a>
+<a href="#tool">社群排程與分析工具（8）</a>
+<a href="#tt">TikTok 與 LINE（2）</a>
+<a href="#yt">YouTube（6）</a>
+<a href="#fb">Facebook（8）</a>
+<a href="#ig">Instagram（7）</a>
+<a href="#res">老師的研究（2）</a></nav>
+<div class="find"><input id="q" type="search" placeholder="搜尋講義名稱或重點，例如 SEO、Hashtag、YouTube" aria-label="搜尋講義"></div>
+<section class="grp" id="seo"><h2>SEO 與 Google Analytics <small>12 份</small></h2>
+<p class="gnote">投影片頁第 17 週第一列。第一批由 Gemini CLI 整理。</p>
+<details class="item" id="seo-1"><summary><span class="t">SEO Technical Aspects: TOOLS, SETTINGS &amp; WordPress（2023 Celeste Ng SEO tech aspect）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Search%20engine%20marketing/2023%20Celeste%20Ng%20SEO%20tech%20aspect.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><ul>
+<li>一句話重點：說明 SEO 技術面的基礎做法、常用檢測工具、WordPress 外掛設定（Yoast SEO／NitroPack／Cloudflare），以及反向連結與社群／YouTube 的 SEO 優化重點。</li>
+<li>中文重點（8 點）：<ol>
+<li>SEO 基本最佳實務包含網站安全、載入速度、行動裝置友善、選定相關關鍵字（講義舉例約 10 個與業務相關的關鍵字）、持續建立反向連結，以及在社群分享新內容。</li>
+<li>講義列出三套 SEO 綜合工具：MOZ、SEMrush、Ahref；第 4–7 頁另介紹關鍵字搜尋工具（純文字未擷取工具截圖清單，細節未確認）。</li>
+<li>網域權重（Domain Authority, DA）由 Moz 開發，分數介於 1–100，分數越高代表越可能出現在搜尋引擎結果頁（SERPs），可透過 Moz Domain Analysis 與 Link Explorer 測試。</li>
+<li>行動裝置友善可用 Google Mobile Friendly Test 檢查，網站速度則可透過 Pingdom 與 PageSpeed Insights 測試。</li>
+<li>在 WordPress 中可安裝並啟用 Yoast SEO 外掛，在頁面編輯區查看焦點關鍵字詞（Focus key phrase）、Google 預覽與 SEO 分析結果來優化。</li>
+<li>網站加速方面介紹 WordPress 的 NitroPack 與 Cloudflare 外掛，兩者皆需安裝啟用並在設定中填入各自帳號的 API 憑證連線（第 19 頁 Cloudflare 來源網址誤植為 <a href="http://nitropack.io">nitropack.io</a>，屬原投影片標註問題，細節未確認）。</li>
+<li>反向連結（Backlinks）可視為其他網站給你的「信心投票」，是站外 SEO 關鍵；高權重可信網站的 followed 連結最有價值，nofollow 提及仍有品牌加分效果，並可在 FB／YT／IG 放連結、當 Podcast 來賓、查企業目錄（講義標註台灣部分見「nothing」）。</li>
+<li>社群平台優化：YouTube 頻道應在「ABOUT」放關鍵字與跨平台連結，影片需含關鍵字標題、說明、標籤與時間分段；FB／IG／Twitter 應保持頭像與名稱一致、定期發文（講義舉例 FB 每週 2 篇、YT 每週 1 篇）、善用 hashtags 與跨平台排程。</li>
+</ol>
+</li>
+<li>英文術語對照：<ul>
+<li>Domain Authority (DA) → 網域權重</li>
+<li>SERPs (Search Engine Result Pages) → 搜尋引擎結果頁</li>
+<li>Focus key phrase → 焦點關鍵字詞</li>
+<li>Backlinks → 反向連結</li>
+<li>Link earning / Link building → 連結獲得／連結建立</li>
+<li>Followed / Nofollow links → 追蹤／不追蹤連結（是否指示搜尋引擎傳遞連結權重）</li>
+<li>Anchor text → 錨點文字</li>
+<li>Off-site SEO → 站外搜尋引擎優化</li>
+</ul>
+</li>
+<li>可能的考點（3 個）：<ol>
+<li>Domain Authority（DA）的意義、分數範圍（1–100）與代表意義。</li>
+<li>WordPress 中 Yoast SEO、NitroPack、Cloudflare 三個外掛各自的用途。</li>
+<li>反向連結為何對站外 SEO 重要，以及 followed 與 nofollow 連結的差別。</li>
+</ol>
+</li>
+<li>備註：純文字擷取未包含第 3–7、9–11、13、15–16、18、22–23 頁中的圖片或工具截圖，該部分細節標「未確認」。</li>
+</ul></div></details>
+<details class="item" id="seo-2"><summary><span class="t">SEO Suite TOOLS（2023 Celeste Ng SEO suite tools ahrefs）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Search%20engine%20marketing/2023%20Celeste%20Ng%20SEO%20suite%20tools%20ahrefs.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><ul>
+<li>一句話重點：以工具截圖為主，依序介紹四套常見 SEO 綜合工具：SEMrush、Ahrefs、SpyFu、Moz。</li>
+<li>中文重點（5 點）：<ol>
+<li>講義第 2 頁先總覽 SEO 綜合工具類別，提到 MOZ、SEMrush、Ahref。</li>
+<li>第 1 套工具為 SEMrush（第 3–6 頁），講義標註為功能最全面（most comprehensive），附官網連結。</li>
+<li>第 2 套工具為 Ahrefs（第 7–11 頁），講義標註有「免費版」（free version）；第 10 頁註記「Has no competitors analysis」（適用範圍為截圖所示免費功能或整體項目：未確認）。</li>
+<li>第 3 套工具為 SpyFu（第 12–15 頁），純文字僅有標題與官網連結，功能說明可能在截圖中（未確認）。</li>
+<li>第 4 套工具為 Moz（第 16–18 頁），純文字僅有標題與官網連結，功能說明可能在截圖中（未確認）。</li>
+</ol>
+</li>
+<li>英文術語對照：<ul>
+<li>SEO suite tool → SEO 綜合工具組</li>
+<li>Competitors analysis → 競爭對手分析</li>
+<li>Free version → 免費版本</li>
+</ul>
+</li>
+<li>可能的考點（2 個）：<ol>
+<li>舉出課程介紹的四套 SEO 綜合工具名稱（SEMrush、Ahrefs、SpyFu、Moz）。</li>
+<li>哪一套工具在講義中被標註為「most comprehensive」（SEMrush），以及 Ahrefs 被提及的免費版特性。</li>
+</ol>
+</li>
+<li>備註：本份講義大多為介面截圖，純文字擷取僅含標題與簡短註記，其餘比較細節標「未確認」。</li>
+</ul></div></details>
+<details class="item" id="seo-3"><summary><span class="t">SEO – tools to identify brand’s keywords（Celeste SEO organic search tactics）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Search%20engine%20marketing/Celeste%20SEO%20organic%20search%20tactics.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><ul>
+<li>一句話重點：介紹用來尋找目標受眾搜尋關鍵字與自然搜尋策略的三項工具：Answer the Public、Google Trends、Reddit，並比較短尾與長尾關鍵字的競爭度。</li>
+<li>中文重點（5 點）：<ol>
+<li>第 2 頁提到「2020 年 90% 的搜尋流量透過 ______ 完成」（純文字為空白格，應為課堂填空或標誌圖片，未確認），並指出資訊越豐富越具黏著性（more sticky）。</li>
+<li>工具一為 Answer the Public（第 3–7 頁）：講義以「教人打造成功 YouTube 頻道」為例，示範找出目標受眾在 Google 搜尋的問題與關鍵字。</li>
+<li>短尾關鍵字（Short tail）競爭較激烈，需要優質內容才能勝出；長尾關鍵字（Long tail）搜尋量與競爭都較低，較容易取得好排名。</li>
+<li>工具二為 Google Trend（第 8 頁）：用來查看受眾在 Google 上的搜尋趨勢，作為品牌關鍵字參考。</li>
+<li>工具三為 Reddit（第 9–11 頁）：透過台灣熱門版（r/popular/?geo_filter=TW）與 <a href="http://redditlist.com">redditlist.com</a> 觀察相關熱門主題，作為品牌關鍵字來源。</li>
+</ol>
+</li>
+<li>英文術語對照：<ul>
+<li>Organic Search → 自然搜尋</li>
+<li>Short tail keyword → 短尾關鍵字</li>
+<li>Long tail keyword → 長尾關鍵字</li>
+<li>Sticky (content) → 內容黏著性（留住讀者的能力）</li>
+</ul>
+</li>
+<li>可能的考點（3 個）：<ol>
+<li>短尾關鍵字與長尾關鍵字在搜尋量、競爭程度與排名難度上的差異。</li>
+<li>列出講義介紹的三項自然搜尋關鍵字挖掘工具（Answer the Public、Google Trend、Reddit）。</li>
+<li>為何「資訊更完整／更豐富」有助於提升自然搜尋的黏著度。</li>
+</ol>
+</li>
+<li>備註：第 3–11 頁可能包含工具截圖或示範畫面，純文字未擷取，細節標「未確認」。</li>
+</ul>
+<hr /></div></details>
+<details class="item" id="seo-4"><summary><span class="t">Celeste SEO best practice 2023</span><span class="flag">失效</span></summary><div class="body"><p class="src"><span class="btn ph">原文：連結失效</span> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="dead">原連結失效（老師網站回 404），沒有內容可整理。</p></div></details>
+<details class="item" id="seo-5"><summary><span class="t">2023 Celeste Ng ChatGPT in DMarketing</span><span class="flag">失效</span></summary><div class="body"><p class="src"><span class="btn ph">原文：連結失效</span> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="dead">原連結失效（老師網站回 404），沒有內容可整理。</p></div></details>
+<details class="item" id="seo-6"><summary><span class="t">Celeste Ng SEM Tools</span><span class="flag">失效</span></summary><div class="body"><p class="src"><span class="btn ph">原文：連結失效</span> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="dead">原連結失效（老師網站回 404），沒有內容可整理。</p></div></details>
+<details class="item" id="seo-7"><summary><span class="t">Google analytics Reports</span><span class="flag">失效</span></summary><div class="body"><p class="src"><span class="btn ph">原文：連結失效</span> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="dead">原連結失效（老師網站回 404），沒有內容可整理。</p></div></details>
+<details class="item" id="seo-8"><summary><span class="t">2024 Looker Studio GOOGLE ANALYTICS (online)</span><span class="flag">有密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Search%20engine%20marketing/Looker%20GA/2024%20Looker%20Studio%20GOOGLE%20ANALYTICS%20(online).pptx" target="_blank" rel="noopener">原文（有密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="dead">原檔有密碼保護，打不開；沒有破解。</p></div></details>
+<details class="item" id="seo-9"><summary><span class="t">DIGITAL MARKETING PERFORMANCE: SEO and SEM（Dashboard Google_Analytics_of_a_Website）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Search%20engine%20marketing/Looker%20GA/Dashboard%20Google_Analytics_of_a_Website.pdf" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><ul>
+<li>一句話重點：以一頁式網站分析儀表板範例（標註 Celeste SP Ng, 2024，內容可見 Google Merch 相關活動名稱），展示 SEO／SEM 總體成效指標、瀏覽器與地區分布、行銷通路、站外引薦來源與線上活動比較。</li>
+<li>中文重點（7 點）：<ol>
+<li>頂部總覽指標（KPI）顯示 Views 443,690、Active users 78.7K、Engagement rate 55.2%、Purchase Conversion Rate 0.02（↑49.8%）、Purchase revenue \$349K（↑108.6%），右上角附「Select date range」篩選器（實際選取日期區間與成長率比較基準：未確認）。</li>
+<li>上方堆疊長條圖呈現 8 個通路（Direct、Organic Search、Referral、Email、Unassigned、Cross-network、Paid Search、Organic Social）的日別數據，橫軸日期未依先後排列（如 Dec 2, 2024 排在最左，推估可能依數值由高至低排列：未確認）。</li>
+<li>「LEADS Accessing Browser」區塊以橫向長條圖顯示各瀏覽器（Chrome、Safari、Edge、Firefox、Android Webvi...、Samsu...）與年齡層（unknown、18–24 至 65+）分布，Chrome 與 Safari 明顯最多且以 unknown 年齡居多；右側地圖標示 Active users 顏色級距為 0 至 48,347。</li>
+<li>「DIGITAL Marketing Channel Results」共 12 個通路（圖表僅顯示第 1–8 列，第 9–12 列未顯示／未確認）：Direct 工作階段最多（65,124；瀏覽量 207K；互動率 49%／跳出率 51%），其次為 Organic Search（22,488；87.8K；70%／30%）；Paid Search 的 <code>Avera...</code> 欄位數值最高（\$413.68），Unassigned 互動率最低（6%）、跳出率最高（94%）。</li>
+<li>觀察三張明細表可見的 8 列中，每一列的 <code>Enga...</code> 與 <code>Bounc...</code> 百分比相加皆等於 100%，對應 GA4 中跳出率與互動率互補的定義。</li>
+<li>「OFF-Page SEO」列出站外引薦來源（Session sou...，僅顯示 8 列），前幾名為 <code>art-analytics.a...</code>（8,878 工作階段／48.1K 瀏覽量／互動率 74%）、<code>sites.google.c...</code>（675／4.9K）與 <code>perksatwork.c...</code>（241／1.8K），亦包含 <code>mail.google.co...</code>、<code>groups.google...</code>、<code>rsvp.withgoogl...</code>、<code>m.baidu.com</code>、<code>9to5google.co...</code> 等。</li>
+<li>「ONLINE Campaign Results」列出線上行銷活動成效（僅顯示 8 列），包含 <code>Nov2024_Fall...</code>（1,831 工作階段／9.3K 瀏覽量／互動率 81%）、兩筆 <code>Aug2024_Sum...</code>（276／1.8K 與 85／533）、<code>Google Merch ...</code>（86／172）與 <code>Nov2023_Cyb...</code>（1／1／互動率 0%），部分活動的 <code>Avera...</code> 欄位顯示 <code>null</code>（原因未確認）。</li>
+</ol>
+</li>
+<li>英文術語對照：<ul>
+<li>Views → 瀏覽量</li>
+<li>Active users → 活躍使用者</li>
+<li>Engagement rate → 互動率</li>
+<li>Bounce rate → 跳出率（本表數值皆與互動率互補，合計 100%）</li>
+<li>Purchase Conversion Rate → 購買轉換率</li>
+<li>Purchase revenue → 購買收益</li>
+<li>Session → 工作階段</li>
+<li>Organic Search / Paid Search → 自然搜尋／付費搜尋</li>
+<li>Direct / Referral / Organic Social / Cross-network / Unassigned → 直接流量／引薦流量／自然社群／跨管道／未指派</li>
+<li>OFF-Page SEO → 站外搜尋引擎優化</li>
+</ul>
+</li>
+<li>可能的考點（3 個）：<ol>
+<li>在 GA4 類型的報表中，Engagement rate（互動率）與 Bounce rate（跳出率）有何關係？</li>
+<li>如何判讀行銷通路表中的「流量大」（如 Direct）與「平均收益／互動率高」（如 Paid Search、Organic Search、Email）的差異？</li>
+<li>儀表板上出現 Unassigned（互動率 6%、跳出率 94%）或 <code>null</code> 值時，實務上應留意哪些資料判讀限制？</li>
+</ol>
+</li>
+<li>備註：部分表頭（如 <code>Session de...</code>、<code>Avera...</code>、<code>Enga...</code>、<code>Bounc...</code>）、網址與活動名稱在靜態 PDF 中被截斷，完整欄位名稱與第 9–12 列通路資料標「未確認」。</li>
+</ul></div></details>
+<details class="item" id="seo-10"><summary><span class="t">【範例】Free Google Listing – in Google My Business: Apply &amp; Verify（2018 NakedFashions My Business）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Search%20engine%20marketing/2018%20NakedFashions%20My%20Business.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><ul>
+<li>標註：<b>範例</b>（以 NakedFashions 品牌示範 Google 我的商家申請與驗證流程；此為 2018 年舊版講義，現行 Google 商家檔案介面與驗證方式是否相同：未確認）。</li>
+<li>一句話重點：以 NakedFashions 為範例，逐步示範免費申請 Google My Business 商家資訊與郵寄驗證流程。</li>
+<li>中文重點（5 點）：<ol>
+<li>本份投影片示範透過 <code>www.google.com/</code> 免費申請 Google 商家資訊（Google listing / Google My Business）。</li>
+<li>第 2–7 頁標題皆為「Apply for Google listing」，應為申請操作步驟截圖（純文字未擷取截圖內容，欄位與選項細節標「未確認」）。</li>
+<li>第 8 頁指出送出申請後，約需等待 1–2 週收到郵寄信件（Get a mail, after 1 - 2 weeks）。</li>
+<li>第 9 頁說明依照指示步驟完成驗證（Get verified by following this steps；具體畫面與驗證碼形式在純文字中未顯示，標「未確認」）。</li>
+<li>第 10 頁顯示驗證完成（Verified!），第 11–12 頁純文字為空白（可能為圖片或結果畫面，內容標「未確認」）。</li>
+</ol>
+</li>
+<li>英文術語對照：<ul>
+<li>Google listing → Google 商家資訊／免費曝光列表</li>
+<li>Google My Business (GMB) → Google 我的商家（2018 講義原名）</li>
+<li>Apply &amp; Verify → 申請與驗證</li>
+</ul>
+</li>
+<li>可能的考點（2 個）：<ol>
+<li>本份 2018 年範例講義中，商家申請 Google My Business 後需透過何種方式、等待多久完成驗證？（收到郵件，約 1–2 週）</li>
+<li>為何企業要免費登錄與驗證 Google 商家資訊？</li>
+</ol>
+</li>
+<li>備註：純文字擷取不包含第 2–7、9–12 頁截圖內容，該部分標「未確認」。</li>
+</ul></div></details>
+<details class="item" id="seo-11"><summary><span class="t">【範例】Search Engine Optimization - Examples（2018 NakedFashions My Business Updates）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Search%20engine%20marketing/2018%20NakedFashions%20My%20Business%20Updates.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><ul>
+<li>標註：<b>範例</b>（以 NakedFashions 示範 2018 年 Google 商家評論、問答回覆與營業時間設定）。</li>
+<li>一句話重點：透過 NakedFashions 實例，展示 Google 評論帶來的即時影響、手機版 Google 地圖問答回覆與商家營業時間設定。</li>
+<li>中文重點（5 點）：<ol>
+<li>本份投影片為 SEO 實務範例，主題集中在 Google My Business 的評論與基本資訊維護。</li>
+<li>第 2 頁探討 Google 評論的短期影響：「Impact of Google Review (within 2-hour after 11 reviews)」（純文字未擷取圖表數據與變化幅度，實際數字標「未確認」）。</li>
+<li>第 3 頁示範 NakedFashions 在 Google My Business 上的評論展示畫面（截圖細節標「未確認」）。</li>
+<li>第 4 頁示範於手機版 Google 地圖（Google map on MOBILE）上回覆顧客提問（截圖對話內容標「未確認」）。</li>
+<li>第 5–6 頁皆為替 NakedFashions 設定商家營業時間（set Business Hours；截圖操作細節標「未確認」）。</li>
+</ol>
+</li>
+<li>英文術語對照：<ul>
+<li>Google Review → Google 評論</li>
+<li>Responding to a question → 回覆顧客提問</li>
+<li>Business Hours → 商家營業時間</li>
+</ul>
+</li>
+<li>可能的考點（2 個）：<ol>
+<li>講義中舉出哪些可透過 Google My Business 執行的在地 SEO 經營動作？（累積評論、回覆顧客問題、設定營業時間）</li>
+<li>為何在手機版 Google 地圖即時回覆提問與維持正確營業時間有助於搜尋與轉換？</li>
+</ol>
+</li>
+<li>備註：本份投影片以截圖為主，純文字僅含標題，第 2–6 頁畫面中的具體數值與文字標「未確認」。</li>
+</ul></div></details>
+<details class="item" id="seo-12"><summary><span class="t">【範例】Google My Business (Updates)（2023 NakedFashions My Business Updates）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Search%20engine%20marketing/2023%20NakedFashions%20My%20Business%20Updates.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><ul>
+<li>標註：<b>範例</b>（以 NakedFashions 手作蝶古巴特商品示範 2023 年 Google 商家管理功能與 SEO 改善因素）。</li>
+<li>一句話重點：說明 Google 商家檔案的進階經營項目（使用 ChatGPT 4 撰寫簡介、產品上架、邀請評論 QR code、成效查看）以及影響在地 SEO 排名的三大因素與網站六大用途。</li>
+<li>中文重點（7 點）：<ol>
+<li>商家檔案編輯（Edit profile）：示範使用 ChatGPT 4 協助撰寫 NakedFashions 英文品牌簡介，強調手工製作蝶古巴特（decoupage）產品的獨特性、限量系列、工藝與客製魅力。</li>
+<li>經營互動功能涵蓋閱讀評論（read review）、新增動態（add update）、刊登廣告（advertise）、查看成效（performance），並於投影片列出評論短連結（注意：第 3、6、7 頁尾碼為 <code>...BM/review</code>，第 10–11 頁尾碼為 <code>...AI/review</code>，兩組連結差異是否為更新或誤植：未確認）。</li>
+<li>編輯產品（Edit product）：示範上架三款蝶古巴特包袋（Inner Bag 三隔層內袋、Round Bag 圓形帆布包、Rectangle Bag 長方形帆布包）並附簡短描述。</li>
+<li>邀請評論（Ask for a review）：示範透過 <code>qr-code-generator.com</code> 將評論連結製作成 QR code，掃描後可直接導向 NakedFashions 的 Google 地圖頁面留評。</li>
+<li>在地 SEO 改善三大要素（第 12 頁）：相關關鍵字（Relevant Keywords）、合理／相關距離（Relevant / Reasonable Distance），以及數位資產完整度（Availability of digital assets，包含社群媒體帳號與網站）。</li>
+<li>第 13 頁展示數位資產中的社群媒體帳號（截圖細節標「未確認」）。</li>
+<li>第 14 頁歸納企業網站的六大目的：數位存在（數位家園／數位名片）、建立可信品牌、推廣品牌與銷售、隨時隨地販售商品、識別潛在客戶與蒐集名單（leads），以及從 Google 獲得免費自然曝光（free / organic ads）。</li>
+</ol>
+</li>
+<li>英文術語對照：<ul>
+<li>Edit profile / Edit product → 編輯商家檔案／編輯產品</li>
+<li>Add update / Advertise / Performance → 新增最新動態／刊登廣告／查看成效</li>
+<li>Ask for a review → 主動邀請顧客留評</li>
+<li>Relevant (Reasonable) Distance → 相關（合理）距離</li>
+<li>Digital assets → 數位資產（社群帳號、網站）</li>
+<li>Digital presence → 數位存在／線上能見度</li>
+<li>Collect leads information → 蒐集潛在客戶名單資訊</li>
+</ul>
+</li>
+<li>可能的考點（3 個）：<ol>
+<li>講義第 12 頁列出改善 Google 商家在地 SEO 的三大要素為何？（相關關鍵字、合理距離、數位資產完整度）</li>
+<li>講義第 14 頁歸納品牌網站的六大目的為何？</li>
+<li>商家如何降低顧客留下 Google 評論的門檻？（提供專屬評論連結並透過工具產生 QR code）</li>
+</ol>
+</li>
+<li>備註：第 2–3、5–7、9–11、13 頁可能包含操作截圖，純文字未擷取的畫面細節標「未確認」。第 14 頁原文 <code>SALES()</code> 為投影片內原始拼字。</li>
+</ul>
+<hr /></div></details>
+</section>
+<section class="grp" id="inf"><h2>網紅行銷 <small>2 份</small></h2>
+<details class="item" id="n1"><summary><span class="t">2023 Celeste SM Influencer.pdf</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/2023%20Celeste%20SM%20Influencer.pdf" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：從品牌端介紹影響力行銷（網紅定義、依追蹤數分類、挑選條件與變現方式），並從網紅端介紹兩大類聯盟行銷平台（Celeste SP Ng，2023 年 12 月整理）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>網紅行銷背景與定義</b>：講義引述 Sprout Social：2017 年 85% 行銷人員投入網紅行銷、92% 認為有效；品牌由電視廣播找名人／運動員，到 Web 1.0 部落格與評論網站的 KOL 與產業專家，再到 Web 2.0 社群媒體讓更多類型網紅興起。引述 Influencer Marketing Hub 定義：網紅能影響他人購買決策（來自權威、知識、地位或與受眾關係），且在特定利基（niche）有積極互動的追蹤者；是品牌可合作的<b>社會關係資產（social relationship assets）</b>。統計：2023 年全球社群使用者預估 48.9 億（年增 6.5%）；超過 35% 網紅經營受眾逾四年，21% 年收入超過 5 萬美元。</li>
+<li><b>依追蹤者數量分 4 類</b>：<ul>
+<li><b>Nano（奈米，1K–10K）</b>：成本低、對少數人影響大，適合預算有限的中小企業或測試新品；可用社群聆聽工具在 IG 找品牌標籤與提及。</li>
+<li><b>Micro（微型，10K–100K）</b>：以特定利基知識聞名的一般人，挑合作對象；適合產生更精準的潛在客戶（leads）。</li>
+<li><b>Macro（宏觀，100K–1M）</b>：二線名人或成功的線上專家，較習慣與品牌合作，須留意<b>網紅詐欺（influencer fraud）</b>；適合提升知名度與聲譽。</li>
+<li><b>Mega／celebrity（超級／名人，1M+）</b>：明星、運動員、音樂人，透過經紀人洽談，單篇貼文最高可達 100 萬美元，只適合大品牌高預算。</li>
+</ul>
+</li>
+<li><b>依內容或利基分 8 類（未確認）</b>：投影片標題有「8 Types of Influencers Based on Content or Niche」，但轉檔文字沒有 8 類的名稱（可能原為圖片）。</li>
+<li><b>品牌挑網紅的 4 項考量</b>：Audience Match（受眾匹配）、Authenticity, Passion, and Knowledge（真實性、熱情與專業）、Goal Match（目標匹配：知名度選宏觀，轉換率選互動率高的奈米／微型）、Platform（視覺找 IG、影音找 YouTube、B2B 找 LinkedIn）。</li>
+<li><b>網紅變現方式</b>：聯盟行銷、展示廣告、贊助貼文／圖片／影片和品牌活動、「程、訂閱和電子書」（原文就缺首字，未確認）、照片和影片銷售、品牌代表或大使、共同打造產品線、推銷自己的商品。</li>
+<li><b>給網紅的聯盟行銷（Affiliate Marketing）2 大類</b>：<ul>
+<li><b>T-ONE（獨立第三方平台）</b>：<a href="http://influencer.com">influencer.com</a>、<a href="http://Affiliate.One">Affiliate.One</a>、ShareASale、<a href="http://A8.net">A8.net</a>。</li>
+<li><b>T-TWO（隸屬特定平台）</b>：Amazon Affiliate、YouTube Affiliate、Rakuten Affiliate。（分潤細節可能是截圖，未確認。）</li>
+</ul>
+</li>
+</ol>
+<p><b>名詞中英對照</b>：Influencer Marketing 影響力行銷；Social relationship assets 社會關係資產；Niche 利基；Nano／Micro／Macro／Mega influencers 奈米／微型／宏觀／超級影響者；Influencer fraud 網紅詐欺；Audience Match／Goal Match 受眾匹配／目標匹配；Affiliate Marketing 聯盟行銷；Social media listening tools 社群聆聽工具。</p></div></details>
+<details class="item" id="n45"><summary><span class="t">2023 Celeste SM Influencer (online).pptx</span><span class="flag">有密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/2023%20Celeste%20SM%20Influencer%20(online).pptx" target="_blank" rel="noopener">原文（有密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="dead">原檔有密碼保護，打不開；沒有破解。</p></div></details>
+</section>
+<section class="grp" id="smm"><h2>社群行銷：概念與策略 <small>10 份</small></h2>
+<details class="item" id="n2"><summary><span class="t">SMM Chapter 1 Understand SMM (modified) v1</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/ppt%20files/SMM%20Chapter%201%20Understand%20SMM%20(modified)%20v1.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：SMM 的定義、行銷人員與影響者的角色、影響類型，以及企業如何運用社群影響力與 KOL（改編自 Shiv Singh, 2017，2023 年 12 月更新）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>SMM 定義</b>：運用社群媒體（使用者創造內容）的行銷技巧，核心是社群影響者在 Facebook/Meta、Instagram、LinkedIn、Twitter/X、YouTube 等平台彼此影響，消費者也在這些平台互相尋求購買建議。</li>
+<li><b>兩個重要角色</b>：Marketers（行銷人員：發布與分享內容以達成商業需求）；Influencers（配偶、親友、同事甚至陌生人，透過評分、評論、參與對話影響<b>品牌親和力 brand affinity</b> 與購買決定）。</li>
+<li><b>行銷人員的五項角色</b>：(1) 超級說服者（top persuader）；(2) 運用多元傳播通路（distribution channels）並串聯；(3) 強調價值（例：Gogoro 2 Delight）；(4) 激勵人的行銷（例：Pantene、Mitsubishi、Body Shop）；(5) 創建與策劃內容，用<strong>內容編輯日曆（editorial calendar）</strong>規劃主題、工具與期限。</li>
+<li><b>消費者如何受影響</b>：看原購買者（original purchaser）回饋，以及產品本身：低考量購買（如牙膏）vs 高考量購買（如新車）。投影片另列 Experience product／Search product，未展開，未確認。</li>
+<li><b>三種影響者</b>（French &amp; Raven, 1959）：Referent（推薦者：透過部落格、討論區評論，不必是專家）、Expert（專家／key influencers：有權威，例「唐綺陽占星幫」）、Positional（同儕：家人、長輩、老師等核心圈）。</li>
+<li><b>對企業的影響</b>：電商網站不該讓買家「孤立做決定」，要讓影響者能參與並分享，或找自己的 KOL（講義列 <a href="http://taiwankol.com">taiwankol.com</a>；KOL 全稱講義未寫，未確認）。</li>
+</ol>
+<p><b>名詞中英對照</b>：SMM 社群媒體行銷；Brand affinity 品牌親和力；Customer-based brand equity 以客戶為基礎的品牌資產；Distribution channels 傳播通路；Editorial calendar 內容編輯日曆；Low-/High-consideration purchase 低／高考量購買；Referent／Expert／Positional influencer 推薦者／專家／同儕影響者。</p></div></details>
+<details class="item" id="n3"><summary><span class="t">SMM Chapter 2 Discovering Your SMM Consumers and Competitors (modified)</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/ppt%20files/SMM%20Chapter%202%20Discovering%20Your%20SMM%20Competitors%20(modified).pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：消費者線上活動分類、研究消費者在哪裡的工具、建立 Personas、分析競爭者，以及社群影響力的心理學（Shiv Singh, 2017，Celeste Ng 2018 整理）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>消費者線上活動 7 類</b>：Information、News、Communication、Community、E-commerce、Entertainment（含社交遊戲）、Business。（Slide 3 寫 eight categories，但內文與 Slide 17 都只列 7 類，第 8 類未確認。）</li>
+<li><b>找消費者在哪裡的工具</b>：部落格搜尋引擎（<a href="http://blogsearchengine.org">blogsearchengine.org</a>）、討論區與留言板（Boardreader、<a href="http://webhose.io">webhose.io</a>）、影音與圖片搜尋（YouTube、Blinkx、Pinterest、Tumblr、Flickr、Google Images；Tumblr 有助看大趨勢）。</li>
+<li><b>Personas（客戶個人檔案）7 要素</b>：人口統計、照片與姓名、常逛的線上地點、找產品資訊的地點、職級、小孩與寵物、興趣與嗜好。</li>
+<li><b>分析競爭者</b>：網站排名引擎（Alexa）、競爭者的平台與通路、合作夥伴（共同行銷、導流）、忠誠計畫、線上客服（Bain &amp; Co：因服務問題轉向競爭者的機率是價格或產品問題的 4 倍）、線下活動、Google Alerts（設定競爭者公司、品牌、主管、夥伴名稱）。</li>
+<li><b>社群影響心理學</b>（Herbert Kelman）：Compliance 順從（行為改變但態度不一定變）、Identification 認同（受景仰的人影響）、Internalization 內化（內容符合個人價值體系而接受）。</li>
+</ol>
+<p><b>名詞中英對照</b>：Blog search engines 部落格搜尋引擎；Forums and message boards 討論區和留言板；Personas 客戶個人檔案；Loyalty program 顧客回饋計劃；Google Alerts Google 快訊；Compliance／Identification／Internalization 順從／認同／內化；Buzz charting（未確認）。</p></div></details>
+<details class="item" id="n4"><summary><span class="t">SMM Chapter 6 Finding the Right Platforms (modified)</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/ppt%20files/SMM%20Chapter%206%20Finding%20the%20Right%20Platforms%20(modified).pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：如何了解受眾、挑出高互動平台，以及啟動前要評估的四項資源（Shiv Singh, 2017，Celeste Ng 2019 整理）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>選平台 2 步驟</b>：先了解客戶在哪些社群網站、花多少時間、做什麼（可用 SurveyMonkey、Zoho Survey 問卷）；再挑出 <b>3 到 4 個</b>符合客群人口特徵、互動程度高的平台。</li>
+<li><b>四項資源（T, T, D, C）</b>：Time（每天能投入多少時間）、Technical skills（誰負責技術，有些平台即插即用，但整合進官網常出問題；例 UCF，細節未確認）、Design skills（品牌視覺，內部或外包）、Computing power（能否承受更多流量與銷售）。</li>
+<li><b>行銷人員該懂的網頁技術</b>（引 <a href="http://thebalancecareers.com">thebalancecareers.com</a>）：不用當 SEO 或設計專家，但要懂 HTML（至少熟悉）、CSS、JavaScript、Adobe Creative Suite，以及創意、規劃測試版方案、監督創意人員、網站測試、響應式設計。</li>
+</ol>
+<p><b>名詞中英對照</b>：Demographics 人口統計特徵；Engagement levels 互動程度；Plug-and-play 即插即用；Computing power 電腦計算能力；Website Responsiveness 網站響應式設計。</p></div></details>
+<details class="item" id="n5"><summary><span class="t">SMM Chapter 4 SMM Campaigns RoadMap (modified)</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/ppt%20files/SMM%20Chapter%204%20SMM%20Campaigns%20RoadMap%20(modified).pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：社群行銷活動五步驟路線圖，加上導回官網的重要性與監測工具分類（Shiv Singh, 2017，2023 更新）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>五步驟</b>：定義目標 → 構想故事／體驗 → 行動計劃 → 建立夥伴關係 → 追蹤成效。（Slides 2–3 另有 Market Identification／Market Actualization 標題，流程圖內容未確認。）</li>
+<li><b>定義目標</b>：寫清楚在哪裡（where）、對誰（whom）、多久（duration）、怎麼跟其他線上線下活動同步。例：FB 品牌知名度活動、對象 FB 粉絲與成熟成人、2 週（1/1–1/14）、用競賽／挑戰。</li>
+<li><b>構想故事</b>：為何辦活動、客戶參與得到什麼價值、受影響的人與視覺故事（引 Robert McKee）、誰是主角（產品或創辦人如 Steve Jobs）、內部員工感受（GE 廣告）。附 Nike、Apple、GE 影片。</li>
+<li><b>行動計劃</b>：清楚的行動呼籲（call to action）、hashtags、內容路徑／編輯日曆、執行以擴散影響力。（Slide 9 從 3.3 跳到 3.5，3.4 未確認。）</li>
+<li><b>夥伴與追蹤</b>：夥伴列 YouTubers、Bloggers、VTubers；追蹤成效要在活動<b>開始前</b>決定衡量什麼（粉絲數、訂閱數、PDF 下載數、銷售額、詢問數）。</li>
+<li><b>導回官網與監測工具</b>：很多活動失敗是因為跟官網脫鉤，傳統做法是做微型網站（microsite）。監測工具標題寫「三類」，內文只列兩類（第三類未確認）：高階工具（語言分析、深度資料探勘，月費約 5,000–50,000 美元；Bottlenose、Sysomos、NetBase、Crimson Hexagon）、低階工具（追蹤聲量與正負面情緒，多免費；HootSuite、Social Mention）。</li>
+</ol>
+<p><b>名詞中英對照</b>：Campaign Roadmap 行銷活動路線圖；Call to action (CTA) 行動呼籲；Content path 內容路徑；Microsite 微型網站；Sentiment 正負面情緒；Earned, owned, and paid media 賺取、自有與付費媒體。</p></div></details>
+<details class="item" id="n20"><summary><span class="t">Social Media Marketing</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/Social%20Media%20Marketing.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：社群行銷的被動與主動策略、雙向互動、經典案例、失誤與倫理（摘自 Wikipedia 2015–2016，2018 整理）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>兩種策略</b>：被動（Passive）：把部落格、論壇當低成本市場情報，用語義分析（semantic analysis）偵測購買信號；主動（Active）：公關、直效行銷、顧客互動，例如在 Facebook、LinkedIn 做超精準定向廣告（hypertargeting）。</li>
+<li><b>雙向互動（Engagement）</b>：客戶是參與者不是觀眾；分主動發文（proactive posting）與被動回覆（reactive conversations）；主導權從品牌移到消費者。</li>
+<li><b>案例</b>：Nike #MakeItCount（2012，YouTuber 跑 13 國 16 城，當年獲利 +18%）；Lay's Do Us a Flavor（2012，380 萬件投稿，冠軍 Cheesy Garlic Bread，銷售 +12%）。</li>
+<li><b>失誤與倫理</b>：33 國 1,225 位 IT 主管調查，2010 年社群失誤造成 430 萬美元損失；案例 Kenneth Cole #Cairo、Gap 珊迪颶風、Domino's 員工影片、McDonald's 2012 hashtag。倫理：誠實說明活動意圖、不做不實廣告、重視隱私、尊重社群並承擔錯誤。</li>
+</ol>
+<p><b>名詞中英對照</b>：Passive / Active Approach 被動／主動策略；Semantic analysis 語義分析；Hypertargeting 超精準定向；Proactive posting / Reactive conversations 主動發文／被動回覆</p></div></details>
+<details class="item" id="n21"><summary><span class="t">Social media sites</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/Social%20media%20sites.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：2017 年台灣社群使用概況與 Facebook、Twitter、Instagram、Pinterest、LinkedIn 的行銷特性（2018 年 11 月整理）。</p>
+<p><b>重點</b></p>
+<ol>
+<li>2017 年台灣 80% 人口用社群媒體，Facebook 使用率 77%（行銷人，2018）。年齡層圖表未確認。</li>
+<li>FB 人數最多但洗版使自然觸及下降（講義：「買廣告吧！」）；Twitter 適合售後服務多的商品（如電子產品），用戶喜歡有趣內容和勵志格言。</li>
+<li>IG 適合產品與配件品牌；Pinterest 使用者 85% 女性、87% 習慣找東西買，適合飲食、美容、時尚；LinkedIn 用戶較年長（30–64 歲、多大學畢），偏求職與商業合作，不適合直接推商品。</li>
+</ol></div></details>
+<details class="item" id="n22"><summary><span class="t">2023 Celeste SM Platform Comparison for Marketing</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/2023%20Celeste%20SM%20Platform%20Comparison%20for%20Marketing.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：比較 Facebook、YouTube、Instagram 的背景、內容型態、年齡層、電商、SEO、廣告與適用產業，加上 YouTube Shop 串接與找網紅的方法（2023 年 12 月）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>基本資料</b>：Facebook（2004，文字／連結／圖／影／音，主力 25–44 歲）；YouTube（2005/2/14，影片／Shorts，18–44 歲）；Instagram（2010/10/6，照片／限動，18–34 歲）。</li>
+<li><b>購物與 SEO</b>：FB 有 Facebook Shops、Marketplace；YouTube 購物功能有限但影片會被搜尋引擎索引；IG 有可購物貼文、購物分頁。FB 和 IG 站外 SEO 有限。</li>
+<li><b>觸及與產業</b>：三者都有多種付費廣告，FB、IG 自然觸及下滑；FB 適合 B2C 與 B2B 各產業，YouTube 適合教學評測，IG 適合生活風格、時尚、美妝、旅遊、美食。</li>
+<li><b>YouTube Shop 串接</b>：YouTube Studio → Earn → Shopping 分頁（符合資格才出現）→ Get Started 或 Connect new store。資格條件未確認。</li>
+<li><b>找網紅</b>：關鍵字、訂閱數、風格匹配、KOL 平台、Hashtags、主題、聯盟行銷計畫（YouTube、TikTok）。</li>
+</ol></div></details>
+<details class="item" id="n23"><summary><span class="t">Examples of SMM Campaign</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/Examples%20of%20SMM%20Campaign.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：用 HubSpot（2018）四個品牌案例說明 Earned／Owned／Paid media（2018）。</p>
+<p><b>重點</b>：GoPro（YouTube，Earned：用戶自己拍的第一人稱影片）；Delta Air Lines（Twitter，Owned：即時故事互動）；Wayfair（Instagram，Owned：把 IG 經營成導購頁）；ETF Securities（LinkedIn，Paid：贊助內容，追蹤者年增 95%）。</p>
+<p><b>名詞中英對照</b>：Earned / Owned / Paid media 賺取／自有／付費媒體；Sponsored Content 贊助內容</p></div></details>
+<details class="item" id="n24"><summary><span class="t">Best Practice in UGC SMM Campaigns</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Digital%20marketing/Best%20Practice%20in%20UGC%20SMM%20Campaigns.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：與 YouTuber 合作、UGC 競賽五大特徵、品牌實用工具（Chatbot）與監測工具（2018 整理、2022 更新）。</p>
+<p><b>重點</b></p>
+<ol>
+<li>與 YouTuber 合作最受歡迎；用 Social Blade 查台灣前百大 YouTuber。榜單截圖未確認。</li>
+<li><b>Applebee's</b>（2014）：顧客拍餐點、官方用 #fantographer 精選，互動 +25%，標籤推文出現在 7,800 萬用戶動態牆。</li>
+<li><b>UGC 活動 5 特徵</b>（<a href="http://curator.io">curator.io</a>）：競賽或挑戰（Chobani Flip TikTok）、激勵獎勵（上官方版面、贈品、折價券、促銷碼）、常態或短期（Dover Saddlery #itsfromdover）、打開知名度（自有受眾、付費網紅、平台合作）、內容再利用（轉發顧客 UGC）。</li>
+<li><b>品牌實用工具（Brand utilities）</b>：KLM 用 Messenger 機器人送登機證、航班延誤通知、回答行李與換位問題；三支柱 Service、Brand and Reputation、Commerce。</li>
+<li>監測工具內容與 Ch4 相同（高階月費 5,000–50,000 美元；低階 HootSuite、Social Mention）。</li>
+</ol>
+<p><b>名詞中英對照</b>：UGC 用戶生成內容；Incentivization 激勵；Evergreen / Short-term 常態型／短期；Social media aggregator 社群聚合工具；Brand utilities 品牌實用工具</p></div></details>
+<details class="item" id="n25"><summary><span class="t">Video Campaign (online)</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Campaign%20n%20Content%20marketing/Video%20Campaign%20(online).pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：依 Google Digital Garage（2018）整理低預算拍片、推廣、YouTube 廣告與影片數據分析。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>拍片</b>：用分鏡腳本（storyboards）；手機或筆電加腳架、外接麥克風、好光線即可；剪輯 iMovie、Windows Movie Maker、YouTube Video Editor（後兩者現在是否還有未確認）。</li>
+<li><b>推廣</b>：先上傳 YouTube／Vimeo，寫好標題、關鍵字、描述、CTA，再嵌回官網；Email 放影片截圖連到網站（有些信箱不能內嵌播放）；社群搭配 hashtags。</li>
+<li><b>廣告</b>：找目標受眾常看的頻道，用 Google Ads 投放；沒有影片也能用 Ad Gallery 做橫幅廣告。</li>
+<li><b>成效</b>：看年齡、性別、地區、平台、時段（週末看得多就週五晚上傳）、是否看完；多數人只看 1 分鐘就試拍 60 秒內影片；追蹤讚、倒讚、留言、分享。</li>
+</ol></div></details>
+</section>
+<section class="grp" id="tool"><h2>社群排程與分析工具 <small>8 份</small></h2>
+<details class="item" id="n26"><summary><span class="t">Celeste Ng NakedFashions editorial calendar 2017</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/ppt%20files/Celeste%20Ng%20NakedFashions%20editorial%20calendar%202017.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b>：只有封面和 5 張「內容編輯日曆 -1 至 -5」標題，日曆表格是圖片，內容未確認。</p></div></details>
+<details class="item" id="n27"><summary><span class="t">2023 Celeste Ng Post SCHEDULE</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/2023%20Celeste%20Ng%20Post%20SCHEDULE.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：三款跨平台貼文排程工具（2023 年 10 月）。</p>
+<p><b>重點</b>：Buffer（有免費版）；SEMrush（講義說功能最完整，但要填信用卡，只有 7 天試用）；Hootsuite（方案細節未確認）。</p></div></details>
+<details class="item" id="n28"><summary><span class="t">BoardReader crawl brand post</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/SM%20analytics/BoardReader%20crawl%20brand%20post.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b>：BoardReader 從多個社群來源彙整資料，爬蟲連到 BoardReader 伺服器，供 IBM Watson Content Analytics 索引分析；透過 REST API 收 5 類來源：部落格、留言板／論壇、新聞、評論網站、影音網站。介面截圖未確認。</p></div></details>
+<details class="item" id="n29"><summary><span class="t">Buzzsumo crawl content influencer</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/SM%20analytics/Buzzsumo%20crawl%20content%20influencer.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b>：BuzzSumo 用來找熱門內容、趨勢、影響者；只有 3 頁，操作與限制未確認。</p></div></details>
+<details class="item" id="n30"><summary><span class="t">Edu Karma FB pages dashboard</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/FEG%20content%20strategy%20n%20tool/Edu%20Karma%20FB%20pages%20dashboard.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b>：Fanpage Karma 儀表板步驟：開 <a href="http://fanpagekarma.com">fanpagekarma.com</a> → 貼一個 FB 網址 → 加其他 FB 網址 → 點圖片 → Done → 看結果 → 排序。指標與畫面未確認。</p></div></details>
+<details class="item" id="n31"><summary><span class="t">Edu Compare SocialBakers Karma Competitor Analysis</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/FEG%20content%20strategy%20n%20tool/Edu%20Compare%20SocialBakers%20Karma%20Competitor%20Analysis.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：對照 SocialBakers 與 Fanpage Karma 兩款競爭者分析工具的指標（Celeste Ng 與 Eric Yu，2016 年 11 月）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>粉絲與內容</b>：SocialBakers 看總粉絲數、分佈、增長、貼文數與類型；Karma 看發文歷史、最佳／最弱貼文、常用字詞與 hashtags、貼文長度、顯性反應（Like／Love／Haha／Wow／Sad／Anger）、回覆等待時間。</li>
+<li><b>互動與發文節奏</b>：SocialBakers 看每 1,000 粉絲互動數、最佳貼文類型；Karma 看每日貼文數、各時段參與度、參與矩陣（Engagement Matrix）。</li>
+<li><b>Karma 獨有</b>：Top Influencer、熱門國家、粉絲分佈、粉絲維持率（Fan-retention）、AD VALUE（細節未確認）。</li>
+<li><b>SocialBakers 獨有</b>：客服表現（Socially Devoted：回應率、平均回應時間）、社群分析（聲量份額 Share of Voice、前 100 名互動創作者）。</li>
+</ol>
+<p><b>名詞中英對照</b>：Engagement Matrix 參與矩陣；Fan-retention 粉絲維持率；Share of Voice 聲量份額；Response Rate 回應率</p></div></details>
+<details class="item" id="n32"><summary><span class="t">Crimson Hexagon Brand monitor consumer insights</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/FEG%20content%20strategy%20n%20tool/Crimson%20Hexagon%20Brand%20monitor%20consumer%20insights.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b>：高階工具 Crimson Hexagon（範例：iPhone 發表的討論與負面情緒分析，圖表未確認）；低階工具 Hootsuite、Social Mention（似乎只對 Blog 和 Bookmarks 效果較好）。</p></div></details>
+<details class="item" id="n33"><summary><span class="t">Talkwalker</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/SM%20analytics/Talkwalker.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：免費社群搜尋工具 Talkwalker，以全球與台灣的「Starbucks」為例（2018 年 6 月）。</p>
+<p><b>重點</b>：可跨所有社群追蹤 hashtags 與品牌提及，看互動、觸及、情緒；可依媒體類型、國家、語言、裝置、情緒、人口統計、主題、影響者、性別、地點篩選，並比較與列出貼文。圖表未確認。</p></div></details>
+</section>
+<section class="grp" id="tt"><h2>TikTok 與 LINE <small>2 份</small></h2>
+<details class="item" id="n6"><summary><span class="t">Celeste TikTok 2023</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing%20YouTube/Celeste%20TikTok%202023.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：TikTok 趨勢與統計、實作設定（個人檔案、拍片、商業帳號、影片範本）以及 TikTok Shop（創作者與賣家）的講義大綱（Celeste Ng，2023 年 12 月更新）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>趨勢與統計（數據未確認）</b>：投影片有 Trends、What?、Statistics 標題和來源（Google Trends 2022、Influencer Marketing Hub、MacRumors 2021 最多下載 App），但圖表和數字不在轉檔文字裡（可能是截圖）。</li>
+<li><b>實作主題</b>：編輯個人檔案與錄影片、商業帳號（BUSINESS account）、個人／網紅帳號，Slides 19–21 有影片範本（Video templates）；操作細節未確認。</li>
+<li><b>TikTok Shop</b>：對網紅或品牌的要求、創作者端（for Creator）、賣家端（for Seller），來源 <a href="http://shop.tiktok.com/business/us%EF%BC%9B%E9%96%80%E6%AA%BB%E3%80%81%E6%8A%BD%E6%88%90%E3%80%81%E6%B5%81%E7%A8%8B%E6%9C%AA%E7%A2%BA%E8%AA%8D%E3%80%82">shop.tiktok.com/business/us；門檻、抽成、流程未確認。</a></li>
+</ol>
+<p><b>名詞中英對照</b>：Trends 趨勢；BUSINESS account 商業帳號；Personal / Influencer account 個人／網紅帳號；TikTok Shop (for Creator / for Seller) TikTok 商店（創作者端／賣家端）；Video templates 影片範本</p></div></details>
+<details class="item" id="n7"><summary><span class="t">Celeste LINE online stores 2021</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Online%20Stores/Celeste%20LINE%20online%20stores%202021.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：以 NakedFashions 為例，LINE 官方帳號申請、管理後台（Account Manager）各功能與頁面設定的步驟大綱（2023 年 12 月更新）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>申請與介面</b>：Slides 2–9 為 LINE 商業帳號申請（<a href="http://account.line.biz/signup%EF%BC%89%E8%88%87%E4%BB%8B%E9%9D%A2%EF%BC%9B%E6%AC%84%E4%BD%8D%E8%88%87%E6%AD%A5%E9%A9%9F%E6%98%AF%E6%88%AA%E5%9C%96%EF%BC%8C%E6%9C%AA%E7%A2%BA%E8%AA%8D%E3%80%82">account.line.biz/signup）與介面；欄位與步驟是截圖，未確認。</a></li>
+<li><b>群發／貼文（Broadcast / Posting）</b>：Slides 10–15，從 Account Manager 首頁群發、貼文、看結果；細節未確認。</li>
+<li><b>檔案頁設定（Profile）</b>：Slides 16–19 以 @750cfepg 示範選範本（TEMPLATE）、個人化頁面、加外掛元件（Coupon 優惠券、showcase 展示區）。</li>
+<li><b>其他功能</b>：Home、Insights（數據分析）、Auto Response（自動回覆）、Greeting（歡迎訊息）、Chat、Profile、VOOM（Slides 27–29）。Slide 23 有自動回覆範例（人力不足無法即時回覆、會盡快服務）。</li>
+</ol>
+<p><b>名詞中英對照</b>：LINE Official Account LINE 官方帳號；Account Manager 帳號管理後台；Broadcast 群發訊息；Insights 洞察／數據分析；Auto Response / Greeting 自動回覆／歡迎訊息；VOOM（未確認，講義只有標題）</p></div></details>
+</section>
+<section class="grp" id="yt"><h2>YouTube <small>6 份</small></h2>
+<details class="item" id="n8"><summary><span class="t">Celeste YouTube 2021</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing%20YouTube/Celeste%20YouTube%202021.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：YouTube 行銷基本實務、選題與影片風格、標題／縮圖與軟硬體工具、描述／標籤與時間軸、三點打光（2023 年 8 月更新）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>基本實務與選題</b>：引 Benjamin Wilson（Udemy）：鎖定特定受眾、大量拍片從做中學（例：每 3 個月 100 支或至少每週 2 支；多數 1 萬訂閱頻道有數百支影片）、維持排程與問責。爆紅影片通常沒有特定搜尋詞（例 Gangnam Style 逾 42.8 億次觀看）；選題工具 Google Trends。</li>
+<li><b>影片風格 4 種</b>：Talking head（露臉口播）、Screen sharing（螢幕錄影）、White board（白板動畫）、In-game Screen sharing（遊戲實況）。縮圖用 Photoshop、Canva；標題分 SEO title 與 Viral title。</li>
+<li><b>軟硬體</b>：OBS（免費）、Screenflow（只限 Mac）、Camtasia（PC）；麥克風 iRig Mic HD2、防噴網 Samson PS01、懸臂架 Rode PSA1；必備：Camera、Microphone、tripod、Lighting、Software。</li>
+<li><b>描述、標籤、排程</b>：標題、描述、標籤要彼此高度相關；用 VidIQ 找有效 hashtags；描述放時間軸（timestamps）；排程與批次製作（scheduling and batching）。</li>
+<li><b>三點打光</b>（No Film School）：Key Light 主光（最強、直接，分 high key／low key）、Fill Light 補光（主光對面、較弱、消除陰影）、Backlight 背光（後方高處，分離主體與背景；後方帶角度叫 kicker）。</li>
+</ol>
+<p><b>名詞中英對照</b>：Talking head video 露臉口播影片；Screen sharing video 螢幕錄影影片；SEO title / Viral title SEO 標題／爆紅標題；Pop filter 麥克風防噴網；Video timestamps 影片時間軸；Key / Fill / Backlight (kicker) 主光／補光／背光；Scheduling and batching 排程與批次製作</p></div></details>
+<details class="item" id="n9"><summary><span class="t">Building a successful YouTube Channel</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing%20YouTube/Building%20a%20successful%20YouTube%20Channel.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：從定位受眾、吸引觀看三步驟、基礎影片 SEO 與品質觀看數，到推廣與導向銷售的 YouTube 頻道經營（引 QuickSprout 2016，2021 年 12 月更新）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>定義受眾 3 面向</b>：對象類型（跟產品買家一致，越聚焦越好，不能同時顧初學者和專家）、他們想達成的目標、偏好的形式（教學、策略總覽、示範、產品評測）。</li>
+<li><b>吸引觀看 3 步驟</b>：Content（聚焦解決問題或娛樂其一）、Quality（打光、清晰、專業感；可找 Upwork、Guru 自由工作者或用 Doodly、Mango Animate）、Quantity（穩定定期產出）。</li>
+<li><b>基礎影片 SEO</b>：適合關鍵字如 tutorial、review、how to、what is。內部因素：關鍵字放標題（1 次）、描述（1–2 次）、標籤。外部因素：觀看時間占比（50%–60% 看完算很好）、總觀看數、讚／倒讚比、觀看轉訂閱率、收藏分享、留言（權重較低）。建議給約 1 年觀察。</li>
+<li><b>品質觀看數（quality views）</b>：對演算法來說「0 到 2,000 次」的差距大於「2,000 到 200,000 次」；先替每支影片拿到最初數百到數千次觀看。</li>
+<li><b>推廣 4 種</b>：交叉推廣（當同利基 YouTuber 的來賓）、Email 訂閱者與部落格嵌入、Email 外展（找頂尖部落客分享）、廣告（每千次觀看約 10–30 美元，初期可先花 50 美元）。</li>
+<li><b>導向銷售</b>：目的是銷售不是觀看數；影片加訂閱 CTA、描述放著陸頁連結收集 Email。（Slide 30 用 Google Adwords 設 CTA 是 2016 年資訊，現在是否適用未確認。）</li>
+</ol>
+<p><b>名詞中英對照</b>：Internal / External factor 內部／外部因素；Audience retention 觀眾續看率；Quality views 品質觀看數；Cross-promotion 交叉推廣；Email outreach 電子郵件外展；Sales funnel 銷售漏斗；Landing page 著陸頁</p></div></details>
+<details class="item" id="n10"><summary><span class="t">SMM Chapter 9 Creating a YouTube Strategy (modified)</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/ppt%20files/SMM%20Chapter%209%20Creating%20a%20YouTube%20Strategy%20(modified).pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：YouTube 行銷效益、訂閱與推廣策略、病毒式影片類型與特徵、播種規劃、收益試算與指標（Shiv Singh, 2017 與網路來源，2023 年 12 月更新）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>效益與統計</b>：統計圖表數字不在轉檔文字中（未確認）。行銷效益 4 點：能見度（Visibility）、品牌識別（Branding）、固定版位（Fixed placement options）、內建 SEO（Google 會顯示 YouTube 影片）。</li>
+<li><b>推廣 6 招</b>：客製化頻道主頁並連結網站；自定內容（YouTube 影片平均 4 分 20 秒）；標籤與分類（標籤不限數量，metadata 讓影片被搜尋）；影片回覆（P&amp;G Old Spice 使銷售翻倍）；行動呼籲（前幾秒可用可點擊註解）；開頭要有火力（平均 20%–30% 觀眾中途流失）。</li>
+<li><b>研究室成果</b>：Lai &amp; Ng（2020）以速食業 YouTuber TGOP 與 WawaKu、93 份有效問卷，發現影響購買意願的因素：YouTuber 個人特質、訂閱數、影片資訊豐富度（information richness）、購買經驗。</li>
+<li><b>病毒式影片</b>：兩種類型：Organic（自然爆紅，例 Gangnam Style 逾 20 億次）與 Seeded（付費播種，例 Dior、Chanel；公司 Sharethrough、TubeMogul、Tubular，沒有爆紅保證）。6 項特徵：新鮮獨特、預算允許用名人、超現實（surreal）、喚起情緒（敬畏、憤怒、娛樂、厭惡）、簡短（有時 10 秒）、不要像廣告（Dove 素描、Lipton）。播種規劃：鎖定網紅、創造共鳴、發到社群、寄熱門 Email 名單、買廣告、部落客置入、與 YouTube 明星結盟、贈品活動。</li>
+<li><b>收益試算（講義標「In the Past」）</b>：Google 把 AdSense 收益 68% 分給創作者；廣告主每次觀看付 0.10–0.30 美元（平均 0.18）。1,000 次觀看約 150 人看廣告 → 150 × 0.18 = 27 美元，Google 留 32%（9 美元），頻道拿 18 美元。現行分潤是否改變未確認。</li>
+<li><b>指標（YouTube Insights，舊稱）</b>：曝光、點擊播放、點擊率、四分位觀看（quartile viewed）、讚／觀看／留言、人口統計、地區、流量來源、觀看時長。</li>
+</ol>
+<p><b>名詞中英對照</b>：Video responses 影片回覆；Clickable annotations 可點擊註解；Information richness 資訊豐富度；Organic / Seeded viral video 自然／付費播種病毒影片；Surreal 超現實；Arouse emotions 喚起情緒；AdSense revenue AdSense 廣告收益；Click-through rate (CTR) 點擊率；Quartile viewed 四分位觀看</p></div></details>
+<details class="item" id="n40"><summary><span class="t">YouTube stat 2018</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/YouTube%20stat%202018.ppt" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b></p>
+<ol>
+<li>月活 19 億、88 國 76 種語言，世界第二大搜尋引擎；62% 男性、80% 在美國以外；美國青少年 96% 用 YouTube（FB 76%）。</li>
+<li>Google 2006 年以 16.5 億美元收購；講義記年營收 130 億美元；收入最高的 YouTuber 2017 年合計賺 1.27 億美元。</li>
+<li>講義同時寫「每天看 1.5 億小時」和「每天看 10 億小時」，來源不一致，哪個正確未確認。20% 用戶前 10 秒沒被吸引就離開。</li>
+</ol></div></details>
+<details class="item" id="n41"><summary><span class="t">YouTube Taiwan Top10 YouTuber 2018</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/YouTube%20Taiwan%20Top10%20YouTuber%202018.ppt" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b>：只有 SocialBlade 台灣訂閱前 10 名的來源連結（2018/11/29），名單是截圖，未確認。</p></div></details>
+<details class="item" id="n42"><summary><span class="t">YouTube top ad in 2017</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/YouTube%20top%20ad%20in%202017.ppt" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b>：2017 熱門廣告：Samsung India Service #SamsungService、MISS DIOR 新淡香精、Levi's "Circles"、Mr. Clean 2017 Super Bowl 廣告；另列 2016 的 Macy's Old Friend、Doritos Ultrasound。觀看數未確認。</p></div></details>
+</section>
+<section class="grp" id="fb"><h2>Facebook <small>8 份</small></h2>
+<details class="item" id="n11"><summary><span class="t">SMM Chapter 7 Exploring SMM Strategies for Facebook (modified)</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/ppt%20files/SMM%20Chapter%207%20Exploring%20SMM%20Strategies%20for%20Facebook%20(modified).pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：Facebook 行銷基本概念、成效指標、Page／Group／Community Page 差異，以及發布媒體、活動與優惠、社團與品牌應用程式（Shiv Singh, 2017、Hootsuite 等，2023 編輯）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>基本概念</b>：統計圖表數字不在文字裡（未確認）。粉絲頁 Timeline（動態牆）是核心，可串聯部落格、Twitter、電子報；發文到粉絲頁有潛在 SEO 優勢；可用地圖與貼文鎖定觸及在地客戶。</li>
+<li><b>成效指標</b>：按讚數只是某時間點的興趣指標，不能當唯一標準；要搭配 Facebook Insights 的觸及率（Reach）與參與率（Engagement）。</li>
+<li><b>Page／Group／Community Page</b>：<ul>
+<li>Page（粉絲專頁）：像品牌門面，廣播式（push）推播，按讚預設追蹤但不保證看到貼文。</li>
+<li>Group（社團）：較私密，可關聯粉絲頁培養高互動社群（Glamour UK：粉絲頁逾 300 萬讚，社團 Glamour Beauty Club 1 萬成員但每日互動 90%，是「超級粉絲」）；可設公開／審核／私密；社團貼文在動態消息較優先，但互動不會分享給好友，管理員幾乎沒有分析工具。</li>
+<li>Community Page（社群專頁）：不由單一作者管理、不代表公司，討論共同興趣（例 Cheese、Ultimate Frisbee），故事不會出現在 News Feed。</li>
+</ul>
+</li>
+<li><b>發布媒體</b>：貼文（含地點）、相簿（每本最多 200 張，本數不限）、投影片／影片／Podcast 連結、串接 Twitter 與部落格（該串接現在是否可用未確認）。</li>
+<li><b>活動、優惠與應用程式</b>：活動附地圖、可列印優惠券、競賽贈品（過期要下架）、用 Facebook Developers 在粉絲頁建應用程式。</li>
+</ol>
+<p><b>名詞中英對照</b>：Timeline 動態牆；Facebook Insights 洞察報告；Reach / Engagement 觸及率／參與率；Page / Group / Community Page 粉絲專頁／社團／社群專頁；Superfans 超級粉絲；Push method 推播方式；News Feed 動態消息</p></div></details>
+<details class="item" id="n12"><summary><span class="t">3 Creating NF Facebook event EDU</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing%20FB/3%20Creating%20NF%20Facebook%20event%20EDU.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：以 NakedFashions 為例，在 Facebook 建立活動（Event）的步驟（2017 年 12 月）。</p>
+<p><b>重點</b>：點 event → Create event → 輸入活動詳細資訊（共 5 頁）；欄位與畫面是截圖，未確認。</p></div></details>
+<details class="item" id="n13"><summary><span class="t">3 Creating NF Facebook Offer EDU</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing%20FB/3%20Creating%20NF%20Facebook%20Offer%20EDU.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：以 NakedFashions 為例，在 Facebook 建立優惠（Offer）的步驟（2018 年 1 月）。</p>
+<p><b>重點</b>：點 offer → Create offer → 新增優惠詳細資訊（共 2 頁）；欄位與畫面未確認。</p></div></details>
+<details class="item" id="n14"><summary><span class="t">3 Facebook Live (v4) EDU</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing%20FB/3%20Facebook%20Live%20(v4)%20EDU.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：以 2017 年 NakedFashions 實務訓練成果展（12/7，元智六館玻璃屋）為例，Facebook 直播從預告、現場互動、抽獎到開播存檔的完整流程（NakedFashions Team, 2017）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>架構</b>：(A) 事前預告；(B-1) 現場按讚送喜憨兒基金會手工餅乾；(B-2) 現場 Q&amp;A 答對送餅乾；(C) 分享直播影片抽免費商品；(D) 實際直播步驟。</li>
+<li><b>事前預告</b>：前一天（12/6）或當天提前半小時到一小時發文，寫主題、日期、時間、地點、內容、抽獎說明。</li>
+<li><b>直播貼文</b>：另寫抽獎期間（例 12/8–12/10）、公布方式（留言板公告並私訊得獎者）、領取方式（內壢火車站或元智面交）。</li>
+<li><b>直播 SOP</b>：12:00 開場繞場 → 中段聊專題經驗、宣傳粉絲頁 → 13:00 結語 → 14:00 Q&amp;A（5 題，限答對名額）。</li>
+<li><b>實際 8 步驟</b>：登入 → 點 Live → 貼上直播文 → Start → Invite your friends → Done → 結束時 Finish → 存影片（自動變成貼文加影片）。</li>
+</ol>
+<p><b>名詞中英對照</b>：Live preview 直播事前預告；Live post 直播貼文；Random lucky draw 隨機抽獎；Live SOP 直播流程</p></div></details>
+<details class="item" id="n15"><summary><span class="t">3 Facebook-lottery v3 EDU</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing%20FB/3%20Facebook-lottery%20v3%20EDU.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：比較四款 Facebook 粉絲專頁留言抽獎工具的流程與缺點，附得獎公告範例（NakedFashions Team, 2017）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>留言抽籤小助手（comment_helper）</b>：取得貼文固定網址 → 選抓留言或按讚（預設排除重複留言，可只顯示有 Tag 人的留言）→ 首次授權 → 輸入人數抽獎 → 可匯出 Excel。</li>
+<li><b>Luckydog 開獎機</b>：輸入獎品、活動、主辦單位 → 匯入網址 → 開獎截圖。缺點：流程太複雜。</li>
+<li><b>發燒互動（</b><a href="http://feversocial.com"><b>feversocial.com</b></a><b>）</b>：註冊、建立主辦單位與「FB 貼文抽獎」活動 → 設定獎項 → 抽獎截圖。缺點：要授權、流程太複雜。</li>
+<li><b>線上幸運抽獎（</b><a href="http://sample.diary.tw/lucky-draw%EF%BC%89"><b>sample.diary.tw/lucky-draw）</b></a>：輸入號碼範圍與獎項，一次抽一人。缺點：流程太複雜。</li>
+<li><b>得獎公告</b>：公布活動期間與名單，請得獎者在截止前私訊確認面交（內壢火車站或元智，週末不面交）。這四款工具現在是否還能用未確認。</li>
+</ol>
+<p><b>名詞中英對照</b>：Facebook Lottery 留言抽獎程式；Post-URL 貼文固定網址；Lucky draw 線上抽獎；Drawbacks 缺點</p></div></details>
+<details class="item" id="n16"><summary><span class="t">Celeste FB Messenger Chatbot</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20FB%20Messenger%20n%20Chat/Celeste%20FB%20Messenger%20Chatbot.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：以 NakedFashions 為例，在粉絲專頁設定 Messenger 聊天機器人（品牌公用服務）的步驟（2021 年 12 月）。</p>
+<p><b>重點</b></p>
+<ol>
+<li>設定都在粉絲頁後台 Settings → Messaging（Slide 2 另列 Settings → FB Badges）。</li>
+<li>一般回覆（General Response）：Slides 4–6，模板內容未確認。</li>
+<li>開始對話（Start Conversation）：啟用 <a href="http://m.me">m.me</a> 連結與常見問題，設定網頁用 chat plugin、複製 code snippet 以後嵌入自有網站。</li>
+<li>對話中與最終檢查：檢查「Get Started」按鈕流程、看客戶端與後台畫面；細節未確認。</li>
+</ol>
+<p><b>名詞中英對照</b>：Chatbot 聊天機器人；Brand utility apps 品牌服務型應用程式；Chat plugin 聊天外掛；Code snippet 程式碼片段</p></div></details>
+<details class="item" id="n34"><summary><span class="t">Facebook brand app</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/Facebook%20brand%20app.ppt" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b>：只有封面（Hootsuite 2018）和 example 標題頁，各品牌 App 畫面是截圖，內容未確認。</p></div></details>
+<details class="item" id="n35"><summary><span class="t">Facebook stat 2018</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/Facebook%20stat%202018.ppt" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：引 Hootsuite（2018）整理 Facebook 用戶、行動、商業、廣告、影音統計（2018 年 11 月）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>用戶</b>：月活 22.3 億；全球網站造訪量第 3（Google、YouTube 之後）；88% 用戶用行動裝置；全球滲透率 22.9%；美國 65 歲以上用戶成長到 41%；美國廣告受眾 2.1 億（印度 2.7 億第一）。</li>
+<li><b>使用時間</b>：66% 月活用戶每天登入；美國人每天 58 分鐘在 FB（IG 53 分鐘）。</li>
+<li><b>商業</b>：8,000 萬中小企業粉絲頁，600 萬投廣告；98% B2C、89% B2B 企業用 FB；78% 美國消費者在 FB 發現零售商品；30% 行銷人員認為 FB 廣告 ROI 最高（Google Search 48% 第一）。</li>
+<li><b>廣告與觸及</b>：只有 31% 企業用 Messenger（月活 13 億、約 30 萬聊天機器人）；貼文平均互動率 3.91%、自然觸及 6.4%；2018 Q2 廣告單價 +17%、曝光 +21%；用戶每月平均點 8 次廣告（女 10、男 7）；行動廣告營收年增 50%。</li>
+<li><b>影音</b>：FB 占 2018 數位影音廣告支出 24.5%；1.5 億人用 Facebook Stories（IG Stories 4 億）。</li>
+</ol>
+<p><b>名詞中英對照</b>：Global penetration 全球滲透率；Organic reach / Engagement rate 自然觸及率／互動率；Digital ad ROI 數位廣告投資報酬率；Ad impressions 廣告曝光數</p></div></details>
+</section>
+<section class="grp" id="ig"><h2>Instagram <small>7 份</small></h2>
+<details class="item" id="n17"><summary><span class="t">SMM Chapter 14 Delving into Instagram (modified)</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/ppt%20files/SMM%20Chapter%2014%20Delving%20into%20Instagram%20(modified).pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：IG 視覺行銷特性與基本功能（限時動態、Hashtag 工具）、企業內容類別與策劃分享、電腦端工具 Iconosquare（Shiv Singh, 2017 等，2023 年 12 月更新）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>簡介與數據</b>：2012 年 7 月被 Facebook 收購，行動端視覺行銷 App，內建濾鏡。2018 年 IG 行動廣告淨收入預估 68.4 億美元（2016 年 18.6 億）；IG 貼文互動比 Facebook 多 23%；93% 知名精品品牌（Chanel、Estée Lauder、Cartier）在 IG（L2-Intelligence）。多張圖表數字不完整（未確認）。</li>
+<li><b>限時動態（Stories）</b>：類似 Snapchat Stories，保留 24 小時；2016 年 10 月推出，可直播、做 Boomerang（Facebook Stories 2017 年 2 月推出，當時沒有 Boomerang）。可加 GIPHY、地點、貼圖、濾鏡。</li>
+<li><b>介面與 Hashtag 工具</b>：五個圖示 Home、Search、+、Following、Your photos。工具：Talkwalker（免費，跨平台追蹤提及、hashtags、互動、觸及、情緒）、RiteTag（檢查 hashtag 是否過度使用）、Tagboard（特定 hashtag 追蹤看板）。</li>
+<li><b>企業內容 7 類</b>：社區合作、社區成員照片、員工寵物、比賽、員工特色（最長 15 秒問候影片）、請求產品改進、鼓舞人心的照片。要策劃分享他人內容（curating and sharing），只發自己照片等於自言自語。</li>
+<li><b>Iconosquare</b>：在電腦大螢幕管理 IG；講義說 40% 的《財富》1000 強企業使用。</li>
+</ol>
+<p><b>名詞中英對照</b>：Visual Marketing 視覺行銷；Instagram Stories 限時動態；Boomerangs 類 GIF 循環短片；Hashtags 主題標籤；Curating and sharing 策劃和分享；Prestige brands 精品品牌</p></div></details>
+<details class="item" id="n18"><summary><span class="t">IG 2018 Fortune 500</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/IG%202018%20Fortune%20500.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：引 Smart Insights（2018）說明美國《財富》500 強使用 IG 的概況。</p>
+<p><b>重點</b>：截至 2017 年，50% 的美國 Fortune 500 企業使用 Instagram。Slides 3–5 的細項圖表不在文字裡（未確認）。</p></div></details>
+<details class="item" id="n19"><summary><span class="t">Iconosquare</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/SM%20analytics/Iconosquare.pptx" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：社群分析工具 Iconosquare（類似 SocialBakers）在電腦端管理 IG 與 Facebook 的功能操作（2018 整理）。</p>
+<p><b>重點</b></p>
+<ol>
+<li>Instant IG Audit（即時 IG 健檢）：只適用 IG 商業帳號，連結帳號後到 Gmail 收健檢報告；報告項目未確認。</li>
+<li>SMMartbox（<a href="http://smmartbox.iconosquare.com">smmartbox.iconosquare.com</a>）：內容未確認。</li>
+<li>Analyze：在電腦端看 IG 與 Facebook 分析畫面；指標細節未確認。</li>
+</ol>
+<p><b>名詞中英對照</b>：Social media analytics tool 社群分析工具；Instant IG Audit 即時 IG 健檢；IG Business Account IG 商業帳號</p></div></details>
+<details class="item" id="n36"><summary><span class="t">IG eg shoppable post n priv policy</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/IG%20eg%20shoppable%20post%20n%20priv%20policy.ppt" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b>：只有「examples」（2 頁）和「privacy policy」（4 頁）標題，範例和條款都是截圖，內容未確認。</p></div></details>
+<details class="item" id="n37"><summary><span class="t">IG how to sell on IG</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/IG%20how%20to%20sell%20on%20IG.ppt" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：引 HubSpot（2018）說明 IG 可購物貼文（Shoppable Posts）的設定、導購與成效（2018 年 12 月）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>四步驟</b>：商業檔案連 Facebook Catalog → 商店連 IG 商業帳號 → 在貼文標記商品 → 把貼文轉成購買。</li>
+<li><b>資格（2018 年）</b>：限 9 國（美、加、巴西、英、德、法、義、西、澳，當時沒有台灣），要 IG 商業帳號、最新 App、賣符合政策的實體商品。現在的規定未確認。</li>
+<li><b>連目錄兩種方式</b>：Facebook Business Manager 建目錄；或透過 Shopify、BigCommerce 串接。</li>
+<li><b>審核與數量</b>：審核數小時到數天；建議至少 9 篇可購物貼文才開 Shop 分頁；單張圖最多標 5 件商品，輪播最多 20 件。</li>
+<li><b>轉換與分析</b>：用 UGC（千禧世代對 UGC 信任度比其他媒體高 50%，例 Madewell）和網紅；IG 商業分析看商品瀏覽與點擊。</li>
+</ol>
+<p><b>名詞中英對照</b>：Facebook Catalog 商品目錄；Business Manager 企業管理平台；Shoppable post 可購物貼文；Carousel post 輪播貼文</p></div></details>
+<details class="item" id="n38"><summary><span class="t">IG stat 2018</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/IG%20stat%202018.ppt" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>重點</b>：2018 年 6 月 IG 破 10 億用戶，80% 在美國以外；美國用戶 59% 在 30 歲以下；每天 42 億次按讚、9,500 萬篇貼文、2.5 億人用 Stories；60% 用戶在 IG 找新商品。（講義口語註記「很多 IG 用戶都很有錢」，沒有收入數字，未確認。）</p></div></details>
+<details class="item" id="n39"><summary><span class="t">IG Stories for Business</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20SM%20marketing/IG%20Stories%20for%20Business.ppt" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：引 Later（2018）介紹企業怎麼用 IG 限時動態、互動貼圖、連結導流與製作分析工具（2018 年 12 月）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>拍攝編輯</b>：短按拍照、長按錄影（最多 10 秒），有 Type、Live、Boomerang、Superzoom、Rewind、Hands-free；可加文字、@ 標記、# 標籤、畫筆、濾鏡、貼圖（地點、hashtag、提及、投票、表情滑桿、問答）。</li>
+<li><b>策略</b>：上 Explore 探索頁可帶來新追蹤者；限動只存 24 小時且在最上方，不必太糾結發文時間；頻率「令人期待但不厭煩」，趣味與促銷混合。</li>
+<li><b>導流與互動</b>：加地點與 hashtag 貼圖提升曝光；Links 直接導到著陸頁；@ 標記適合抽獎；Paid partnership 標記贊助品牌；投票、滑桿、問答收集回饋；直播後可分享重播。</li>
+<li><b>工具</b>：Storeo（長影片切成 15 秒片段）、Boomerang、Canva 限動範本。</li>
+<li><b>成效</b>：IG 內建 Insights 只留限動數據 2 週；付費 Later 可看 3 個月（曝光、觸及、完播率、回覆數）。</li>
+</ol>
+<p><b>名詞中英對照</b>：Explore page 探索頁；Poll / Emoji slider / Question sticker 投票／表情滑桿／問答貼圖；Paid partnership 付費合作；Completion rate 完播率</p></div></details>
+</section>
+<section class="grp" id="res"><h2>老師的研究 <small>2 份</small></h2>
+<details class="item" id="n43"><summary><span class="t">Celeste ICIS 2013 (for IM238)</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/frm%20z%20Social%20TOOLs%20n%20Measure/Celeste%20ICIS%202013%20(for%20IM238).ppt" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：ICIS 2013 研究中論文：企業經營 Facebook 粉絲頁的最佳實踐如何影響品牌資產（Ng &amp; Wang, 2013）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>研究問題</b>：社群媒體對商業績效有正有負，本研究看哪些最佳實踐能幫企業取得品牌資產（Brand equity：知名度與形象）。</li>
+<li><b>樣本</b>：16 家在 FB 經營 3 年以上的企業（如 Kodak、American Express、Skittles、Levi's、Nike、Sydney Opera House）。</li>
+<li><b>10 項最佳實踐（16 家中做到的家數）</b>：APP 創新應用 14、CON 個人化創意內容 16、EXT 外部連結 16、FBF 善用 FB 功能 15、FRE 頻繁更新 9、INT 與粉絲互動 15、RES 即時回應與處理負評 13、SEG 受眾區隔 10、STO 整合線上商店 15、VAL 提供實用價值 8。</li>
+<li><b>理論</b>：社群媒體策略（SMS）、會員發展框架（MDF，Hagel &amp; Armstrong 1997）、媒體豐富度理論（MRT，Daft et al. 1987：回饋即時性、多重線索、語言多樣性、個人化）。</li>
+</ol>
+<p><b>名詞中英對照</b>：Best practice 最佳實踐；Brand equity 品牌資產；Member development framework 會員發展框架；Media richness theory 媒體豐富度理論</p></div></details>
+<details class="item" id="n44"><summary><span class="t">Celeste Research and Consulting on DM</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/Celeste%20Research%20and%20Consulting%20on%20DM.pdf" target="_blank" rel="noopener">看原文講義</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：吳思佩（Celeste Ng）老師的數位與社群行銷研究附錄（2013–2017）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>附錄 1</b>：各產業最佳實踐重要性長條圖（Ng &amp; Wang, 2013），項目有價值提供、更新頻率、細分讀者、即時反應、網上商店、與粉絲互動、FB 功能利用、外部連結、PO 文內容；各條數值未確認。</li>
+<li><b>附錄 2</b>（Ng, 2014，108 個美國頂尖商業 FB 粉絲頁）：硬效益：銷售量、銷售業績、廣告轉換率、投資回報率、擴大市場、較便宜廣告費。軟效益：粉絲 52%、參與 36%、曝光 32%、商機 27%、公司網站流量 17%、點閱率 15%、讚 12%、品牌知名度 9%、活躍使用者 3%、實體店面流量 2%、下載促銷資料 1%。</li>
+<li><b>附錄 3</b>（Lin &amp; Ng, 2013）：FB 虛擬社群會員發展 4 階段：吸引會員 → 促進參與 → 建立忠誠 → 獲取價值。</li>
+<li><b>附錄 4</b>（Ng, 2017, PACIS）：粉絲參與管理流程圖只有標題，內容未確認。</li>
+</ol>
+<p><b>名詞中英對照</b>：Hard / Soft Benefits 硬／軟效益；Business leads 商機；Click through rate 點閱率</p></div></details>
+</section>
+<footer>學生改版提案的試做頁，不是課程官方網站。內容來自老師課程網站上的講義，版權屬原作者。</footer>
+</main>
+<script>
+const q = document.getElementById('q');
+q.addEventListener('input', () => {
+  const v = q.value.trim().toLowerCase();
+  for (const d of document.querySelectorAll('.item')) {
+    const hit = !v || d.textContent.toLowerCase().includes(v);
+    d.classList.toggle('hide', !hit);
+    if (v && hit) d.open = true;
+  }
+  for (const g of document.querySelectorAll('.grp'))
+    g.classList.toggle('hide', !g.querySelector('.item:not(.hide)'));
+});
+</script>
+</body>
+</html>

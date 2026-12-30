@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>第 14 週中文重點（試做）｜IM241</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#221f1c);--ink:light-dark(#141210,#eee8e1);--mute:light-dark(#5d5750,#a79f96);--rule:light-dark(#cfc9c1,#3a3530);--brick:light-dark(#c8371e,#ec6a4e);--brick-soft:light-dark(#f6ddd6,#3b231d);--ok:light-dark(#2f5f4f,#8cc5b0)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+h1,h2{margin:0;line-height:1.15}
+p{margin:0}
+.wrap{max-width:880px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px) 64px}
+.back{display:inline-block;margin-bottom:18px;font-size:15px}
+h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;letter-spacing:-.01em}
+.tag{display:inline-block;margin-bottom:10px;padding:2px 10px;border:1px solid var(--rule);border-radius:99px;font-size:13px;color:var(--mute)}
+.lead{margin-top:10px;color:var(--mute);max-width:62ch}
+.ai-box{margin-top:18px;padding:14px 16px;border-left:4px solid var(--brick);background:var(--brick-soft);border-radius:0 8px 8px 0}
+.ai-box b{display:block;margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:15px;color:var(--mute)}
+.stats b{color:var(--ink);font-size:18px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav.toc a{padding:6px 12px;border:1px solid var(--rule);border-radius:99px;background:var(--panel);text-decoration:none;font-size:14px}
+nav.toc a:hover{border-color:var(--brick)}
+.find{margin-top:16px}
+.find input{width:100%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}
+.grp{margin-top:36px}
+.grp h2 a{font-size:13px;font-weight:400;margin-left:10px;color:var(--mute)}
+.grp h2{font-size:22px;font-weight:700;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.grp h2 small{font-size:14px;font-weight:400;color:var(--mute);margin-left:6px}
+.gnote{margin-top:8px;color:var(--mute);font-size:14px}
+.item{border-bottom:1px solid var(--rule);background:transparent}
+.item summary{display:flex;align-items:center;gap:10px;min-height:52px;padding:10px 2px;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary::before{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);transition:transform .15s}
+.item[open] summary::before{transform:rotate(45deg)}
+.item .t{flex:1;font-weight:500}
+.flag:empty{display:none}
+.flag{flex:none;font-size:12px;color:var(--mute);border:1px solid var(--rule);border-radius:99px;padding:0 8px}
+.body{padding:2px 2px 18px 21px}
+.src{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:10px}
+.ai{font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-size:14px;font-weight:500;text-decoration:none}
+.btn:hover{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn.ph{background:transparent;color:var(--mute);border:1px dashed var(--rule)}
+.dead{color:var(--mute);font-size:15px}
+.body p{margin:8px 0}
+.body ol,.body ul{margin:6px 0;padding-left:1.3em}
+.body li{margin:3px 0}
+.body code{overflow-wrap:anywhere;font-size:.9em;padding:0 4px;border-radius:4px;background:var(--panel)}
+.body table{border-collapse:collapse;font-size:14px}
+.body h4,.body h5{margin:12px 0 4px;font-size:15px}
+.hide{display:none}
+.thin{color:var(--mute);font-size:15px}
+footer{margin-top:48px;color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="./">← 回課程首頁</a>
+<p class="tag">學生自製讀書輔助・非官方頁面</p>
+<h1>第 14 週中文重點（試做）</h1>
+<p class="lead">把第 14 週的英文講義整理成中文重點，方便先看懂再讀原文。每份都附老師原始講義：PowerPoint 用微軟線上檢視器打開，不用下載。</p>
+<div class="ai-box"><b>AI 輔助整理，僅供參考，以原文講義為準。</b>由 Gemini 從講義文字整理、Claude 抽查數字。講義裡的圖表多半是截圖，讀不到的地方標「未確認」，沒有用猜的補。</div>
+
+<nav class="toc" id="top" aria-label="分類"><a href="#w14">網路商店；SEM、SEO、GEO（24）</a></nav>
+<div class="find"><input id="q" type="search" placeholder="搜尋講義名稱或重點，例如 SEO、Hashtag、YouTube" aria-label="搜尋講義"></div>
+<section class="grp" id="w14"><h2>網路商店；SEM、SEO、GEO <small>24 份</small><a href="#top">回目錄 ↑</a></h2>
+<p class="gnote">原課程網站投影片頁第 14 週列出的檔案。講義由 Gemini 桌面版整理、Claude 抽查。</p>
+<details class="item" id="w14-1"><summary><span class="t">Self-learning（IM241 Self Learning）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/IM241%20Flipped%20Classroom%20n%20Self-study/IM241%20Self%20Learning.pdf" target="_blank" rel="noopener">看原文講義（PDF）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：彙整 IM241 課程共 7 份 NotebookLM／Gemini Notebook 互動式自學測驗連結與 QR code，涵蓋第 2 至第 14 週核心數位行銷主題（原檔註明僅供校內教學使用、請勿未經許可散布）。</p>
+<p><strong>重點</strong></p>
+<ol>
+<li>本份 PDF（2026 年 9 月編製，Celeste SP Ng）為課程互動式「自學」活動說明，指出測驗可能搭配抽認卡（flashcards）協助複習數位行銷概念。</li>
+<li>Quiz 1（第 2 週，Source: 2025）：Digital Marketing，連結 <code>https://notebooklm.google.com/notebook/ce4d3a11-3ff8-4bb8-a3bf-d762220100be</code>（截圖顯示 10／10 題，涵蓋數位行銷定義、管道、SEO、社群與電子郵件行銷等）。</li>
+<li>Quiz 1-1（第 3 週，Source: 2026）：IM241 Project Marketing Research Quiz，連結 <code>https://notebook.google.com/notebook/457737e8-b037-442a-b9de-5b8594ed796b</code>（注意網域為 <code>notebook.google.com</code>，截圖含 4 份來源、日期 Sep 29, 2026，主題為利基市場、行銷研究報告、市場區隔與人物誌）。</li>
+<li>Quiz 2（第 4 週，Source: 2025）：Marketing Funnel &amp; Customer Journey，連結 <code>https://notebooklm.google.com/notebook/2ed5c696-c7ba-4afe-907d-143961474034</code>（截圖顯示 10／10 題，比較以企業為中心的線性行銷漏斗與以顧客為中心的動態顧客旅程）。</li>
+<li>Quiz 3（第 11 週，Source: 2025）：Marketing, Advertising and Sales，連結 <code>https://notebooklm.google.com/notebook/b399e515-8b37-4f71-995f-47bdeb9b1819</code>（截圖顯示 10／10 題，涵蓋行銷、廣告、銷售定義、4Ps、PESTEL 與 L'Oréal 個案）。</li>
+<li>Quiz 4（第 12 週，Source: 2025）：Content Marketing，連結 <code>https://notebooklm.google.com/notebook/22e572d4-35b1-4e63-b0c8-9e11f704acae</code>（截圖顯示 9／10 題，涵蓋內容行銷定義、新聞式 5W1H、與干擾式廣告差異，以及 BuzzSumo／AnswerThePublic 等工具）。</li>
+<li>Quiz 5（第 13 週，Source: 2025）：Online Stores，連結 <code>https://notebooklm.google.com/notebook/c0a43791-92a2-4406-b45a-533acfac5cc4</code>（截圖標題為「QUIZ 5 (8Q): Online Store n Website Requirements」，完成卡顯示 8／8 題；但左側題目頁標示 <code>1 / 15</code>，實際題數差異標「未確認」；內容涵蓋主機託管、網域註冊、WordPress 與 Elementor）。</li>
+<li>Quiz 6（第 14 週，Source: 2025）：SEO, SEM, and GEO，連結 <code>https://notebooklm.google.com/notebook/a4fc8f26-5e80-4ace-a9d6-921a5bf31e20</code>（截圖顯示 10／10 題，涵蓋 SEM 付費廣告與 SEO 自然搜尋差異、關鍵字比對類型、廣告競價與轉換追蹤）。</li>
+</ol>
+<p><strong>名詞中英對照</strong>：Self-learning / Interactive activity 自學／互動式學習活動；Flashcards 抽認卡／單字卡；Niche market 利基市場；Marketing segmentation &amp; Personas 市場區隔與人物誌（目標客群描繪）；Marketing Funnel / Customer Journey 行銷漏斗／顧客旅程；Content Marketing 內容行銷；Hosting service / Domain name 主機託管服務／網域名稱；Search Engine Marketing (SEM) / SEO / GEO 搜尋引擎行銷／搜尋引擎優化／生成式引擎優化</p>
+<p><strong>可能的考點</strong></p>
+<ol>
+<li>行銷漏斗（企業中心、線性）與顧客旅程（顧客中心、動態非線性）的核心視角差異（見 Quiz 2 截圖）。</li>
+<li>內容行銷與傳統干擾式廣告的根本差異，以及 Marketing（4Ps）、Advertising 與 Sales 的關係（見 Quiz 3、Quiz 4 截圖）。</li>
+<li>SEM（付費策略、見效較快）與 SEO（非付費自然策略、長期經營）的區別（見 Quiz 6 截圖）。</li>
+</ol>
+<p><strong>備註</strong>：本整理直接讀取 PDF 頁面文字與影像，未掃描 QR code（QR code 指向網址是否與頁底文字網址完全一致：未確認）。第 3–9 頁的 Quiz 1–6 為 2025 來源、Quiz 1-1 為 2026 來源；本學期期末自學報告是否必須包含 Quiz 1-1（共 7 份而非 6 份）：未確認。第 10 頁為老師聯絡資訊。</p></div></details>
+<details class="item" id="w14-2"><summary><span class="t">Selections（1 Celeste Online Stores Selections 2021 online）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w14-3"><summary><span class="t">Website requirements（2 2023 Celeste Ng Website requirements）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Online%2520Stores%2F2%25202023%2520Celeste%2520Ng%2520Website%2520requirements.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：說明架設專業網站的三項基本需求、實務設定流程與台灣常見主機／網域服務商（Celeste SP Ng, 2023 年 8 月）。</p>
+<p><strong>重點</strong>
+1. <strong>三項基本需求（以房屋比喻）</strong>：<strong>主機代管服務（Hosting service）</strong>比喻為土地／地點（如 Bluehost、Hostinger、SiteGround）；<strong>WordPress 搭配佈景主題（Theme）</strong>比喻為含室內設計的房屋；<strong>網域名稱（Domain name）</strong>比喻為地址。
+2. <strong>實務架設流程</strong>：註冊主機服務並購買網域名稱 → 在主機服務安裝 WordPress → 進入控制台（cPanel、hPanel 等）管理網域（IP 位址、伺服器、子網域）、安裝／匯入／遷移網站、選擇平台（WordPress、WooCommerce）與續約主機。
+3. <strong>WordPress 後台建置</strong>：前往 Admin Dashboard，安裝外掛並使用頁面編輯器（如 Elementor、WordPress Block、Beaver Builder）與 Starter Templates 範本及佈景主題來製作網頁。
+4. <strong>台灣常見主機與網域商</strong>：主機服務商列出 GoDaddy、Bluehost、Cloudmax、Gandi、Cloudways；網域名稱註冊商列出 Namecheap（第 6 頁截圖內容未確認）。</p>
+<p><strong>名詞中英對照</strong>：主機代管服務 Hosting service；網域名稱 Domain name；控制台 Control panel (cPanel, hPanel)；子網域 Sub-domain；佈景主題 Theme；外掛 Plugins；頁面編輯器 Webpage builder</p></div></details>
+<details class="item" id="w14-4"><summary><span class="t">Website requirements (2nd link)（2023 Celeste Ng Website requirements）</span><span class="flag">失效</span></summary><div class="body"><p class="src"><span class="btn ph">原文：連結失效</span> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="dead">原連結失效，沒有內容可整理。</p></div></details>
+<details class="item" id="w14-5"><summary><span class="t">ChatGPT in Website（1 2023 Celeste Ng AI ChatGPT in DMarketing (online)）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w14-6"><summary><span class="t">WIX example（Celeste WIX online stores 2024 online）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w14-7"><summary><span class="t">Builder platforms（3 Celeste Online Store n Website Builder 2022）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Online%2520Stores%2F3%2520Celeste%2520Online%2520Store%2520n%2520Website%2520Builder%25202022.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：比較多款免費／線上架站平台的功能、語言支援、行動 App 與方案差異（Celeste Ng, 2022 年 2 月）。</p>
+<p><strong>重點</strong>
+1. <strong>Jimdo</strong>（原文誤植為 Jimbo）：提供免費線上商店與 https 網站、支援 6 種語言（無中文）、具行動 App；價格相對便宜但功能較受限，可用 Creator 客製化。
+2. <strong>WordPress 雲端版</strong>：支援繁體中文與行動 App，但商業用途較昂貴（\$45／月）。
+3. <strong>Weebly</strong>：支援免費線上商店與 https 網站、可客製化、支援 14 種語言（簡體中文）、具行動 App 與 IG 整合，商業方案較貴。
+4. <strong>Webnode</strong>：免費版功能非常有限、支援簡體中文但無 App（比較中標註 \$13）；<strong>Wix</strong>：提供免費線上商店、500 個範本與豐富功能、可客製化、支援繁體中文並具 App（比較中標註 \$17）。
+5. <strong>結論比較</strong>：在 Webnode（\$13、簡中、無 App）與 Wix（\$17、繁中、有 App）之間推薦 <strong>Wix</strong>；另有補充平台清單：Mozello（無中文）、Webflow、Squarespace、AiDA（各平台操作截圖細節未確認）。</p>
+<p><strong>名詞中英對照</strong>：網站架設工具 Website Builder；線上商店 Online store；行動性／應用程式 Mobility (APP)；客製化 Customizable</p></div></details>
+<details class="item" id="w14-8"><summary><span class="t">WordPress (pdf)（2022 WordPress v1 frmAtoG (online)）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Online%20Stores/2022%20WordPress%20v1%20frmAtoG%20(online).pdf" target="_blank" rel="noopener">看原文講義（PDF）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：示範 WordPress 商業課程 A 至 G 節的本機環境建置、安裝設定、介面操作與 OceanWP 佈景主題設計（Celeste SP Ng, 2022 年 8 月；2023 註記）。</p>
+<p><strong>重點</strong>
+1. <strong>A–B 節（準備工具與 XAMPP 伺服器）</strong>：工具包含 WordPress 軟體、文字編輯器 Sublime Text（編輯 <code>.php</code>）、修圖工具 Photopea 與本機伺服器 XAMPP（執行 PHP）。每次開機須啟動伺服器；若 Apache Port #80 衝突，需改為 <strong>Port #8080</strong>（<code>ServerName localhost:8080</code> 與 <code>Listen 8080</code>）後重啟；<code>htdocs</code> 為網站根目錄。
+2. <strong>C 節（WordPress 與 MySQL 設定）</strong>：清空 <code>htdocs</code> 後解壓縮 WordPress 並將檔案移至根目錄；於 phpMyAdmin（<code>localhost:8080/phpmyadmin/</code>）建立新使用者帳號與資料庫（若遇 MySQL 錯誤可執行 <code>REPAIR TABLE db;</code>）；填寫設定檔 <code>wp-config.php</code> 後執行「Run the installation」。
+3. <strong>D 節（WordPress 一般介面與首頁設定）</strong>：涵蓋後台登入、Appearance → Themes、Media、新增／編輯／快速編輯頁面、安裝並啟用外掛（如 Contact Form 7 貼上 Shortcode）、Gravatar 頭像、設定靜態首頁（Settings → Reading）、固定網址（Permalinks）與選單（Appearance → Menus）。若設定網站圖示發生裁切錯誤，需編輯 XAMPP Apache 的 <code>php.ini</code> 移除分號後重啟 Apache。
+4. <strong>E 節（OceanWP 首頁設計）</strong>：透過 Appearance → Customize 設定頂部列（Top Bar）、Font Awesome 圖示（若未顯示需安裝並啟用 Font Awesome plugin）、社群圖示、頁首連結與自訂連結顏色、Logo 位置。
+5. <strong>頁尾與外掛</strong>：安裝並啟用「Classic Widgets」外掛後，可於 Footer Bottom 編輯版權資訊，並於 Footer Widgets（如 Footer 1、Footer 2 文字 HTML 清單）新增聯絡資訊與其他小工具。講義前半段文字已涵蓋 A–E 節，後續截圖與 F–G 節細部畫面未見於已讀取段落（未確認）。</p>
+<p><strong>名詞中英對照</strong>：本機伺服器環境 Server environment software (Xampp)；根目錄 Root folder (<code>htdocs</code>)；固定網址 Permalinks；簡碼 Shortcode；自訂器 Customizer；頂部列／頁首／頁尾 Top Bar / Header / Footer；小工具 Widgets</p></div></details>
+<details class="item" id="w14-9"><summary><span class="t">1Shop (pdf)（Celeste 1shop 2022）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Online%20Stores/Celeste%201shop%202022.pdf" target="_blank" rel="noopener">看原文講義（PDF）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：以 NakedFashions 為例，示範一頁式電商平台 1Shop 的網站範例、首頁設計、商品頁、銷售頁與串聯設定（Celeste Ng, 2022 年 10 月）。</p>
+<p><strong>重點</strong>
+1. <strong>網站範例與銷售包架構</strong>：涵蓋影片展示、銷售組合與推薦、選單列圖示與訂單追蹤、頁尾選單及輪播圖（carousel，提供 <code>slick</code> HTML/JS 範例程式碼）。NakedFashions 採取三步驟：建立單一分類頁、建立全商品銷售頁、將所有銷售頁連結至分類頁。
+2. <strong>首頁設計與 CSS</strong>：示範官方頁面各分頁（版型、自訂背景色 <code>#FFCBB3</code> 與圖片寬度 <code>100%</code> 的 CSS）、SEO 描述設定、分類頁（<code>innerbag</code>、<code>rectanglebag</code>、<code>roundbag</code>）及選單清單新增首頁。
+3. <strong>金流、物流與追蹤</strong>：列出金流設定項目（貨到付款、7-11／全家／OK 超商、第三方支付，惟講義註記仍需更多細節）、物流（7-11／全家）、訂單管理、排序、追蹤碼與 FB Messenger Chatbot 整合；並附 Sitemap XML 位置。
+4. <strong>商品頁與銷售頁設定</strong>：涵蓋總覽、商品類別名稱／描述、自訂有意義的網址（如 <code>innerbagsales</code>）、反詐騙結尾提醒文字、互動聯絡資訊（LINE 官方帳號、FB、Email）、訂單完成通知、其他商品推薦，以及 SEO 與圖片大小限制（<strong>2MB</strong>）。
+5. <strong>連結串聯（Linking All Together）</strong>：示範將商品連結至銷售頁，以及三種將銷售頁連結至官方頁面／選單／頁尾選單的方法。多數操作步驟依賴截圖，具體介面細節未確認。</p>
+<p><strong>名詞中英對照</strong>：分類頁 Categorizing page；銷售頁 Sales page；輪播圖 Carousel；貨到付款 Pay-on-delivery；第三方支付 3rd party payment；物流 Logistic；網站地圖 Sitemap</p></div></details>
+<details class="item" id="w14-10"><summary><span class="t">Shopify（Celeste Shopify 2021）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Online%2520Stores%2FCeleste%2520Shopify%25202021.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：以 NakedFashions 示範 Shopify 線上商店的後台管理、商品上架、數據分析與佈景主題客製化（Celeste Ng, 2021 年 8 月）。</p>
+<p><strong>重點</strong>
+1. <strong>後台管理模組</strong>：涵蓋設定（setting）、管理員（admin）、訂單管理（order mm）、新增商品（含 SKU 庫存單位概念）、所有商品、庫存／轉移／商品系列（collection）／禮品卡、客戶管理。
+2. <strong>數據分析與行銷</strong>：包含儀表板（dashboard）、報表（reports）、即時（live）分析；行銷活動（campaign）、行銷自動化（m. automation）、折扣（discount）與擴充 App／附加元件。
+3. <strong>佈景主題客製化（Online Stores → Themes → Customize）</strong>：客製首頁 Logo 與文案、精選商品系列（須確認商品狀態設為 <code>ACTIVE</code>）、新增／移除區塊、購物車與推薦、「Shop Now」按鈕、全域設定、頁面、導覽選單（Navigation）、部落格、網域名稱與 SEO 偏好設定（含 Facebook Pixel 參考）。
+4. <strong>處理客訴與服務補救悖論（Service recovery paradox）</strong>：講義引用 Shopify 部落格指出，失誤難以完全避免，但若能妥善補救，顧客忠誠度可能高於未曾發生問題時（由 Sundar Bharadwaj 與 Michael McCollough 提出）。各後台操作畫面截圖未確認。</p>
+<p><strong>名詞中英對照</strong>：庫存單位 Stock keeping unit (SKU)；商品系列 Collection；行銷自動化 Marketing automation；佈景主題 Themes；導覽選單 Navigation；服務補救悖論 Service recovery paradox</p></div></details>
+<details class="item" id="w14-11"><summary><span class="t">Shopee（Celeste Shopee 2017）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Online%2520Stores%2FCeleste%2520Shopee%25202017.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：整理蝦皮（Shopee）線上賣場的優缺點、賣場裝潢、商品分類設定與 Canva 圖片裁切規範（Celeste Ng, 2017 建立，2023 年 12 月更新）。</p>
+<p><strong>重點</strong>
+1. <strong>優點</strong>：支援中英文雙語；賣場、物流與金流設定都非常容易。
+2. <strong>缺點</strong>：版型與範本選擇受限；須分別維護電腦版與手機版兩種賣場；個人化程度有限；文字字體偏小；依分類展示商品至少須有 <strong>6 件商品</strong>。
+3. <strong>賣場操作與圖片規範</strong>：涵蓋電腦／手機版賣場裝潢、上架商品、指派既有商品至分類、賣家儀表板、付款方式與 App；並示範使用 <strong>Canva</strong> 鎖定比例自訂尺寸，確保上傳圖片小於 <strong>2MB</strong>。
+4. 第 28 頁註記電腦版某項裝潢功能「not doing anything（無實際作用）」；各步驟截圖畫面未確認。</p>
+<p><strong>名詞中英對照</strong>：賣場裝潢 Shop decoration；賣家儀表板 Seller Dashboard；鎖定比例 Lock ratio</p></div></details>
+<details class="item" id="w14-12"><summary><span class="t">Line（Celeste LINE online stores 2021）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Online%2520Stores%2FCeleste%2520LINE%2520online%2520stores%25202021.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><b>一行主題</b>：以 NakedFashions 為例，LINE 官方帳號申請、管理後台（Account Manager）各功能與頁面設定的步驟大綱（2023 年 12 月更新）。</p>
+<p><b>重點</b></p>
+<ol>
+<li><b>申請與介面</b>：Slides 2–9 為 LINE 商業帳號申請（<a href="http://account.line.biz/signup%EF%BC%89%E8%88%87%E4%BB%8B%E9%9D%A2%EF%BC%9B%E6%AC%84%E4%BD%8D%E8%88%87%E6%AD%A5%E9%A9%9F%E6%98%AF%E6%88%AA%E5%9C%96%EF%BC%8C%E6%9C%AA%E7%A2%BA%E8%AA%8D%E3%80%82">account.line.biz/signup）與介面；欄位與步驟是截圖，未確認。</a></li>
+<li><b>群發／貼文（Broadcast / Posting）</b>：Slides 10–15，從 Account Manager 首頁群發、貼文、看結果；細節未確認。</li>
+<li><b>檔案頁設定（Profile）</b>：Slides 16–19 以 @750cfepg 示範選範本（TEMPLATE）、個人化頁面、加外掛元件（Coupon 優惠券、showcase 展示區）。</li>
+<li><b>其他功能</b>：Home、Insights（數據分析）、Auto Response（自動回覆）、Greeting（歡迎訊息）、Chat、Profile、VOOM（Slides 27–29）。Slide 23 有自動回覆範例（人力不足無法即時回覆、會盡快服務）。</li>
+</ol>
+<p><b>名詞中英對照</b>：LINE Official Account LINE 官方帳號；Account Manager 帳號管理後台；Broadcast 群發訊息；Insights 洞察／數據分析；Auto Response / Greeting 自動回覆／歡迎訊息；VOOM（未確認，講義只有標題）</p></div></details>
+<details class="item" id="w14-13"><summary><span class="t">B2B2C（Celeste B2B2C platforms 2021）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Online%2520Stores%2FCeleste%2520B2B2C%2520platforms%25202021.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：介紹四大電子商務模式（B2B、B2C、C2B、C2C）、B2B2C 商業模式運作與挑戰及台灣平台分工（Celeste Ng, 2021 年 12 月）。</p>
+<p><strong>重點</strong>
+1. <strong>四大電商模式</strong>：
+    - <strong>B2B</strong>（企業對企業）：如 1688、台灣經貿網、eBay Business Supply，串接上下游供應鏈。
+    - <strong>B2C</strong>（企業對消費者）：如 MOMO 購物網、Yahoo 奇摩購物中心、天貓，提供金流、物流與退換貨保障。
+    - <strong>C2B</strong>（消費者對企業）：如揪好賣、carsome，以消費者需求（如團購）主導廠商優惠。
+    - <strong>C2C</strong>（消費者對消費者）：如蝦皮拍賣、Yahoo 拍賣、淘寶，消費者互相交易的拍賣模式。
+2. <strong>B2B 擴展至 B2B2C 的原因與三方效益</strong>：在不犧牲服務水準下加速規模化；合作公司 1 可快速建立品牌信譽並降低獲客成本；合作公司 2 可提供互補服務並取得顧客數據；消費者可享有知名來源背書的便利服務。講義另提及 friDay 具發展為平台之潛力。
+3. <strong>B2B2C 的四大挑戰</strong>：(1) <strong>數據共享</strong>（顧客、庫存、價格、促銷與忠誠數據須即時整合，否則造成破碎體驗）；(2) <strong>顧客歸屬權</strong>（公平分享或補償引流方）；(3) <strong>品牌區隔</strong>（與白牌合作不同，如 UberEats 在外送星巴克時同時強化自身品牌並視顧客為其用戶）；(4) <strong>共同推廣</strong>（雙方均須公平投入曝光）。
+4. <strong>台灣 B2B2C 平台分工</strong>：商品供應商負責訂單配送與客訴處理；平台負責服務與工具、規則與規範及提供顧客基礎（第 12–13 頁圖表內容未確認）。</p>
+<p><strong>名詞中英對照</strong>：企業對企業／企業對消費者／消費者對企業／消費者對消費者 B2B / B2C / C2B / C2C；客戶體驗 Customer experience (CX)；數據共享 Data sharing；顧客歸屬權 Customer ownership；品牌區隔 Brand differentiation；白牌合作 White label partnerships</p></div></details>
+<details class="item" id="w14-14"><summary><span class="t">Be careful（2022 Jan Shopee Problem）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Online%20Stores/2022%20Jan%20Shopee%20Problem.pdf" target="_blank" rel="noopener">看原文講義（PDF）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：記錄兩起蝦皮購物消費爭議案例：Dyson 濾網缺件退貨爭議與惡意評論攻擊（2022 年 1 月 28 日）。</p>
+<p><strong>重點</strong>
+1. <strong>案例一（Dyson Filter 缺件）處理步驟</strong>：先致電蝦皮客服（<code>02-66366559</code> 轉 2 轉 5）留存申訴紀錄，準備訂單編號（<code>220122GDR9RRHK</code>）與對話紀錄；客服建議先在 App 按「退貨」以暫停撥款給賣家。
+2. <strong>買方主張與結論</strong>：買方已開始使用濾網，主張係賣家漏寄外殼，應由賣家補寄並提供 7-Eleven 寄件收據與照片，不應要求買方退貨或另購專櫃新品歸還；若賣家不處理，將前往消保會申訴並在賣場留評（含行政院消費者保護會申訴頁註記）。
+3. <strong>案例二（Review Attack 評論攻擊）</strong>：第 5–6 頁僅列出標題「Shop 2」與日期，實際截圖內容與爭議細節皆未見於文字檔（未確認）。</p>
+<p><strong>名詞中英對照</strong>：退貨／暫停撥款 Return / block the money transfer；評論攻擊 Review Attack；申訴 Appeal</p></div></details>
+<details class="item" id="w14-15"><summary><span class="t">Search Engine Marketing（Celeste Ng Search Engine Marketing online）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w14-16"><summary><span class="t">concepts &amp; KPI（Online Marketing Terms Definitions）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520SM%2520marketing%2FOnline%2520Marketing%2520Terms%2520Definitions.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：列出線上行銷基礎課程的五項主題標題（來源：LinkedIn Learning, 2016；Celeste Ng 2018 年 10 月更新）。</p>
+<p><strong>重點</strong>
+1. 講義僅含投影片標題與 LinkedIn Learning 課程來源資訊，涵蓋：線上行銷基礎（Fundamental）、組成要素（components）、數位行銷版圖（digital marketing landscape）及基本概念 (1)(2)。
+2. 檔案內未包含任何名詞定義文字、圖表或截圖說明，所有具體定義與內容均為「未確認」。</p>
+<p><strong>名詞中英對照</strong>：線上行銷基礎 Online Marketing Fundamental；數位行銷版圖 Digital marketing landscape</p></div></details>
+<details class="item" id="w14-17"><summary><span class="t">Generative Engine Optimization（2025 GEO online）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w14-18"><summary><span class="t">SEO in WIX（Celeste WIX online stores 2024 SEO &amp; APP online）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w14-19"><summary><span class="t">Google Search Console（2023 Celeste Ng SEM tool Google Search Console）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Search%2520engine%2520marketing%2F2023%2520Celeste%2520Ng%2520SEM%2520tool%2520Google%2520Search%2520Console.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：比較 Google Search Central、Google Search Console（GSC）與 Google Analytics（GA），並示範 GSC 驗證網域、提交 Sitemap 與監測成效（Celeste SP Ng, 2023 年 11 月）。</p>
+<p><strong>重點</strong>
+1. <strong>三項工具定位比較</strong>：<strong>Google Search Central</strong> 為 SEO 線上資源與知識中心（提供規範與最佳實踐）；<strong>Google Search Console（GSC）</strong>為監測網站搜尋表現與搜尋結果的免費服務；<strong>Google Analytics（GA）</strong>用於了解使用者是誰、如何找到網站及互動行為，範圍延伸至廣告與社群。
+2. <strong>GSC 的五項效益</strong>：(1) 網站驗證與索引確認；(2) 監測點擊數、曝光數、點擊率（CTR）與平均排名；(3) 關鍵字分析；(4) 網址檢查（URL Inspection，檢視單頁索引狀態）；(5) Sitemap 管理（提交 XML sitemap，並另提及 AMP 加速行動網頁）。
+3. <strong>網域驗證與 Sitemap 提交步驟</strong>：於 GSC 輸入網域 → 至主機商後台（Advanced DNS Editor）新增 Google 驗證紀錄（ADD RECORD）→ 返回 GSC 點擊 VERIFY（可能需等待 12 小時）→ 驗證完成後進入資源提交 Sitemap（Shopify 為 <code>Shop-URL/sitemap.xml</code>、WooCommerce 為 <code>Shop-URL/sitemap_index.xml</code>、WordPress 為 <code>wp-sitemap.xml</code>）。
+4. <strong>網址資源與異常觀察</strong>：在 GSC 新增網址資源後初期會顯示「no data」；講師也以自身網站為例示範修正索引問題，觀察到多門多年未開授課程（IM434、IM238、IM307、IM520）的簡報仍被下載。第 3–5、30–44 頁多數截圖細節未確認。</p>
+<p><strong>名詞中英對照</strong>：加速行動網頁 Accelerated Mobile Pages (AMP)；點擊率 Click-through rate (CTR)；平均排名 Average position；網址檢查 URL Inspection；已編入索引／未編入索引 Indexed vs. non-indexed；站內／站外 SEO On-page &amp; off-page SEO</p></div></details>
+<details class="item" id="w14-20"><summary><span class="t">Google Ads（2023 Celeste Ng SEM tool Google Ads）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Search%2520engine%2520marketing%2F2023%2520Celeste%2520Ng%2520SEM%2520tool%2520Google%2520Ads.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：示範 Google Ads 廣告活動建立流程與關鍵字規劃工具（Keyword Planner）的操作項目（Celeste SP Ng, 2023 年 11 月）。</p>
+<p><strong>重點</strong>
+1. 開始前須備妥 Google 帳號與 Google Business Profile（商家檔案）；流程涵蓋建立廣告活動（campaign）、設定目標網站與廣告目的。
+2. 講義示範影片廣告（video ad）兩種目標：導向著陸網站（Landing website）以及提升頻道互動（engagement in the Channel）。
+3. <strong>轉換／追蹤目標清單（第 21 頁）</strong>：線上銷售、連結點擊、頁面瀏覽、註冊、App 安裝、App 內購買與操作、廣告來電、網站電話來電、行動網站號碼點擊、GA、Salesforce、線下潛在客戶轉換、電話銷售。
+4. <strong>關鍵字規劃工具（Keyword Planner）操作路徑</strong>：<code>Google Ads → Tools → Planning → Keyword Planner</code>，可設定關鍵字並檢視預測（forecast）。各頁截圖與實際預測數據均未確認。</p>
+<p><strong>名詞中英對照</strong>：搜尋引擎行銷 Search Engine Marketing (SEM)；關鍵字規劃工具 Keyword Planner；著陸頁／著陸網站 Landing website；線下潛在客戶轉換 Offline lead conversions；預測 Forecast</p></div></details>
+<details class="item" id="w14-21"><summary><span class="t">Google Analytics 4（2023 Google Analytics 4）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Search%2520engine%2520marketing%2F2023%2520Google%2520Analytics%25204.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：介紹 Google Analytics 4（GA4）的特色、與 GSC 的差異，以及搭配 Google Tag Manager（GTM）設定事件追蹤的步驟（Celeste SP Ng, 2023 年 11 月）。</p>
+<p><strong>重點</strong>
+1. <strong>GA 與核心指標</strong>：Google 提供的免費網站與行動 App 分析服務，追蹤頁面瀏覽量（Page views）、跳出率（Bounce rates）、轉換率（Conversion rates）與流量來源（Traffic sources）。GA4 於 2020 年 10 月推出，改採<strong>基於事件的數據（event-based data）</strong>而非工作階段（session-based），整合網站與 App 數據，並具備無 Cookie 衡量、行為／轉換建模與預測能力。
+2. <strong>GSC 與 GA 的差異</strong>：GSC 專注於搜尋能見度與表現；GA 提供更廣泛的分析（使用者行為與轉換追蹤），實務上常搭配使用。
+3. <strong>Google Tag（<code>gtag.js</code>）與 Google Tag Manager（GTM）</strong>：兩者可同時使用；Google Tag ID（如 <code>G-92CR95WJRT</code>）亦稱為測量 ID（measurement-ID），GTM 可集中管理多個追蹤代碼（如 Facebook Pixel、Google Ads 轉換追蹤），無須直接反覆修改網站程式碼。
+4. <strong>GTM 容器與代碼命名</strong>：透過 Container 管理不同網站（如元智網域與個人網站），每個 Tag 可設定收集頁面瀏覽、停留時間、交易與事件。
+5. <strong>實作流程（UA 轉 GA4 與新建資源）</strong>：包含建立帳戶與資源、貼上追蹤碼（舊版可檢視原始碼確認）、建立 GTM 帳戶與容器 ID（如 <code>GTM-NN58BP79</code>）、設定 Data streams 與 Tag、新增觸發條件（trigger）、儲存並 Submit + Publish，最後以瀏覽器 <code>F12</code> 與 GA4 即時報表驗證。多數介面截圖未確認。</p>
+<p><strong>名詞中英對照</strong>：頁面瀏覽量 Page views；跳出率 Bounce rates；轉換率 Conversion rates；流量來源 Traffic sources；基於事件／基於工作階段的數據 Event-based / Session-based data；無 Cookie 衡量 Cookieless measurement；測量 ID Measurement ID；容器／觸發條件 Container / Trigger；資料串流 Data streams</p></div></details>
+<details class="item" id="w14-22"><summary><span class="t">The Whole Picture!（2023 The Whole Picture of Google Tools in SEM SEO (online)）</span><span class="flag">失效</span></summary><div class="body"><p class="src"><span class="btn ph">原文：連結失效</span> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="dead">原連結失效，沒有內容可整理。</p></div></details>
+<details class="item" id="w14-23"><summary><span class="t">The Whole Picture (pdf)（2023 The Whole Picture of Google Tools in SEM SEO）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Search%20engine%20marketing/2023%20The%20Whole%20Picture%20of%20Google%20Tools%20in%20SEM%20SEO.pdf" target="_blank" rel="noopener">看原文講義（PDF）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：以四個關鍵動詞統整 Google 在 SEM 與 SEO 中的四大核心工具定位（Celeste SP Ng, 2023 年 12 月）。</p>
+<p><strong>重點</strong>
+1. <strong>Google My Business（PRESENT 呈現）</strong>：線上註冊與商家列表，向使用者介紹企業名稱與基本資訊。
+2. <strong>Google Search Console（IS SEEN 被看見）</strong>：確認使用者是否能在 Google 上看見網站，以及對網站呈現方式的滿意度。
+3. <strong>Google Analytics（ANALYSE 分析）</strong>：觀察並分析使用者進入網站後的行為。
+4. <strong>Google Ads（ADVERTISE 廣告）</strong>：主動向使用者展示企業提供的產品或服務。</p>
+<p><strong>名詞中英對照</strong>：呈現／被看見／分析／廣告 PRESENT / IS SEEN / ANALYSE / ADVERTISE</p></div></details>
+<details class="item" id="w14-24"><summary><span class="t">Answer The Public - Keyword Planner（Celeste Ng SEM Answer the Public）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Search%2520engine%2520marketing%2FCeleste%2520Ng%2520SEM%2520Answer%2520the%2520Public.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：列出使用「Answer The Public」工具了解線上顧客搜尋提問的投影片標題與來源（Celeste Ng, 2018）。</p>
+<p><strong>重點</strong>
+1. 講義主題為透過「Answer The Public」了解線上顧客（Know Online Customer），屬於搜尋引擎行銷（SEM）範例。
+2. 第 2–4 頁皆僅重複標題與來源網址註記，並無工具操作說明、關鍵字結果或視覺化圖表文字（所有畫面內容均未確認）。</p>
+<p><strong>名詞中英對照</strong>：搜尋引擎行銷 Search Engine Marketing (SEM)；搜尋引擎優化 Search Engine Optimization (SEO)</p></div></details>
+</section>
+<footer>學生自製的讀書輔助，不是課程官方網站。內容整理自老師課程網站上的講義，版權屬原作者；以原文講義和老師上課說明為準。</footer>
+</main>
+<script>
+const q = document.getElementById('q');
+q.addEventListener('input', () => {
+  const v = q.value.trim().toLowerCase();
+  for (const d of document.querySelectorAll('.item')) {
+    const hit = !v || d.textContent.toLowerCase().includes(v);
+    d.classList.toggle('hide', !hit);
+    if (v && hit) d.open = true;
+  }
+  for (const g of document.querySelectorAll('.grp'))
+    g.classList.toggle('hide', !g.querySelector('.item:not(.hide)'));
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>第 3 週中文重點（試做）｜IM241</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#221f1c);--ink:light-dark(#141210,#eee8e1);--mute:light-dark(#5d5750,#a79f96);--rule:light-dark(#cfc9c1,#3a3530);--brick:light-dark(#c8371e,#ec6a4e);--brick-soft:light-dark(#f6ddd6,#3b231d);--ok:light-dark(#2f5f4f,#8cc5b0)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+h1,h2{margin:0;line-height:1.15}
+p{margin:0}
+.wrap{max-width:880px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px) 64px}
+.back{display:inline-block;margin-bottom:18px;font-size:15px}
+h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;letter-spacing:-.01em}
+.tag{display:inline-block;margin-bottom:10px;padding:2px 10px;border:1px solid var(--rule);border-radius:99px;font-size:13px;color:var(--mute)}
+.lead{margin-top:10px;color:var(--mute);max-width:62ch}
+.ai-box{margin-top:18px;padding:14px 16px;border-left:4px solid var(--brick);background:var(--brick-soft);border-radius:0 8px 8px 0}
+.ai-box b{display:block;margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:15px;color:var(--mute)}
+.stats b{color:var(--ink);font-size:18px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav.toc a{padding:6px 12px;border:1px solid var(--rule);border-radius:99px;background:var(--panel);text-decoration:none;font-size:14px}
+nav.toc a:hover{border-color:var(--brick)}
+.find{margin-top:16px}
+.find input{width:100%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}
+.grp{margin-top:36px}
+.grp h2 a{font-size:13px;font-weight:400;margin-left:10px;color:var(--mute)}
+.grp h2{font-size:22px;font-weight:700;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.grp h2 small{font-size:14px;font-weight:400;color:var(--mute);margin-left:6px}
+.gnote{margin-top:8px;color:var(--mute);font-size:14px}
+.item{border-bottom:1px solid var(--rule);background:transparent}
+.item summary{display:flex;align-items:center;gap:10px;min-height:52px;padding:10px 2px;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary::before{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);transition:transform .15s}
+.item[open] summary::before{transform:rotate(45deg)}
+.item .t{flex:1;font-weight:500}
+.flag:empty{display:none}
+.flag{flex:none;font-size:12px;color:var(--mute);border:1px solid var(--rule);border-radius:99px;padding:0 8px}
+.body{padding:2px 2px 18px 21px}
+.src{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:10px}
+.ai{font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-size:14px;font-weight:500;text-decoration:none}
+.btn:hover{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn.ph{background:transparent;color:var(--mute);border:1px dashed var(--rule)}
+.dead{color:var(--mute);font-size:15px}
+.body p{margin:8px 0}
+.body ol,.body ul{margin:6px 0;padding-left:1.3em}
+.body li{margin:3px 0}
+.body code{overflow-wrap:anywhere;font-size:.9em;padding:0 4px;border-radius:4px;background:var(--panel)}
+.body table{border-collapse:collapse;font-size:14px}
+.body h4,.body h5{margin:12px 0 4px;font-size:15px}
+.hide{display:none}
+.thin{color:var(--mute);font-size:15px}
+footer{margin-top:48px;color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="./">← 回課程首頁</a>
+<p class="tag">學生自製讀書輔助・非官方頁面</p>
+<h1>第 3 週中文重點（試做）</h1>
+<p class="lead">把第 3 週的英文講義整理成中文重點，方便先看懂再讀原文。每份都附老師原始講義：PowerPoint 用微軟線上檢視器打開，不用下載。</p>
+<div class="ai-box"><b>AI 輔助整理，僅供參考，以原文講義為準。</b>由 Gemini 從講義文字整理、Claude 抽查數字。講義裡的圖表多半是截圖，讀不到的地方標「未確認」，沒有用猜的補。</div>
+
+<nav class="toc" id="top" aria-label="分類"><a href="#w03">品牌概念（10）</a></nav>
+<div class="find"><input id="q" type="search" placeholder="搜尋講義名稱或重點，例如 SEO、Hashtag、YouTube" aria-label="搜尋講義"></div>
+<section class="grp" id="w03"><h2>品牌概念 <small>10 份</small><a href="#top">回目錄 ↑</a></h2>
+<p class="gnote">原課程網站投影片頁第 3 週列出的檔案。講義由 Gemini 桌面版整理、Claude 抽查。</p>
+<details class="item" id="w03-1"><summary><span class="t">Self-learning（IM241 Self Learning）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/IM241%20Flipped%20Classroom%20n%20Self-study/IM241%20Self%20Learning.pdf" target="_blank" rel="noopener">看原文講義（PDF）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：彙整 IM241 課程共 7 份 NotebookLM／Gemini Notebook 互動式自學測驗連結與 QR code，涵蓋第 2 至第 14 週核心數位行銷主題（原檔註明僅供校內教學使用、請勿未經許可散布）。</p>
+<p><strong>重點</strong></p>
+<ol>
+<li>本份 PDF（2026 年 9 月編製，Celeste SP Ng）為課程互動式「自學」活動說明，指出測驗可能搭配抽認卡（flashcards）協助複習數位行銷概念。</li>
+<li>Quiz 1（第 2 週，Source: 2025）：Digital Marketing，連結 <code>https://notebooklm.google.com/notebook/ce4d3a11-3ff8-4bb8-a3bf-d762220100be</code>（截圖顯示 10／10 題，涵蓋數位行銷定義、管道、SEO、社群與電子郵件行銷等）。</li>
+<li>Quiz 1-1（第 3 週，Source: 2026）：IM241 Project Marketing Research Quiz，連結 <code>https://notebook.google.com/notebook/457737e8-b037-442a-b9de-5b8594ed796b</code>（注意網域為 <code>notebook.google.com</code>，截圖含 4 份來源、日期 Sep 29, 2026，主題為利基市場、行銷研究報告、市場區隔與人物誌）。</li>
+<li>Quiz 2（第 4 週，Source: 2025）：Marketing Funnel &amp; Customer Journey，連結 <code>https://notebooklm.google.com/notebook/2ed5c696-c7ba-4afe-907d-143961474034</code>（截圖顯示 10／10 題，比較以企業為中心的線性行銷漏斗與以顧客為中心的動態顧客旅程）。</li>
+<li>Quiz 3（第 11 週，Source: 2025）：Marketing, Advertising and Sales，連結 <code>https://notebooklm.google.com/notebook/b399e515-8b37-4f71-995f-47bdeb9b1819</code>（截圖顯示 10／10 題，涵蓋行銷、廣告、銷售定義、4Ps、PESTEL 與 L'Oréal 個案）。</li>
+<li>Quiz 4（第 12 週，Source: 2025）：Content Marketing，連結 <code>https://notebooklm.google.com/notebook/22e572d4-35b1-4e63-b0c8-9e11f704acae</code>（截圖顯示 9／10 題，涵蓋內容行銷定義、新聞式 5W1H、與干擾式廣告差異，以及 BuzzSumo／AnswerThePublic 等工具）。</li>
+<li>Quiz 5（第 13 週，Source: 2025）：Online Stores，連結 <code>https://notebooklm.google.com/notebook/c0a43791-92a2-4406-b45a-533acfac5cc4</code>（截圖標題為「QUIZ 5 (8Q): Online Store n Website Requirements」，完成卡顯示 8／8 題；但左側題目頁標示 <code>1 / 15</code>，實際題數差異標「未確認」；內容涵蓋主機託管、網域註冊、WordPress 與 Elementor）。</li>
+<li>Quiz 6（第 14 週，Source: 2025）：SEO, SEM, and GEO，連結 <code>https://notebooklm.google.com/notebook/a4fc8f26-5e80-4ace-a9d6-921a5bf31e20</code>（截圖顯示 10／10 題，涵蓋 SEM 付費廣告與 SEO 自然搜尋差異、關鍵字比對類型、廣告競價與轉換追蹤）。</li>
+</ol>
+<p><strong>名詞中英對照</strong>：Self-learning / Interactive activity 自學／互動式學習活動；Flashcards 抽認卡／單字卡；Niche market 利基市場；Marketing segmentation &amp; Personas 市場區隔與人物誌（目標客群描繪）；Marketing Funnel / Customer Journey 行銷漏斗／顧客旅程；Content Marketing 內容行銷；Hosting service / Domain name 主機託管服務／網域名稱；Search Engine Marketing (SEM) / SEO / GEO 搜尋引擎行銷／搜尋引擎優化／生成式引擎優化</p>
+<p><strong>可能的考點</strong></p>
+<ol>
+<li>行銷漏斗（企業中心、線性）與顧客旅程（顧客中心、動態非線性）的核心視角差異（見 Quiz 2 截圖）。</li>
+<li>內容行銷與傳統干擾式廣告的根本差異，以及 Marketing（4Ps）、Advertising 與 Sales 的關係（見 Quiz 3、Quiz 4 截圖）。</li>
+<li>SEM（付費策略、見效較快）與 SEO（非付費自然策略、長期經營）的區別（見 Quiz 6 截圖）。</li>
+</ol>
+<p><strong>備註</strong>：本整理直接讀取 PDF 頁面文字與影像，未掃描 QR code（QR code 指向網址是否與頁底文字網址完全一致：未確認）。第 3–9 頁的 Quiz 1–6 為 2025 來源、Quiz 1-1 為 2026 來源；本學期期末自學報告是否必須包含 Quiz 1-1（共 7 份而非 6 份）：未確認。第 10 頁為老師聯絡資訊。</p></div></details>
+<details class="item" id="w03-2"><summary><span class="t">Brand Concept（Celeste Ng Brand online）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w03-3"><summary><span class="t">Digital Brand - Basic Concepts（Celeste Ng Digital Brand）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fppt%2520files%2FCeleste%2520Ng%2520Digital%2520Brand.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：介紹數位品牌的三大核心構成要素（識別度、能見度、信譽度）及其衡量方式（來源：Digital Branding Institute, 2016；Celeste Ng 2023 更新）。</p>
+<p><strong>重點</strong>
+1. 任何品牌及數位品牌皆包含三大基本要素：<strong>識別度（Identity）</strong>、<strong>能見度（Visibility）</strong>、<strong>信譽度（Credibility）</strong>。
+2. <strong>識別度（Identity）</strong>為品牌的記憶結構，涵蓋你是誰、提供什麼價值、品牌個性（如 Chanel 範例提到的「Timeless 永恆的」，以及 Down-to-earth 實際、Wholesome 健康、Ruggedness 堅固性、Competence 競爭能力）與能引發共鳴的品牌故事。
+3. <strong>能見度（Visibility）</strong>代表品牌出現的位置、被發現的難易程度與目標受眾如何找到你；<strong>信譽度（Credibility）</strong>則取決於你與他人分享關於品牌的資訊所建立的聲譽，即受眾對品牌的看法。
+4. <strong>品牌表現（Brand Performance）衡量指標</strong>：下載次數、客服中心來電數、合格線上潛在客戶數、電子郵件促銷訂閱數、購買產品或服務人數、95% 任務完成率、高影片觀看率。講義另引述 Wikipedia（2017）指出潛在客戶（Lead）通常指對特定產品或服務有興趣的客戶聯絡資訊（例如人口統計資料）。
+5. <strong>品牌認知（Perception）與情緒衡量</strong>：品牌被看待的方式會影響市場表現（Perception → Performance），衡量來源包括線上產品評論、討論論壇與社群媒體回饋，工具提及 Google Alert、評論網站（Yelp、Angie's List、G2Crowd）及顧客滿意度調查。透過社群聆聽（Social listening）可分析主題、關鍵字與正負面情緒；即時互動儀表板可辨識網紅以提升聲量份額，並掌握人口統計與心理統計特徵（參考 BuzzSumo、Mention、Brandwatch 網址）。
+6. <strong>能見度與信譽度衡量</strong>：能見度先確認目標受眾（如 Twitter 個人簡介關鍵字分析、找出最活躍追蹤者），再確認品牌出現位置與訪客引薦來源；信譽度則檢視品牌在線上的知名度、人們的感受與想法，以及搜尋品牌名稱時在搜尋結果頁、評論網站與社群網路出現的內容。</p>
+<p><strong>名詞中英對照</strong>：識別度（品牌識別） Identity；能見度 Visibility；信譽度／可信性 Credibility；品牌個性 Brand personality；品牌表現 Brand performance；品牌認知（看法） Brand perception；合格的線上銷售線索／潛在客戶 Qualified online leads；社群聆聽 Social listening；情緒分析 Sentiment Analysis；聲量份額 Share of voice；網紅／意見領袖 Influencers；人口統計特徵／心理統計特徵 Demographics / Psychographics；搜尋引擎結果頁 Search engine results pages</p></div></details>
+<details class="item" id="w03-4"><summary><span class="t">Brand Image &amp; Personality（Brand image n personality）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FMarketing%2520Strategy%2FBrand%2520image%2520n%2520personality.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：彙整 YouTube 上的品牌形象與品牌個性（BIP）影音案例連結（Celeste Ng, 2018 製作，2022 年 10 月更新）。</p>
+<p><strong>重點</strong>
+1. 講義為品牌形象與個性（Brand Image &amp; Personality, BIP）的 YouTube 影片案例清單，無文字分析說明。
+2. 國際精品與運動品牌案例：Dior 的「Miss Dior」（含 YouTube 來源網址）、Nike 的「Find Your Greatness」。
+3. 台灣文化與飯店品牌案例：國立故宮博物院（講義英文標示為 National Museum）2017 品牌形象「故宮晶jing 華 A Transcending超越Journey」、晶華酒店（Regent Taipei）2015 品牌形象「UKAI LEGEND」（2015 德國紅點傳達設計類紅點獎）。
+4. 台灣保健食品品牌案例：田原香滴雞精（Chicken Essence）、廣生堂燕窩（Bird Nest）；上述案例之具體品牌形象文字描述皆以省略號（<code>…</code>）留白，影片畫面與內容未確認。</p>
+<p><strong>名詞中英對照</strong>：品牌形象與個性 Brand Image &amp; Personality (BIP)</p></div></details>
+<details class="item" id="w03-5"><summary><span class="t">Brand Storytelling, Brand Story and Slogan（Brand storytelling story n slogan (online)）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w03-6"><summary><span class="t">Logo design app（2024 Celeste Logo design app）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520TOOLs%2FLogo%2F2024%2520Celeste%2520Logo%2520design%2520app.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：介紹四款線上 Logo 與品牌視覺設計工具（Celeste Ng, 2024 年 9 月更新）。</p>
+<p><strong>重點</strong>
+1. <strong>Looka</strong>（<code>https://looka.com/</code>）：標註為綜合型（comprehensive）品牌建立工具，可產生 Logo、標語與關鍵字，講義註記「Looka is FREE」（惟免費範圍與限制未確認）。
+2. <strong>Canva</strong>（<code>https://www.canva.com/</code>）：講義列出此工具、兩個色碼（<code>#FF78D9</code>、<code>#FF70BD</code>）及調整尺寸（resize）功能，詳細操作畫面未確認。
+3. <strong>DesignEvo</strong>（<code>https://www.designevo.com/</code>）：講義僅列網址（包含 <code>pink-and-black-flower</code> 範例頁面連結），無文字說明與操作截圖內容（未確認）。
+4. <strong>Design.com</strong>（<code>https://www.design.com/</code>）：標註為品牌建立工具，可產生 Logo、標語與關鍵字，講義註記「Design.com is FREE」（免費範圍與實際畫面未確認）。</p>
+<p><strong>名詞中英對照</strong>：品牌建立工具 Brand Creator Tools；標誌設計 Logo Design；標語 Slogan；關鍵字 Keywords；調整尺寸 Resize</p></div></details>
+<details class="item" id="w03-7"><summary><span class="t">Competitor Analysis Tools（2023 Celeste Ng Competitor Anal Tools）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520TOOLs%2F2023%2520Celeste%2520Ng%2520Competitor%2520Anal%2520Tools.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：列出三款競爭者分析與 SEO 工具名稱及參考網址（Celeste Ng, 2023 年 9 月）。</p>
+<p><strong>重點</strong>
+1. 第 2 頁僅附 Sprout Social 競爭者分析工具文章網址（<code>https://sproutsocial.com/insights/competitor-analysis-tools/</code>），文章內容未見於文字檔（未確認）。
+2. 講義列出三項工具名稱：<strong>SEMrush</strong>（第 3 頁）、<strong>Ahrefs</strong>（第 4–5 頁）、<strong>Ubersuggest</strong>（第 7–9 頁，附 Chrome 線上應用程式商店擴充功能連結）。
+3. 各工具的功能介紹、比較數據與操作截圖畫面均未出現在文字檔中（未確認）。</p>
+<p><strong>名詞中英對照</strong>：競爭者分析工具 Competitors Analysis Tools</p></div></details>
+<details class="item" id="w03-8"><summary><span class="t">Google Trends（Edu competito ana Google Trends 16 Nov 2016）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FFEG%2520content%2520strategy%2520n%2520tool%2FEdu%2520competito%2520ana%2520Google%2520Trends%252016%2520Nov%25202016.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：以台灣三家銀行（遠東銀行 FEIB、中國信託 ctbcbank、第一銀行 FirstBank）為例，示範使用 Google Trends 進行競爭者搜尋熱門度分析。</p>
+<p><strong>重點</strong>
+1. 範例設定：查詢台灣地區（<code>geo=TW</code>）過去 12 個月（<code>today 12-m</code>）內「遠東銀行」、「中國信託」、「第一銀行」三個關鍵字的搜尋趨勢比較。
+2. <strong>期間熱門度變化</strong>：數字代表與特定區域和時間內最高點相關的相對搜尋熱門度（100 分為最高、50 分為一半、0 分為不到最高熱門程度的 1%）。文字檔列出三個平均值：<code>24</code>、<code>72</code>、<code>6</code>（各數值具體對應哪一家銀行未於文字明列，對應關係未確認）。
+3. <strong>各區域的搜尋偏好</strong>：查詢各地區在指定時間範圍內排名最高的字詞（0～100 分），實際圖表結果未確認。
+4. <strong>各個子區域網友感興趣的程度</strong>：分別檢視 FEIB、ctbcbank、FirstBank 在特定時間內於哪個子區域最熱門（0～100 分），實際各地區分數未確認。
+5. <strong>相關搜尋</strong>：分別檢視搜尋 FEIB、ctbcbank、FirstBank 的使用者也搜尋了哪些查詢，可依「熱門」（最常搜尋為 100 分、一半為 50 分、不到 1% 為 0 分）排序；實際相關查詢列表未確認。</p>
+<p><strong>名詞中英對照</strong>：Google 搜尋趨勢 Google Trends；遠東國際商業銀行 Far Eastern International Bank (FEIB)；中國信託商業銀行 ctbcbank；第一銀行 FirstBank</p></div></details>
+<details class="item" id="w03-9"><summary><span class="t">Similarweb（Edu competito ana similarweb 16 Nov 2016）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FFEG%2520content%2520strategy%2520n%2520tool%2FEdu%2520competito%2520ana%2520similarweb%252016%2520Nov%25202016.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：介紹競爭者網站流量分析工具 SimilarWeb 的原理、免費版功能與各項指標定義，並以台灣三家銀行為示範案例（Celeste Ng, 2016 年 11 月；Eric Yu 協助製作，引用吳天元 2014 與 SimilarWeb Glossary 2016）。</p>
+<p><strong>重點</strong>
+1. <strong>工具定位與原理</strong>：SimilarWeb 為以色列公司，透過標籤工具、語意分析、網站結構、公開資料、封包分析與統計演算法進行分析。核心用途是「競爭者情報收集」，並非取代用來分析自家網站的 Google Analytics；提供免費版，講義列出主要功能包含推薦流量與搜尋流量。
+2. <strong>受眾概覽與參與度</strong>：受眾概覽包含<strong>總訪問量</strong>（桌面端非唯一訪問總和）、<strong>國家排名</strong>（結合獨立訪客數與頁面瀏覽量，含桌面與行動網頁流量）、<strong>流量份額</strong>；參與度指標包含<strong>平均訪問持續時間</strong>、<strong>平均頁數／訪問</strong>與<strong>跳出率</strong>。
+3. <strong>地理位置與受眾興趣</strong>：地理位置顯示訪客來源國家分佈（網站分析層級含流量份額、與上月比較變化、平均訪問時間、頁數／訪問、跳出率；產業分析層級顯示各國流量份額）。受眾興趣顯示使用者在同一瀏覽工作階段中透過直接流量造訪的前後網域（指標含網站分類、全球排名、親和力、AdSense 欄位、公司欄位），並以<strong>主題分佈標籤雲</strong>呈現高密度關鍵詞。
+4. <strong>流量來源概述</strong>：提供流量管道分佈快照、歷史數據與自然／付費流量比較，涵蓋六大管道：直接、網站推薦流量、網站搜尋流量（有機與付費合併）、網站社交流量、顯示廣告流量、電子郵件。
+5. <strong>推薦、搜尋、社群與顯示廣告細項</strong>：推薦流量提供總造訪次數、桌面佔比、類別分佈與主題雲；搜尋流量含付費／自然分佈、按月歷史數據、所有搜尋字詞／熱門詞／搜尋廣告標籤；社交流量含各社群網路分佈與引薦頁面流量份額；顯示廣告流量僅統計透過廣告網絡帶來的流量（不含直接媒體購買），列出廣告網絡、發布商及橫幅與著陸頁。
+6. <strong>流量去向（傳出連結與輸出廣告）</strong>：<strong>傳出連結</strong>分析透過推薦連結導向外部目標域的流量與各域指標；<strong>輸出廣告</strong>列出接收來自分析網站（發布商）付費流量的廣告商（目標域）及合作廣告網絡與流量份額。講義以 FEIB、ctbcbank、FirstBank 示範，但各截圖中的實際數據均未見於文字檔（未確認）。</p>
+<p><strong>名詞中英對照</strong>：標籤工具 Tagging system；語意分析 Semantic analysis；網站結構 Website structure；總訪問量 Total Visits；國家排名 Country Rank；流量份額 Traffic Share；參與率 Engagement Rate；平均訪問持續時間 Average Visit Duration；平均頁數／訪問 Average Page / Visit；跳出率 Bounce Rate；受眾興趣 Audience Interests；親和力 Affinity；主題分佈標籤雲 Topic Distribution tag cloud；流量來源概述 Traffic Sources Overview；網站推薦流量 Website Referral Traffic；網站搜尋流量 Website Search Traffic；網站社交流量 Website Social Traffic；顯示廣告流量 Display Advertising Traffic；傳出連結 Outgoing Links；目標域 Destination domains；輸出廣告 Outgoing Ads；廣告商／發布商 Advertisers / Publishers；廣告網絡 Ad networks</p></div></details>
+<details class="item" id="w03-10"><summary><span class="t">Alexa（Alexa G Webmaster Ana competitors own Webpage 2018）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FFEG%2520content%2520strategy%2520n%2520tool%2FAlexa%2520G%2520Webmaster%2520Ana%2520competitors%2520own%2520Webpage%25202018.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：列出分析競爭者行銷、自身行銷與測試自家網頁的三組工具與網址（Celeste Ng, 2018）。</p>
+<p><strong>重點</strong>
+1. 講義總覽說明三類工具用途：<strong>Alexa</strong> 用於競爭者行銷分析、<strong>Quantcast</strong> 用於自身行銷分析、<strong>Google Webmaster Tools</strong> 用於測試自家網頁。
+2. <strong>Alexa</strong>（<code>https://www.alexa.com/</code>）：包含競爭分析（competitive analysis）與關鍵字研究（keyword research），畫面與功能細節未確認。
+3. <strong>Quantcast</strong>（<code>https://www.quantcast.com/</code>）：涵蓋行銷人員（marketer）、發布商（publishers）與應用（applications），畫面與功能細節未確認。
+4. <strong>Google Console / Webmaster Tools</strong>（<code>https://www.google.com/webmasters/tools/home?hl=en</code>）：涵蓋多種網站工具（various web tools），具體工具清單與操作畫面未確認。</p>
+<p><strong>名詞中英對照</strong>：競爭分析 Competitive analysis；關鍵字研究 Keyword research；行銷人員 Marketer；發布商 Publishers；網站管理員工具／網站工具 Webmaster tools / Web tools</p></div></details>
+</section>
+<footer>學生自製的讀書輔助，不是課程官方網站。內容整理自老師課程網站上的講義，版權屬原作者；以原文講義和老師上課說明為準。</footer>
+</main>
+<script>
+const q = document.getElementById('q');
+q.addEventListener('input', () => {
+  const v = q.value.trim().toLowerCase();
+  for (const d of document.querySelectorAll('.item')) {
+    const hit = !v || d.textContent.toLowerCase().includes(v);
+    d.classList.toggle('hide', !hit);
+    if (v && hit) d.open = true;
+  }
+  for (const g of document.querySelectorAll('.grp'))
+    g.classList.toggle('hide', !g.querySelector('.item:not(.hide)'));
+});
+</script>
+</body>
+</html>

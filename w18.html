@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>第 18 週中文重點（試做）｜IM241</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#221f1c);--ink:light-dark(#141210,#eee8e1);--mute:light-dark(#5d5750,#a79f96);--rule:light-dark(#cfc9c1,#3a3530);--brick:light-dark(#c8371e,#ec6a4e);--brick-soft:light-dark(#f6ddd6,#3b231d);--ok:light-dark(#2f5f4f,#8cc5b0)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+h1,h2{margin:0;line-height:1.15}
+p{margin:0}
+.wrap{max-width:880px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px) 64px}
+.back{display:inline-block;margin-bottom:18px;font-size:15px}
+h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;letter-spacing:-.01em}
+.tag{display:inline-block;margin-bottom:10px;padding:2px 10px;border:1px solid var(--rule);border-radius:99px;font-size:13px;color:var(--mute)}
+.lead{margin-top:10px;color:var(--mute);max-width:62ch}
+.ai-box{margin-top:18px;padding:14px 16px;border-left:4px solid var(--brick);background:var(--brick-soft);border-radius:0 8px 8px 0}
+.ai-box b{display:block;margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:15px;color:var(--mute)}
+.stats b{color:var(--ink);font-size:18px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav.toc a{padding:6px 12px;border:1px solid var(--rule);border-radius:99px;background:var(--panel);text-decoration:none;font-size:14px}
+nav.toc a:hover{border-color:var(--brick)}
+.find{margin-top:16px}
+.find input{width:100%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}
+.grp{margin-top:36px}
+.grp h2 a{font-size:13px;font-weight:400;margin-left:10px;color:var(--mute)}
+.grp h2{font-size:22px;font-weight:700;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.grp h2 small{font-size:14px;font-weight:400;color:var(--mute);margin-left:6px}
+.gnote{margin-top:8px;color:var(--mute);font-size:14px}
+.item{border-bottom:1px solid var(--rule);background:transparent}
+.item summary{display:flex;align-items:center;gap:10px;min-height:52px;padding:10px 2px;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary::before{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);transition:transform .15s}
+.item[open] summary::before{transform:rotate(45deg)}
+.item .t{flex:1;font-weight:500}
+.flag:empty{display:none}
+.flag{flex:none;font-size:12px;color:var(--mute);border:1px solid var(--rule);border-radius:99px;padding:0 8px}
+.body{padding:2px 2px 18px 21px}
+.src{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:10px}
+.ai{font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-size:14px;font-weight:500;text-decoration:none}
+.btn:hover{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn.ph{background:transparent;color:var(--mute);border:1px dashed var(--rule)}
+.dead{color:var(--mute);font-size:15px}
+.body p{margin:8px 0}
+.body ol,.body ul{margin:6px 0;padding-left:1.3em}
+.body li{margin:3px 0}
+.body code{overflow-wrap:anywhere;font-size:.9em;padding:0 4px;border-radius:4px;background:var(--panel)}
+.body table{border-collapse:collapse;font-size:14px}
+.body h4,.body h5{margin:12px 0 4px;font-size:15px}
+.hide{display:none}
+.thin{color:var(--mute);font-size:15px}
+footer{margin-top:48px;color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="./">← 回課程首頁</a>
+<p class="tag">學生自製讀書輔助・非官方頁面</p>
+<h1>第 18 週中文重點（試做）</h1>
+<p class="lead">把第 18 週的英文講義整理成中文重點，方便先看懂再讀原文。每份都附老師原始講義：PowerPoint 用微軟線上檢視器打開，不用下載。</p>
+<div class="ai-box"><b>AI 輔助整理，僅供參考，以原文講義為準。</b>由 Gemini 從講義文字整理、Claude 抽查數字。講義裡的圖表多半是截圖，讀不到的地方標「未確認」，沒有用猜的補。</div>
+<p class="gnote">週次說明：第 18 週是彈性學習週，不考試、不上課。參與度被評為 LOW 的同學要交自學報告，格式範例在這頁。</p>
+<nav class="toc" id="top" aria-label="分類"><a href="#w18">自學報告與社群互動教材（5）</a></nav>
+<div class="find"><input id="q" type="search" placeholder="搜尋講義名稱或重點，例如 SEO、Hashtag、YouTube" aria-label="搜尋講義"></div>
+<section class="grp" id="w18"><h2>自學報告與社群互動教材 <small>5 份</small><a href="#top">回目錄 ↑</a></h2>
+<p class="gnote">投影片頁第 18 週（彈性學習週）。第二批由 Gemini CLI 整理。</p>
+<details class="item" id="w18-1"><summary><span class="t">IM241 Interactive Activity and Self Learning（IM241 Self Learning）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/IM241%20Flipped%20Classroom%20n%20Self-study/IM241%20Self%20Learning.pdf" target="_blank" rel="noopener">看原文講義（PDF）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：彙整 IM241 課程共 7 份 NotebookLM／Gemini Notebook 互動式自學測驗連結與 QR code，涵蓋第 2 至第 14 週核心數位行銷主題（原檔註明僅供校內教學使用、請勿未經許可散布）。</p>
+<p><strong>重點</strong></p>
+<ol>
+<li>本份 PDF（2026 年 9 月編製，Celeste SP Ng）為課程互動式「自學」活動說明，指出測驗可能搭配抽認卡（flashcards）協助複習數位行銷概念。</li>
+<li>Quiz 1（第 2 週，Source: 2025）：Digital Marketing，連結 <code>https://notebooklm.google.com/notebook/ce4d3a11-3ff8-4bb8-a3bf-d762220100be</code>（截圖顯示 10／10 題，涵蓋數位行銷定義、管道、SEO、社群與電子郵件行銷等）。</li>
+<li>Quiz 1-1（第 3 週，Source: 2026）：IM241 Project Marketing Research Quiz，連結 <code>https://notebook.google.com/notebook/457737e8-b037-442a-b9de-5b8594ed796b</code>（注意網域為 <code>notebook.google.com</code>，截圖含 4 份來源、日期 Sep 29, 2026，主題為利基市場、行銷研究報告、市場區隔與人物誌）。</li>
+<li>Quiz 2（第 4 週，Source: 2025）：Marketing Funnel &amp; Customer Journey，連結 <code>https://notebooklm.google.com/notebook/2ed5c696-c7ba-4afe-907d-143961474034</code>（截圖顯示 10／10 題，比較以企業為中心的線性行銷漏斗與以顧客為中心的動態顧客旅程）。</li>
+<li>Quiz 3（第 11 週，Source: 2025）：Marketing, Advertising and Sales，連結 <code>https://notebooklm.google.com/notebook/b399e515-8b37-4f71-995f-47bdeb9b1819</code>（截圖顯示 10／10 題，涵蓋行銷、廣告、銷售定義、4Ps、PESTEL 與 L'Oréal 個案）。</li>
+<li>Quiz 4（第 12 週，Source: 2025）：Content Marketing，連結 <code>https://notebooklm.google.com/notebook/22e572d4-35b1-4e63-b0c8-9e11f704acae</code>（截圖顯示 9／10 題，涵蓋內容行銷定義、新聞式 5W1H、與干擾式廣告差異，以及 BuzzSumo／AnswerThePublic 等工具）。</li>
+<li>Quiz 5（第 13 週，Source: 2025）：Online Stores，連結 <code>https://notebooklm.google.com/notebook/c0a43791-92a2-4406-b45a-533acfac5cc4</code>（截圖標題為「QUIZ 5 (8Q): Online Store n Website Requirements」，完成卡顯示 8／8 題；但左側題目頁標示 <code>1 / 15</code>，實際題數差異標「未確認」；內容涵蓋主機託管、網域註冊、WordPress 與 Elementor）。</li>
+<li>Quiz 6（第 14 週，Source: 2025）：SEO, SEM, and GEO，連結 <code>https://notebooklm.google.com/notebook/a4fc8f26-5e80-4ace-a9d6-921a5bf31e20</code>（截圖顯示 10／10 題，涵蓋 SEM 付費廣告與 SEO 自然搜尋差異、關鍵字比對類型、廣告競價與轉換追蹤）。</li>
+</ol>
+<p><strong>名詞中英對照</strong>：Self-learning / Interactive activity 自學／互動式學習活動；Flashcards 抽認卡／單字卡；Niche market 利基市場；Marketing segmentation &amp; Personas 市場區隔與人物誌（目標客群描繪）；Marketing Funnel / Customer Journey 行銷漏斗／顧客旅程；Content Marketing 內容行銷；Hosting service / Domain name 主機託管服務／網域名稱；Search Engine Marketing (SEM) / SEO / GEO 搜尋引擎行銷／搜尋引擎優化／生成式引擎優化</p>
+<p><strong>可能的考點</strong></p>
+<ol>
+<li>行銷漏斗（企業中心、線性）與顧客旅程（顧客中心、動態非線性）的核心視角差異（見 Quiz 2 截圖）。</li>
+<li>內容行銷與傳統干擾式廣告的根本差異，以及 Marketing（4Ps）、Advertising 與 Sales 的關係（見 Quiz 3、Quiz 4 截圖）。</li>
+<li>SEM（付費策略、見效較快）與 SEO（非付費自然策略、長期經營）的區別（見 Quiz 6 截圖）。</li>
+</ol>
+<p><strong>備註</strong>：本整理直接讀取 PDF 頁面文字與影像，未掃描 QR code（QR code 指向網址是否與頁底文字網址完全一致：未確認）。第 3–9 頁的 Quiz 1–6 為 2025 來源、Quiz 1-1 為 2026 來源；本學期期末自學報告是否必須包含 Quiz 1-1（共 7 份而非 6 份）：未確認。第 10 頁為老師聯絡資訊。</p></div></details>
+<details class="item" id="w18-2"><summary><span class="t">【格式範例】IM241 FINAL Self-learning Report（2025 IM241 FINAL Self Learning Report (Sample)）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2FIM241%2520Flipped%2520Classroom%2520n%2520Self-study%2F2025%2520IM241%2520FINAL%2520Self%2520Learning%2520Report%2520%28Sample%29.docx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><ul>
+<li>標註：<b>報告格式範例</b>（依任務規則僅整理格式與章節結構，不抄錄任何人名、學號或個人內容；實測純文字檔中亦無填寫個人資料，僅為空白範本欄位）。
+<strong>一行主題</strong>：定義「IM241 期末自學報告」的標準文件版面、基本資料欄位、目錄與 6 份自學測驗截圖的繳交結構（配分註記為 6 × 5 = 30 分）。</li>
+</ul>
+<p><strong>重點</strong></p>
+<ol>
+<li>文件標題為 <code>IM241 FINAL Self-learning Report ----- IM241 C – Digital Marketing in Practice</code>，第二行標示日期與時間（範例為去年場次 <code>Date: 8th Jan 2026, Time: 3:10-4:00 pm.</code>；本學期實際繳交日期與時段：未確認）。</li>
+<li>表頭設有空白的學號（<code>Student ID</code>）與姓名（<code>NAME</code>）填寫欄，未含真實個人資料。</li>
+<li>繳交要求說明為附上全部 <b>6 份</b>測驗截圖，每份 5 分、總分 30 分（<code>Total marks = 6 X 5 = 30 marks</code>）。</li>
+<li>內建目錄（Contents）列示各測驗章節與頁碼，範例顯示第 1、2 項位於第 2 頁，第 6 項位於第 3 頁（第 3–5 項在範例純文字中以 <code>….</code> 省略）。</li>
+<li>正文依目錄順序逐節貼上各次測驗截圖：第 1 節 <code>QUIZ 1: Digital Marketing</code>、第 2 節 <code>QUIZ 2: Customer Journey and Marketing Funnel</code>……至第 6 節 <code>QUIZ 6: SEM, SEO, and GEO</code>（注意：範例中 <code>QUIZ 6</code> 將 SEM 排在 SEO 前，與 PDF 標題順序略異）。</li>
+</ol>
+<p><strong>名詞中英對照</strong>：Final Self-learning Report 期末自學報告；Screenshot 螢幕截圖；Total marks 總分／配分；Contents 目錄</p>
+<p><strong>可能的考點</strong></p>
+<ol>
+<li>確認本學期（1151）自學報告應繳 6 份（不含 Quiz 1-1）還是 7 份（含 2026 年新增之 Quiz 1-1），以及每份配分是否仍為 5 分、總分 30 分（目前標「未確認」，需以老師或 Portal 公告為準）。</li>
+<li>繳交前檢查標題日期、學號姓名、目錄頁碼與每份測驗完成截圖是否齊全且清楚可辨。</li>
+</ol>
+<p><strong>備註</strong>：純文字擷取未保留 Word 原檔的排版樣式、圖片框位置與第 3–5 項完整標題，該部分標「未確認」。</p></div></details>
+<details class="item" id="w18-3"><summary><span class="t">The Obstacles in Social Media Engagement: the Need for an Overarching Management Process（Celeste PACIS 2017 (for IM238)）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Ffrm%2520z%2520Social%2520TOOLs%2520n%2520Measure%2FCeleste%2520PACIS%25202017%2520%28for%2520IM238%29.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：元智大學資管系吳思佩（Celeste Ng）老師於 2017 年 PACIS 國際研討會發表的論文簡報（檔名標註 for IM238），提出一套社群媒體粉絲互動管理流程架構（包含 Inputs-Purposes-Outputs 與 6 個子流程），但內文圖表未擷取到純文字。</p>
+<p><strong>重點</strong></p>
+<ol>
+<li>第 1 頁為論文基本資訊：標題「The Obstacles in Social Media Engagement: the Need for an Overarching Management Process」，發表於 Pacific Asia Conference on Information Systems（PACIS 2017，日期 2017 年 7 月 18 日）。</li>
+<li>第 1 頁列出建議引用資訊：<code>PACIS 2017 Proceedings. 216</code>，論文連結 <code>http://aisel.aisnet.org/pacis2017/216</code>（本頁未造訪外部網址，連結是否仍有效：未確認）。</li>
+<li>第 2 頁標題為「The Proposed Social Media Fan Engagement Management Process」，推測放置整體管理流程圖（純文字僅含標題與 <code>Part:</code>，圖表內容標「未確認」）。</li>
+<li>第 3–4 頁標題為「Inputs-Purposes-Outputs (1)」與「(2)」，應說明該管理流程的輸入、目的與產出（純文字未擷取圖表文字，細節標「未確認」）。</li>
+<li>第 5–10 頁依序為「How-to--Tools (Sub-process 1)」至「(Sub-process 6)」，顯示整套流程拆成 6 個子流程，並各有對應的做法與工具（各子流程名稱、步驟與工具內容皆位於圖片中，純文字未擷取，標「未確認」）。</li>
+</ol>
+<p><strong>名詞中英對照</strong>：Social Media Engagement 社群媒體互動；Overarching Management Process 整體性管理流程；Inputs-Purposes-Outputs 輸入－目的－產出；Sub-process 子流程；Fan Engagement 粉絲互動</p>
+<p><strong>可能的考點</strong></p>
+<ol>
+<li>本份論文簡報主張解決社群媒體互動障礙需要什麼？（一套整體性的管理流程，並以輸入－目的－產出架構與 6 個子流程呈現）</li>
+<li>若要實際了解 6 個子流程的名稱與工具，需直接打開原 PPTX 檔檢視第 2–10 頁圖表（純文字未擷取，本整理未推測）。</li>
+</ol>
+<p><strong>備註</strong>：本份投影片第 2–10 頁在 <code>.txt</code> 中均無正文文字（僅標題與 <code>Part:</code>），所有架構圖、表格、子流程名稱與工具清單皆標「未確認」。</p></div></details>
+<details class="item" id="w18-4"><summary><span class="t">26 Tips for better Facebook Page Engagement（2 Engage 26 Tips for Better Facebook Page Engagement 2016）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Fsm%2520engagement%2F2%2520Engage%252026%2520Tips%2520for%2520Better%2520Facebook%2520Page%2520Engagement%25202016.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><ul>
+<li>標註：本講義主要節錄自 Derek Cromwell 的 Social Media Examiner 文章（檔名含 <code>2016</code>）；文中所提部分平台介面與第三方工具可能已更動或調整（現行可用性與介面路徑皆標「未確認」）。
+<strong>一行主題</strong>：系統整理 26 個提升 Facebook 粉絲專頁互動的做法，核心觀點為「品牌忠誠來自共同情感與解決問題的喜悅，情感驅動忠誠與互動」，並提醒貼文簡短（約 50 字元以下）、天天互動、避免自動化經營。</li>
+</ul>
+<p><strong>重點</strong></p>
+<ol>
+<li><b>互動提問與投票（#1、#2、#23）</b>：用提問（特定喜好、技巧、經驗、爭議／直接問題、活動、時事）、二選一「this or that」選擇題（留意網路酸民、避開政治話題）以及測驗／投票（如免費工具 Qzzr）開啟對話。</li>
+<li><b>發文時機、頻率與受眾鎖定（#3、#10、#25）</b>：利用 Facebook Insights（Posts 分頁）找出粉絲最活躍時段（深夜競爭較少，偶爾也不錯）；避免發太少或短時間發太多（建議甜蜜點為在粉絲活躍時段一天發數篇）；另可在 Settings &gt; General Settings 開啟「Audience Optimization for Posts」，免費針對自然貼文鎖定自訂受眾（現行 FB 後台名稱與路徑：未確認）。</li>
+<li><b>視覺與影音優先（#4、#15、#20）</b>：BuzzSumo 數據指出含圖片的 FB 貼文互動率是純文字貼文的 <b>兩倍以上</b>（工具舉例：Canva、Adobe Spark）；直播（Facebook Live）可展現幕後真實感並在結束後保留重播；直接上傳原生影片（native video）比貼 YouTube 連結獲得更多按讚、分享、留言與觸及。</li>
+<li><b>情感連結、價值與幽默（#11、#16、#17、#21）</b>：提供有價值的內容（教學、啟發或讓人會心一笑），善用符合受眾興趣的幽默與節慶（如 Sonic 國定熱狗日 1 美元熱狗）；引用 P&amp;G 奧運廣告「Thank You, Mama」說明情感驅動忠誠與分享。</li>
+<li><b>策展、跨平台與舊文再利用（#9、#14、#19、#22）</b>：分享可信來源的產業新聞並詢問粉絲看法；再利用其他社群平台（YouTube、Twitter、Instagram、Pinterest）的既有好內容；使用 Quuu、Alltop、BuzzSumo 等工具策展相關內容；挑選往年高互動貼文微調後重新發布。</li>
+<li><b>主動回應與外部合作（#5、#6、#12、#13）</b>：回覆每一位留言粉絲讓對方感到被重視；透過群眾募資回饋（crowdsource feedback）比問卷更具個人感；鼓勵粉絲投稿照片（UGC）；並以不發垃圾訊息（spam）的方式與有互補客群的其他品牌互動或合作互享內容，放大自然觸及。</li>
+<li><b>行動呼籲、付費推廣與 Hashtag 迷思（#7、#8、#18、#24）</b>：每則貼文都應包含明確行動呼籲（CTA：留言、分享、報名、按讚、RSVP 等）；可從 Google Analytics（Behavior &gt; Site Content &gt; All Pages，屬舊版 UA 路徑，現行 GA4 路徑未確認）找出高流量文章，以小額預算（舉例 \$25）加強推廣給粉絲及其朋友；善用熱門話題（Google Trends、FB／Twitter 熱門與在地活動行事曆）搭配趨勢 hashtag，但 BuzzSumo 分析逾 10 億則 FB 貼文發現 <b>不含 hashtag 的貼文互動反而較高</b>，一般貼文應少用或不用。</li>
+<li><b>抽獎贈品與整體原則（#26、第 33 頁）</b>：舉辦競賽或贈品活動（可與他牌合作降低獎品成本並互相擴散，搭配 Woobox 或 Rafflecopter 蒐集 Email 名單，但須遵守法規與 Facebook 規範）；結論強調理想貼文長度約 <b>50 個字元以下</b>，且應每天發文並真人回覆、不要自動化經營。
+- 26 個技巧完整索引（依投影片順序）：#1 Pose a Question｜#2 Ask Fans to Make a Choice｜#3 Post When Your Fans Are Online｜#4 Share Relevant Images｜#5 Engage With Other Brands｜#6 Crowdsource Feedback｜#7 Include a Call to Action｜#8 Boost Your Best Posts｜#9 Share Industry News and Hot Topics｜#10 Adjust Your Post Frequency｜#11 Give People a Giggle｜#12 Respond to Everyone｜#13 Solicit Fan Content｜#14 Share Content From Other Channels｜#15 Go Behind the Scenes With Live Video｜#16 Make an Emotional Connection｜#17 Provide Value｜#18 Tap Into Trending Topics｜#19 Recycle High-value Posts｜#20 Upload Native Video｜#21 Celebrate Holidays｜#22 Share Valuable Curated Content｜#23 Post a Quiz or Poll｜#24 Rethink Hashtag Use｜#25 Use Audience Targeting for Organic Posts｜#26 Host Contests and Giveaways。</li>
+</ol>
+<p><strong>名詞中英對照</strong>：Call to Action (CTA) 行動呼籲；Native video 原生影片（直接上傳至平台而非貼外部連結）；Organic reach 自然觸及；Boosted post 加強推廣貼文；Crowdsource feedback 群眾外包蒐集意見／向粉絲徵求回饋；Curated content 策展內容（精選並轉分享高價值外部資源）；Audience Optimization for Posts 自然貼文的受眾最佳化／受眾鎖定；Sweepstakes / Giveaways 抽獎／贈品活動</p>
+<p><strong>可能的考點</strong></p>
+<ol>
+<li>原生影片（native video）與直接分享 YouTube 連結在 Facebook 演算法與互動表現上的差異為何？</li>
+<li>根據講義引述的 BuzzSumo 研究，Facebook 上「含圖片 vs 純文字」以及「含 hashtag vs 不含 hashtag」的互動表現各有什麼結論？</li>
+<li>講義認為品牌忠誠與互動的來源是什麼？（共同的情感體驗或有效解決方案，情感驅動忠誠與互動）</li>
+</ol>
+<p><strong>備註</strong>：純文字擷取第 13 頁末行殘留「and share the post.」疑為自第 12 頁複製未刪。文中提及之 2016 年工具（Quuu、Alltop、Qzzr、Adobe Spark、Woobox、Rafflecopter）及平台介面路徑目前是否仍存在或改名標「未確認」。</p></div></details>
+<details class="item" id="w18-5"><summary><span class="t">How to Reward Your Fans with Facebook Offers（3 Reward How to Reward Your Fans FB Offers）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Fsm%2520engagement%2F3%2520Reward%2520How%2520to%2520Reward%2520Your%2520Fans%2520FB%2520Offers.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><ul>
+<li>標註：本講義節錄自 Jenny Brennan（2015 年 3 月 19 日）發表於 Social Media Examiner 之文章（投影片原拼字 <code>SocialMEdia Examiner</code>）。注意：本文為 2015 年資料，Facebook Offers 功能現況、20% 文字比例規範與 Grid 工具目前是否仍適用：皆標「未確認」。
+<strong>一行主題</strong>：說明如何用 Facebook Offers（優惠券／專屬優惠）回饋忠實粉絲並帶動知名度與銷售，包含先問粉絲想要什麼、提前規劃主題、多管道與廣告推廣（含舊制 20% 文字規範），以及用優惠碼或追蹤著陸頁衡量實際兌換成效。</li>
+</ul>
+<p><strong>重點</strong></p>
+<ol>
+<li>Facebook Offers 是一種簡單的工具，可用來回饋忠實粉絲與顧客，同時提升品牌知名度與銷售量。</li>
+<li><b>先問粉絲想要什麼（#1）</b>：透過 FB 貼文（留言建議或選項投票）、Email 電子報、實體店面意見單蒐集粉絲偏好的專屬優惠（fan-only deals），並讓問題扣合商業目標（例如清庫存時，提供待清商品清單讓粉絲挑想打折的項目）。</li>
+<li><b>提前規劃活動（#2）</b>：與團隊腦力激盪，設計具品牌特色與吸睛名稱的專屬優惠；若搭配節慶檔期，應將節慶元素融入設計中。</li>
+<li><b>主動推廣而非發一次就等（#3）</b>：不要以為發一則優惠就會自動湧入領取與兌換；應重複運用蒐集回饋時的管道（電子報、店內對話）、與其他商家合作互露曝光，以及投放 Facebook 廣告放大觸及。</li>
+<li><b>使用 Dark Posts 與注意廣告圖片文字比例（#3）</b>：建議善用 dark posts（未發布於粉專時間軸的廣告貼文）推廣優惠，並讓顧客能立刻預約或購買；設計促銷圖片時須符合講義所列 Facebook 廣告文字規則——<b>圖片上的文字面積不得超過 20%</b>（可用 Facebook Grid tool 檢測，第 9 頁範例圖因文字占 <b>24%</b> 而未通過審核）。</li>
+<li><b>追蹤實際兌換與銷售（#4）</b>：常見問題是粉絲「領了優惠卻沒使用」；規劃時應決定提供店內優惠碼（promotional code）或可追蹤的網站著陸頁（trackable landing page）以便立即購買，並搭配清楚的行動呼籲（CTA）說明如何領取。</li>
+</ol>
+<p><strong>名詞中英對照</strong>：Facebook Offers Facebook 優惠／專屬優惠活動；Fan-only deals 粉絲專屬優惠；Claims and redemptions 領取與兌換；Dark posts 隱藏貼文／未發布貼文廣告（僅投放給目標受眾、不出現在粉專主頁的廣告貼文）；Facebook’s Grid tool Facebook 網格工具（檢測廣告圖片文字比例）；Promotional code 優惠碼／折扣碼；Trackable landing page 可追蹤的著陸頁</p>
+<p><strong>可能的考點</strong></p>
+<ol>
+<li>依據本份 2015 年講義，Facebook 廣告促銷圖片的文字比例上限為何？該用什麼工具檢測？（上限 20%；Grid tool；範例 24% 未過審）</li>
+<li>為何不能只發布一次 Facebook Offer 就期待大量領取與兌換？講義提出哪些推廣方式？（電子報、店內宣傳、他牌合作、Facebook 廣告、dark posts）</li>
+<li>如何解決「顧客領取優惠卻沒有實際消費」而難以追蹤銷售的問題？（事先設計店內優惠碼或可追蹤著陸頁，並附上清楚的 CTA）</li>
+</ol>
+<p><strong>備註</strong>：第 9 頁提到「The image above wasn't approved as an ad」，純文字擷取未包含該張圖片（細節標「未確認」）。因來源文章為 2015 年，Facebook／Meta 目前是否仍維持 20% 圖片文字上限、Grid 工具及 Offers 功能現況皆標「未確認」。</p></div></details>
+</section>
+<footer>學生自製的讀書輔助，不是課程官方網站。內容整理自老師課程網站上的講義，版權屬原作者；以原文講義和老師上課說明為準。</footer>
+</main>
+<script>
+const q = document.getElementById('q');
+q.addEventListener('input', () => {
+  const v = q.value.trim().toLowerCase();
+  for (const d of document.querySelectorAll('.item')) {
+    const hit = !v || d.textContent.toLowerCase().includes(v);
+    d.classList.toggle('hide', !hit);
+    if (v && hit) d.open = true;
+  }
+  for (const g of document.querySelectorAll('.grp'))
+    g.classList.toggle('hide', !g.querySelector('.item:not(.hide)'));
+});
+</script>
+</body>
+</html>

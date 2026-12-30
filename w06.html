@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>第 6–7 週中文重點（試做）｜IM241</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#221f1c);--ink:light-dark(#141210,#eee8e1);--mute:light-dark(#5d5750,#a79f96);--rule:light-dark(#cfc9c1,#3a3530);--brick:light-dark(#c8371e,#ec6a4e);--brick-soft:light-dark(#f6ddd6,#3b231d);--ok:light-dark(#2f5f4f,#8cc5b0)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+h1,h2{margin:0;line-height:1.15}
+p{margin:0}
+.wrap{max-width:880px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px) 64px}
+.back{display:inline-block;margin-bottom:18px;font-size:15px}
+h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;letter-spacing:-.01em}
+.tag{display:inline-block;margin-bottom:10px;padding:2px 10px;border:1px solid var(--rule);border-radius:99px;font-size:13px;color:var(--mute)}
+.lead{margin-top:10px;color:var(--mute);max-width:62ch}
+.ai-box{margin-top:18px;padding:14px 16px;border-left:4px solid var(--brick);background:var(--brick-soft);border-radius:0 8px 8px 0}
+.ai-box b{display:block;margin-bottom:4px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:15px;color:var(--mute)}
+.stats b{color:var(--ink);font-size:18px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav.toc a{padding:6px 12px;border:1px solid var(--rule);border-radius:99px;background:var(--panel);text-decoration:none;font-size:14px}
+nav.toc a:hover{border-color:var(--brick)}
+.find{margin-top:16px}
+.find input{width:100%;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}
+.grp{margin-top:36px}
+.grp h2 a{font-size:13px;font-weight:400;margin-left:10px;color:var(--mute)}
+.grp h2{font-size:22px;font-weight:700;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.grp h2 small{font-size:14px;font-weight:400;color:var(--mute);margin-left:6px}
+.gnote{margin-top:8px;color:var(--mute);font-size:14px}
+.item{border-bottom:1px solid var(--rule);background:transparent}
+.item summary{display:flex;align-items:center;gap:10px;min-height:52px;padding:10px 2px;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary::before{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);transition:transform .15s}
+.item[open] summary::before{transform:rotate(45deg)}
+.item .t{flex:1;font-weight:500}
+.flag:empty{display:none}
+.flag{flex:none;font-size:12px;color:var(--mute);border:1px solid var(--rule);border-radius:99px;padding:0 8px}
+.body{padding:2px 2px 18px 21px}
+.src{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:10px}
+.ai{font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-size:14px;font-weight:500;text-decoration:none}
+.btn:hover{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn.ph{background:transparent;color:var(--mute);border:1px dashed var(--rule)}
+.dead{color:var(--mute);font-size:15px}
+.body p{margin:8px 0}
+.body ol,.body ul{margin:6px 0;padding-left:1.3em}
+.body li{margin:3px 0}
+.body code{overflow-wrap:anywhere;font-size:.9em;padding:0 4px;border-radius:4px;background:var(--panel)}
+.body table{border-collapse:collapse;font-size:14px}
+.body h4,.body h5{margin:12px 0 4px;font-size:15px}
+.hide{display:none}
+.thin{color:var(--mute);font-size:15px}
+footer{margin-top:48px;color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="./">← 回課程首頁</a>
+<p class="tag">學生自製讀書輔助・非官方頁面</p>
+<h1>第 6–7 週中文重點（試做）</h1>
+<p class="lead">把第 6–7 週的英文講義整理成中文重點，方便先看懂再讀原文。每份都附老師原始講義：PowerPoint 用微軟線上檢視器打開，不用下載。</p>
+<div class="ai-box"><b>AI 輔助整理，僅供參考，以原文講義為準。</b>由 Gemini 從講義文字整理、Claude 抽查數字。講義裡的圖表多半是截圖，讀不到的地方標「未確認」，沒有用猜的補。</div>
+<p class="gnote">週次說明：原課程網站把第 6、7 週寫成同一單元，這頁兩週共用。</p>
+<nav class="toc" id="top" aria-label="分類"><a href="#w06">內容行銷與 AI 工具（30）</a></nav>
+<div class="find"><input id="q" type="search" placeholder="搜尋講義名稱或重點，例如 SEO、Hashtag、YouTube" aria-label="搜尋講義"></div>
+<section class="grp" id="w06"><h2>內容行銷與 AI 工具 <small>30 份</small><a href="#top">回目錄 ↑</a></h2>
+<p class="gnote">原課程網站投影片頁第 6–7 週列出的檔案。講義由 Gemini 桌面版整理、Claude 抽查。</p>
+<details class="item" id="w06-1"><summary><span class="t">Self-learning（IM241 Self Learning）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/IM241%20Flipped%20Classroom%20n%20Self-study/IM241%20Self%20Learning.pdf" target="_blank" rel="noopener">看原文講義（PDF）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：彙整 IM241 課程共 7 份 NotebookLM／Gemini Notebook 互動式自學測驗連結與 QR code，涵蓋第 2 至第 14 週核心數位行銷主題（原檔註明僅供校內教學使用、請勿未經許可散布）。</p>
+<p><strong>重點</strong></p>
+<ol>
+<li>本份 PDF（2026 年 9 月編製，Celeste SP Ng）為課程互動式「自學」活動說明，指出測驗可能搭配抽認卡（flashcards）協助複習數位行銷概念。</li>
+<li>Quiz 1（第 2 週，Source: 2025）：Digital Marketing，連結 <code>https://notebooklm.google.com/notebook/ce4d3a11-3ff8-4bb8-a3bf-d762220100be</code>（截圖顯示 10／10 題，涵蓋數位行銷定義、管道、SEO、社群與電子郵件行銷等）。</li>
+<li>Quiz 1-1（第 3 週，Source: 2026）：IM241 Project Marketing Research Quiz，連結 <code>https://notebook.google.com/notebook/457737e8-b037-442a-b9de-5b8594ed796b</code>（注意網域為 <code>notebook.google.com</code>，截圖含 4 份來源、日期 Sep 29, 2026，主題為利基市場、行銷研究報告、市場區隔與人物誌）。</li>
+<li>Quiz 2（第 4 週，Source: 2025）：Marketing Funnel &amp; Customer Journey，連結 <code>https://notebooklm.google.com/notebook/2ed5c696-c7ba-4afe-907d-143961474034</code>（截圖顯示 10／10 題，比較以企業為中心的線性行銷漏斗與以顧客為中心的動態顧客旅程）。</li>
+<li>Quiz 3（第 11 週，Source: 2025）：Marketing, Advertising and Sales，連結 <code>https://notebooklm.google.com/notebook/b399e515-8b37-4f71-995f-47bdeb9b1819</code>（截圖顯示 10／10 題，涵蓋行銷、廣告、銷售定義、4Ps、PESTEL 與 L'Oréal 個案）。</li>
+<li>Quiz 4（第 12 週，Source: 2025）：Content Marketing，連結 <code>https://notebooklm.google.com/notebook/22e572d4-35b1-4e63-b0c8-9e11f704acae</code>（截圖顯示 9／10 題，涵蓋內容行銷定義、新聞式 5W1H、與干擾式廣告差異，以及 BuzzSumo／AnswerThePublic 等工具）。</li>
+<li>Quiz 5（第 13 週，Source: 2025）：Online Stores，連結 <code>https://notebooklm.google.com/notebook/c0a43791-92a2-4406-b45a-533acfac5cc4</code>（截圖標題為「QUIZ 5 (8Q): Online Store n Website Requirements」，完成卡顯示 8／8 題；但左側題目頁標示 <code>1 / 15</code>，實際題數差異標「未確認」；內容涵蓋主機託管、網域註冊、WordPress 與 Elementor）。</li>
+<li>Quiz 6（第 14 週，Source: 2025）：SEO, SEM, and GEO，連結 <code>https://notebooklm.google.com/notebook/a4fc8f26-5e80-4ace-a9d6-921a5bf31e20</code>（截圖顯示 10／10 題，涵蓋 SEM 付費廣告與 SEO 自然搜尋差異、關鍵字比對類型、廣告競價與轉換追蹤）。</li>
+</ol>
+<p><strong>名詞中英對照</strong>：Self-learning / Interactive activity 自學／互動式學習活動；Flashcards 抽認卡／單字卡；Niche market 利基市場；Marketing segmentation &amp; Personas 市場區隔與人物誌（目標客群描繪）；Marketing Funnel / Customer Journey 行銷漏斗／顧客旅程；Content Marketing 內容行銷；Hosting service / Domain name 主機託管服務／網域名稱；Search Engine Marketing (SEM) / SEO / GEO 搜尋引擎行銷／搜尋引擎優化／生成式引擎優化</p>
+<p><strong>可能的考點</strong></p>
+<ol>
+<li>行銷漏斗（企業中心、線性）與顧客旅程（顧客中心、動態非線性）的核心視角差異（見 Quiz 2 截圖）。</li>
+<li>內容行銷與傳統干擾式廣告的根本差異，以及 Marketing（4Ps）、Advertising 與 Sales 的關係（見 Quiz 3、Quiz 4 截圖）。</li>
+<li>SEM（付費策略、見效較快）與 SEO（非付費自然策略、長期經營）的區別（見 Quiz 6 截圖）。</li>
+</ol>
+<p><strong>備註</strong>：本整理直接讀取 PDF 頁面文字與影像，未掃描 QR code（QR code 指向網址是否與頁底文字網址完全一致：未確認）。第 3–9 頁的 Quiz 1–6 為 2025 來源、Quiz 1-1 為 2026 來源；本學期期末自學報告是否必須包含 Quiz 1-1（共 7 份而非 6 份）：未確認。第 10 頁為老師聯絡資訊。</p></div></details>
+<details class="item" id="w06-2"><summary><span class="t">Google Pomelli, illuminate &amp; vids（2026 Google Pomelli online）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Campaign%2520n%2520Content%2520marketing%2F2026%2520Google%2520Pomelli%2520online.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：示範使用 Google Pomelli 學習品牌 DNA、建立品牌書、生成網站與行銷活動，並列出 Google Illuminate 與 Google Vids 連結（Celeste SP Ng, 2025–2026）。</p>
+<p><strong>重點</strong>
+1. 講義主題為「Google Pomelli: Cloning a Website」，並標註與客戶關係及忠誠度相關（來源：Google Labs Pomelli 介紹頁）。
+2. 操作流程包含：輸入品牌網站網址讓工具學習品牌 DNA → 列出品牌 DNA 清單 → 輸入品牌產業與類別 → 選擇欲執行的項目。
+3. 執行項目涵蓋：建立「品牌書（Brand Book）」、建立「網站（website）」（第 10–17 頁附兩組範例網址）與行銷活動（campaign）。
+4. 講義最後另列出 <strong>Google Illuminate</strong> 與 <strong>Google Vids</strong> 連結。
+5. 各步驟截圖畫面、實際操作細節與生成結果皆未見於文字檔（未確認）。</p>
+<p><strong>名詞中英對照</strong>：複製網站 Cloning a Website；品牌 DNA Brand's DNA；品牌書 Brand Book；行銷活動 Campaign</p></div></details>
+<details class="item" id="w06-3"><summary><span class="t">brand book（nakedfashions_brand_book_by_pomelli）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Campaign%20n%20Content%20marketing/nakedfashions_brand_book_by_pomelli.pdf" target="_blank" rel="noopener">看原文講義（PDF）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：呈現由 Google Labs Pomelli 為 NakedFashions 生成的品牌書（Brand Book）內容規範。</p>
+<p><strong>重點</strong>
+1. <strong>品牌總覽（01 Brand Overview）</strong>：NakedFashions 專注於手工蝶古巴特帆布包（圓形、方形與內袋設計，具時尚圖案）及數位轉型培訓服務；主打高品質、實用與獨特藝術魅力，標語為「Every product is just a click away」。
+2. <strong>品牌標誌（02 Brand Logo）</strong>：標誌周圍須保留安全距離（Clear Space）每側 <strong>20 px</strong> 以保持清晰易讀；最小寬度（Minimum Size）為 <strong>0.83 inch / 80 px</strong>（低於此尺寸將失去清晰度）。
+3. <strong>字體（03 Typography）</strong>：主字體（Primary Typeface）為 <strong>Lato</strong>，副字體（Secondary Typeface）為 <strong>Roboto</strong>。
+4. <strong>色彩計畫（04 Color Palette）</strong>：包含橘黃色 <strong>Tangerine Orange</strong>（<code>#FFC270</code>）、純黑 <strong>Jet Black</strong>（<code>#000000</code>）、栗棕色 <strong>Chestnut Brown</strong>（<code>#875419</code>）與純白 <strong>Pure White</strong>（<code>#FFFFFF</code>），並皆附有對應的 RGB、CMYK 與 HSL 色碼。
+5. <strong>視覺影像（05 Imagery）與品牌語調（06 Brand Voice）</strong>：第 5 節 Imagery 無文字說明（圖片內容未確認）。核心價值為「Craftsmanship, Quality, Creativity」；美學風格為 Decoupage Tactility、Folk-Art Illustration、Homespun Charm、Botanical Bloom、Pastoral Warmth；語氣（Tone of Voice）為 Warm、Charming、Poetic、Practical。</p>
+<p><strong>名詞中英對照</strong>：品牌書 Brand Book；品牌總覽 Brand Overview；標誌安全距離 Logo Clear Space；最小尺寸 Minimum Size；主／副字體 Primary / Secondary Typeface；色彩計畫 Color Palette；品牌語調／語氣 Brand Voice / Tone of Voice</p></div></details>
+<details class="item" id="w06-4"><summary><span class="t">Content marketing（Celeste Ng Content Marketing online）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w06-5"><summary><span class="t">NOT YOUR copyrights（0 2024 AI content copyrights issue online）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w06-6"><summary><span class="t">Photo-taking techniques（2020 Photo-taking）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Campaign%2520n%2520Content%2520marketing%2F2020%2520Photo-taking.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：整理 Steve McCurry（COOPH, 2015）提出的 9 個攝影構圖技巧（Celeste Ng 整理）。</p>
+<p><strong>重點</strong>
+1. <strong>三分法則（Rules of thirds）</strong>、<strong>引導線（Leading lines）</strong>、<strong>對角線（Diagonal lines）</strong>：對角線可用於營造動態感。
+2. <strong>框架效果（Framing）</strong>：運用窗戶、門等自然框架。
+3. <strong>主體與背景對比（Figure to ground）</strong>與<strong>填充框架（Fill the frame）</strong>：靠近主體填滿畫面。
+4. <strong>中心主導眼（Center dominant eye）</strong>：將主導眼放在照片正中央。
+5. <strong>形式與重複（Patterns and repetition）</strong>：令人賞心悅目，但當重複被打破時效果最佳。
+6. <strong>對稱（Symmetry）</strong>：視覺上令人愉悅（講義中編號 9 排在編號 8 之前；各技巧示範照片未見於文字檔，未確認）。</p>
+<p><strong>名詞中英對照</strong>：三分法則 Rules of thirds；引導線 Leading lines；對角線 Diagonal lines；框架效果 Framing；主體與背景對比 Figure to ground；填充框架 Fill the frame；中心主導眼 Center dominant eye；形式與重複 Patterns and repetition；對稱 Symmetry</p></div></details>
+<details class="item" id="w06-7"><summary><span class="t">Video streaming tools（2020 Live or Streaming Video Setup）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Campaign%2520n%2520Content%2520marketing%2F2020%2520Live%2520or%2520Streaming%2520Video%2520Setup.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：彙整直播與串流影片所需的網路攝影機、支架、燈光與綠幕設備清單及價格（Celeste SP Ng, 2020）。</p>
+<p><strong>重點</strong>
+1. 講義涵蓋串流設定、專業桌面配置（Pro: Desk Setup）、網路攝影機（Webcam）、支架／燈光與螢幕（綠幕）等主題（多附 YouTube 教學網址）。
+2. 列舉五款網路攝影機：<strong>Mevo</strong>（具人臉與動作偵測）、<strong>Logitech Brio</strong>、<strong>Razer Kiyo</strong>、<strong>Microsoft Lifecam</strong>（具人臉與動作偵測）、<strong>Logitech C920S Pro</strong>。
+3. 第 13 頁列出兩組設備參考價格：
+    - Logitech C920 Webcam（\$50）、Flexible Webcam Mount（\$20）、Desktop LED Front Lighting（\$65）、Elgato Green Screen（\$150）。
+    - Logitech Brio 4K Webcam（\$164）、Flexible Webcam Mount（\$20）、LED Studio Light Kit（\$150）。
+4. 講義未包含實際畫面截圖與詳細安裝步驟（未確認）。</p>
+<p><strong>名詞中英對照</strong>：串流影片設定 Live or Streaming Video Setup；網路攝影機 Webcam；人臉與動作偵測 Face and movement detections；綠幕 Green Screen</p></div></details>
+<details class="item" id="w06-8"><summary><span class="t">AI image style（3 2023 AI Image Style (online)）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w06-9"><summary><span class="t">GenAI in Digital Marketing（1 2023 Celeste Ng AI ChatGPT in DMarketing (online)）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w06-10"><summary><span class="t">GenAI Prompt in Chinese（1 2023 Celeste Ng AI CHI Prompt for DM）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520AI%2F1%25202023%2520Celeste%2520Ng%2520AI%2520CHI%2520Prompt%2520for%2520DM.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：整理數位行銷常用的 ChatGPT 中文提示詞架構與企業應用範例（來源：Celeste SP Ng、企業 ChatGPT 指令教學頁；2023 年 10 月）。</p>
+<p><strong>重點</strong>
+1. <strong>ChatGPT 提示詞四要素</strong>：(1) <strong>AI 的角色（Role）</strong>、(2) <strong>AI 要做的任務（Task）</strong>、(3) <strong>AI 對背景的理解（Context/background）</strong>、(4) <strong>AI 呈現的口氣／風格（Tone/Style）</strong>。
+2. <strong>內容發想與品牌故事範例</strong>：以官方 FB 小編角色撰寫 5 篇活潑幽默且鼓勵留言互動的貼文；撰寫完整品牌故事（填入公司名稱、服務項目、成立年份與創辦人）；設計 30 天 FB/IG 網路行銷促銷活動（提升新客數、客單價、營業額並含銷售預估）。
+3. <strong>受眾與文案範例</strong>：列點提供某商品的目標受眾；依指定關鍵字（如空氣清淨機搭配「過敏、甲醛中毒、嬰幼兒」）撰寫指定句數的宣傳文案。
+4. <strong>行銷策略與企劃書結構</strong>：撰寫新品上市新聞稿、年度網路行銷與廣告預算計畫（範例：義大利服飾代理公司一年 100 萬預算）；以及五章式行銷計畫大綱（第 1 章產品與環境、第 2 章目標市場、第 3 章行銷策略與工具、第 4 章行銷預算與效益及風險評估、第 5 章結論）。
+5. <strong>SEO 提示詞範例</strong>：列出與關鍵字相關的 5 個熱門問題、5 個部落格標題創意、3 個高點擊率替代標題、模式標記（schema）、元標記（meta）、子主題清單、最佳發布時間、本地 SEO 策略與標題標籤研究。第 3–4 頁僅列來源，截圖內容未確認。</p>
+<p><strong>名詞中英對照</strong>：角色 Role；任務 Task；背景／情境 Context / background；口氣／風格 Tone / Style；宣傳文案 Promotional copy；新聞稿 Press release；本地搜尋引擎優化 Local SEO</p></div></details>
+<details class="item" id="w06-11"><summary><span class="t">AI plug-in tools（1 2023 Celeste Ng AI Plugin for DM）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520AI%2F1%25202023%2520Celeste%2520Ng%2520AI%2520Plugin%2520for%2520DM.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：彙整數位行銷相關的 ChatGPT Chrome 擴充功能與 AI 外掛工具清單（Celeste Ng, 2023 年 8 月）。</p>
+<p><strong>重點</strong>
+1. 講義列出以下主要外掛工具：<strong>YouTube Summary (plugin)</strong>、<strong>WebChatGPT</strong>、<strong>Engage ChatGPT</strong>、<strong>MiniGPT (MiniGPT-4)</strong>。
+2. 第 7–8 頁附企業常用 ChatGPT 指令來源，實際截圖內容未確認。
+3. 第 9 頁另列出其他工具名稱與資源：microbit makecode、ChatGPT 指令資源、【ChatGPT Writer】、【Voice Control for ChatGPT】、【ChatGPT for Google】、【ChatGPT 萬能工具箱】、Microsoft JARVIS 及 ReaderGPT。各工具詳細操作畫面與功能說明未見於文字檔（未確認）。</p>
+<p><strong>名詞中英對照</strong>：AI 外掛工具 AI Plug-in Tools</p></div></details>
+<details class="item" id="w06-12"><summary><span class="t">AI in Content Marketing（2 2022 Celeste Ng AI for CONTENT Marketing (online)）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w06-13"><summary><span class="t">Nano Banana（2025 Nano Banana Content Marketing online）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w06-14"><summary><span class="t">(New)（2025 Nano Banana Content Marketing NEW online）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w06-15"><summary><span class="t">Strategy（Celeste Content Strategy 2021）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Fsm%2520content%2520writing%2FCeleste%2520Content%2520Strategy%25202021.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：介紹內容行銷策略的核心原則：品牌訊息一致性、平台選擇、品質與數量平衡及競爭優勢研究（來源：Benjamin, 2021, Udemy；Tony Robbins；Celeste SP Ng 2023 年 10 月更新）。</p>
+<p><strong>重點</strong>
+1. <strong>品牌訊息與貼文主題一致性</strong>：列舉五種貼文主題範例（菁英運動員、一般人、自家產品、嘻哈社群、娛樂）。
+2. <strong>平台選擇與生命週期</strong>：確認受眾所在位置，區分<strong>主要平台（Primary Platforms）</strong>與<strong>次要平台（Secondary Platforms）</strong>；留意各平台所處的生命週期階段、頁面自然觸及率（Page Organic Reach）以及適合商業類型的內容格式（圖片、影片或音訊）。
+3. <strong>品質與數量的平衡</strong>：講義列出「Balancing: Quality vs. Quantity」，但具體取捨標準與圖表內容未見於文字檔（未確認）。
+4. <strong>競爭優勢研究（以健身／瑜伽品牌為例）</strong>：以 YouTube 為主平台、IG 與 Pinterest 為次要平台，研究他人做得好的地方與目標受眾常搜尋、最多留言／按讚／分享的熱門內容，並加以複製改良。
+5. <strong>價值交換原則</strong>：整個數位行銷策略本質就是「價值交換（value exchange）」，核心提問為「你能否提供比競爭對手多 10 倍的價值？」。第 8–11 頁截圖內容未確認。</p>
+<p><strong>名詞中英對照</strong>：內容行銷 Content Marketing；頁面有機覆蓋率 Page Organic Reach；主要／次要平台 Primary / Secondary Platforms；競爭優勢研究 Competitive Advantage Research；價值交換 Value exchange</p></div></details>
+<details class="item" id="w06-16"><summary><span class="t">Writing content（Writing a post (2017)）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Fsm%2520content%2520writing%2FWriting%2520a%2520post%2520%282017%29.ppt" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：整理社群貼文的內容創作（Content Creation）與內容策展（Content Curation）分類架構（Dr. Celeste Ng 吳思佩，2018 年 1 月更新）。</p>
+<p><strong>重點</strong>
+1. 大綱分為四大類：Nakedfashions 內容創作、其他內容創作、其他內容策展、內容策展測驗（Quiz）。
+2. <strong>內容創作（Content Creation）</strong>類型包含：流行話題（Current Hot Topic）、產品影片（Product Video）、激勵型內容（Inspiring）、產品圖文（Photo+Text）、激勵／有趣圖文，以及創意影片（Creative video）。
+3. 講義列出活動規劃的 5W1H 框架（Who、What &amp; why、When、Where、How）及一個 Facebook 粉絲團參考來源。
+4. <strong>內容策展（Content Curation）</strong>主題涵蓋：時尚生活品味、激勵藝術、激勵人生、激勵自然、流行話題、時尚穿搭風格、健康食品、健康瑜伽、仁慈綠化環境，以及趣味測驗（QQBuzz）。各類型範例圖片與截圖文字皆未確認。</p>
+<p><strong>名詞中英對照</strong>：內容創作 Content Creation；內容策展 Content Curation；流行話題 Current Hot Topic；趣味測驗 Quiz</p></div></details>
+<details class="item" id="w06-17"><summary><span class="t">Top 20 Social Content（Social Contents Top 20 (Dec2014)）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Fsm%2520content%2520writing%2FSocial%2520Contents%2520Top%252020%2520%28Dec2014%29.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：介紹 2014 年 Facebook 上擁有最忠實粉絲的 Top 20 品牌評選標準、淨推薦值（NPS®）計算方法與行銷應用價值（來源：LoudDoor, 2014）。</p>
+<p><strong>重點</strong>
+1. <strong>核心觀點</strong>：消費者推薦品牌的可能性（likelihood to recommend）是品牌成功最有力的指標之一。
+2. <strong>評選門檻</strong>：品牌 Facebook 粉專須至少有 <strong>50,000</strong> 名粉絲，且至少完成 <strong>300</strong> 份品牌問卷調查；排名依據粉絲間的 <strong>淨推薦值（NPS®）</strong>（第 4–5 頁 Top 20 品牌名單圖表未見於文字檔，未確認）。
+3. <strong>NPS® 計算方式</strong>：以 0–10 分詢問向親友推薦品牌的意願；<strong>9–10 分為推薦者（Promoters）</strong>、<strong>7–8 分為被動者（Passives）</strong>、<strong>0–6 分為貶損者（Detractors）</strong>；公式為「推薦者百分比 − 貶損者百分比」。
+4. <strong>擁護者數據的三項行銷價值</strong>：(1) <strong>媒體受眾定位（Media Targeting）</strong>：依擁護者的按讚與興趣鎖定類似受眾（advocate look-alikes）；(2) <strong>內容相關性（Content Relevancy）</strong>：掌握最熱情消費者的興趣；(3) <strong>衡量成效（Measuring Effectiveness）</strong>：透過活動前後的 NPS® 變化評估贏得與付費媒體效果。</p>
+<p><strong>名詞中英對照</strong>：淨推薦值 Net Promoter Score® (NPS®)；推薦者 Promoters；被動者 Passives；貶損者 Detractors；媒體受眾定位 Media Targeting；內容相關性 Content Relevancy；衡量成效 Measuring Effectiveness</p></div></details>
+<details class="item" id="w06-18"><summary><span class="t">Sharing / Curation（Edu n5 Post sharing）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Fsm%2520content%2520sharing%2FEdu%2520n5%2520Post%2520sharing.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：提供社群媒體貼文轉發與分享（內容策展）可參考的各產業 Facebook 粉絲專頁清單（Dr. Celeste Ng, 2016 年 12 月）。</p>
+<p><strong>重點</strong>
+1. <strong>同業與異業粉專</strong>：包含百貨／銀行類（Citi、遠銀 HAPPY+、SOGO 百貨）及正向激勵類（Power of Positivity、CureJoy）。
+2. <strong>時尚、運動與電影影評類</strong>：Vogue Taiwan、citiesocial 找好東西、Yoga Journal、中華職棒、谷阿莫 AmoGood 2.0、電影雜碎誌。
+3. <strong>美食與生活小技巧／健康類</strong>：iCook 愛料理、錵鑶居家料理小教室、Proper Tasty、美味生活 HowLiving、ShareHows、MetDaan、噪咖、健康世界。
+4. <strong>互動貼文類型範例</strong>：提問型（Bright Side）、有趣／感動型與激勵／挑戰型（Power of Positivity）、勵志／運動型、影評／時尚日常型。各粉專實際示範貼文截圖內容未確認。</p>
+<p><strong>名詞中英對照</strong>：社群媒體貼文分享 Social Media Post Sharing</p></div></details>
+<details class="item" id="w06-19"><summary><span class="t">Social Sharing Dimensions（Social Contents SHARING Report）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Fsm%2520content%2520sharing%2FSocial%2520Contents%2520SHARING%2520Report.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：引用 Edelman（2014）《Brandshare: Edelman's Consumer Marketing Study》報告標題之投影片檔（內容幾乎全為圖片，未確認）。</p>
+<p><strong>重點</strong>
+1. 第 1 頁僅列出標題「Social SHARING」與 SlideShare 來源。
+2. 第 2–17 頁於文字檔中完全空白，無任何可讀取文字。
+3. 報告內所有數據、圖表與結論均為「未確認」。</p>
+<p><strong>名詞中英對照</strong>：社群分享 Social Sharing</p></div></details>
+<details class="item" id="w06-20"><summary><span class="t">Feedly（Content Curation Feedly）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Fsm%2520content%2520sharing%2FContent%2520Curation%2520Feedly.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：列出使用 Feedly 進行內容策展的設定與分享功能標題（Celeste Ng, 2017 年 2 月）。</p>
+<p><strong>重點</strong>
+1. 講義列出 Feedly 相關主題標題：與其他服務整合（integration with other services）、新增關鍵字（add keywords）、功能與費用（Functionality &amp; Costs）。
+2. 涵蓋貼文分享／策展功能（Sharing/curating posts）以及分享至粉絲專頁（to a Page）。
+3. 講義明確註記：將 Feedly 的策展文章分享至 Hootsuite <strong>需要付費（Has to pay!）</strong>；其餘各頁截圖與方案價格細節皆未確認。</p>
+<p><strong>名詞中英對照</strong>：內容策展 Content Curation；整合 Integration；新增關鍵字 Add keywords</p></div></details>
+<details class="item" id="w06-21"><summary><span class="t">Photo Editors（Photo editors 2021）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2FDM%2520Campaign%2520n%2520Content%2520marketing%2FPhoto%2520editors%25202021.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：彙整免費線上與桌面圖片編輯軟體清單及適用平台（Celeste Ng, 2022 年 1 月更新）。</p>
+<p><strong>重點</strong>
+1. <strong>線上網頁版設計工具</strong>：<strong>Canva</strong>、<strong>Photopea</strong>、<strong>Pixlr</strong>、<strong>Pixlr E</strong>（標註支援 Mac、PC、iOS、Android）、<strong>Fotor</strong>。
+2. <strong>僅桌面版（Desktop only）或 Windows 限定</strong>：<strong>GIMP</strong>（Desktop only）、<strong>Krita</strong>（Desktop only）、<strong>Paint.net</strong>（Windows only，標註可用於移除多餘空白）。
+3. <strong>跨平台免費編輯器</strong>：<strong>Photoscape / Photoscape X</strong>（附微軟商店與下載來源）、<strong>Photoshop Express</strong>（支援 Mac、PC、iOS、Android）。
+4. 各軟體操作介面截圖與詳細功能比較未見於文字檔（未確認）。</p>
+<p><strong>名詞中英對照</strong>：圖片編輯器 Photo Editors；線上網頁版設計 Online Web-based design；僅限桌面版 Desktop only</p></div></details>
+<details class="item" id="w06-22"><summary><span class="t">GoAnimate（GoAnimate comic creation 2017）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Ffrm%2520z%2520Social%2520TOOLs%2520n%2520Measure%2FGoAnimate%2520comic%2520creation%25202017.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：示範使用 GoAnimate 製作動畫漫畫的基本步驟（Celeste Ng, 2017 年 6 月）。</p>
+<p><strong>重點</strong>
+1. 基本設定步驟：選擇風格（style）→ 選擇背景（background）→ 新增文字（text）。
+2. 角色調整：選取角色後可透過「swap asset」替換角色，並可變更角色動作（action）。
+3. 語音對話：點擊角色並選擇「Dialog」以新增語音對話。
+4. 圖層調整：新增背景道具後，將背景往後移或將角色往前移（或將背景往後移兩次）。截圖畫面未確認。</p>
+<p><strong>名詞中英對照</strong>：替換素材 Swap asset；語音對話 Voice dialog</p></div></details>
+<details class="item" id="w06-23"><summary><span class="t">PowToon（PowToon comic creation 2017）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Ffrm%2520z%2520Social%2520TOOLs%2520n%2520Measure%2FPowToon%2520comic%2520creation%25202017.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：示範使用 PowToon 套用範本製作動畫漫畫的基本流程（Celeste Ng, 2017 年 3 月）。</p>
+<p><strong>重點</strong>
+1. 建立專案：點擊「create」→「customize a popular template」並選取一個範本。
+2. 場景與背景：選取「replace scene」並設定第一個背景。
+3. 編輯與時間軸：修改場景內容後點擊「Continue」；在時間軸（timeline）上選取圖片調整物件出現時機。各步驟截圖畫面未確認。</p>
+<p><strong>名詞中英對照</strong>：熱門範本客製化 Customize a popular template；替換場景 Replace scene；時間軸 Timeline</p></div></details>
+<details class="item" id="w06-24"><summary><span class="t">Icon &amp; Image（Image 2016 6 9 Visual Tools Social Media Images）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Ffrm%2520z%2520Social%2520TOOLs%2520n%2520Measure%2FImage%25202016%25206%25209%2520Visual%2520Tools%2520Social%2520Media%2520Images.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：介紹製作社群媒體圖片的四步驟與 9 款相關視覺工具、免費圖庫及各平台圖片尺寸（來源：James Scherer, 2016, Social Media Examiner）。</p>
+<p><strong>重點</strong>
+1. <strong>#1 免費無版權高解析圖庫</strong>：<strong>Pexels</strong>（偏重商業與科技）與 <strong>Unsplash</strong>（偏重風景），皆免費且無須標註來源。
+2. <strong>#2 配色工具</strong>：<strong>Adobe Color CC</strong>（原 Adobe Kuler）為免費配色工具，可尋找互補色，或拖入圖片自動辨識四種主色。
+3. <strong>#3 免費圖示</strong>：<strong>Flaticon</strong> 提供超過 144,130 個免費 PNG 圖示。
+4. <strong>#4 免費視覺內容製作平台比較</strong>：
+    - <strong>Canva</strong>：內建預設社群尺寸範本，適合跨平台大量製作；Canva for Work 年繳方案為 \$10／月。
+    - <strong>Google Drawings</strong>：免費、內建 500+ 種字體與對齊／分佈工具，適合複雜圖形或團隊協作，但須手動設定尺寸。
+    - <strong>PicMonkey</strong>：強於影像編輯與語錄疊圖，但免費版字體受限，付費版為 \$4.99／月。
+5. <strong>社群媒體圖片尺寸表</strong>：
+    - <strong>Facebook</strong>：封面 828×464、大頭貼 360×360、連結圖 1200×628、貼文圖 940×788。
+    - <strong>Twitter</strong>：頁首 1500×500、大頭貼 500×500、推文圖 1024×500+。
+    - <strong>Instagram</strong>：大頭貼 180×180、貼文圖 1080×1080。</p>
+<p><strong>名詞中英對照</strong>：免版稅圖片 Royalty-Free Image；互補色 Complementary colors；語錄疊圖 Quote overlays</p></div></details>
+<details class="item" id="w06-25"><summary><span class="t">converter（Video n Audio Converter）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Ffrm%2520z%2520Social%2520TOOLs%2520n%2520Measure%2FVideo%2520n%2520Audio%2520Converter.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：彙整影音轉檔、下載與簡報轉圖的線上工具清單（Celeste Ng, 2017 年 4 月；致謝福相數位電影製作公司蔡雅馨導演）。</p>
+<p><strong>重點</strong>
+1. <strong>YouTube 轉檔與音訊編輯</strong>：Online Video Converter（將 YouTube 轉成 MPG/MP4）、Peggo（將 YouTube 轉成 MP3）、CutMP3（音訊剪輯）。
+2. <strong>PPT 轉 JPG 步驟</strong>：(1) 先將 PPT 另存為 PDF；(2) 再用 <strong>Smallpdf</strong> 將 PDF 轉成 JPG。
+3. <strong>其他工具</strong>：MyDownDown（下載 Facebook 影片）、Online Audio Converter（將 <code>.M4a</code> 音訊轉為 MP3）。</p>
+<p><strong>名詞中英對照</strong>：影音轉檔器 Video &amp; Audio Converter</p></div></details>
+<details class="item" id="w06-26"><summary><span class="t">apps（Video various apps）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Ffrm%2520z%2520Social%2520TOOLs%2520n%2520Measure%2FVideo%2520various%2520apps.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：列出影片剪輯軟體名稱與建議的影片輸出格式（Celeste Ng, 2017 年 4 月；致謝蔡雅馨導演）。</p>
+<p><strong>重點</strong>
+1. 影片剪輯軟體包含：<strong>PowerDirector</strong>（含 Director Suite 5 與 PowerDirector 15 教學／介紹資源）、<strong>Corel VideoStudio X3</strong>、<strong>Adobe Premiere</strong>。
+2. 建議的良好影片格式：<strong>Full HD 1920×1080 @ 60p</strong>。
+3. 拍攝構圖最佳實踐參考 YouTube「9 Photo Composition Tips」。</p>
+<p><strong>名詞中英對照</strong>：影片格式 Video format</p></div></details>
+<details class="item" id="w06-27"><summary><span class="t">Ripl &amp; PicPlay（Ripl and PicPlay 2017）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=http%3A%2F%2Fcelesteng.mis.yzu.edu.tw%2Fim241%2Fresources%2Ffrm%2520z%2520Social%2520TOOLs%2520n%2520Measure%2FRipl%2520and%2520PicPlay%25202017.pptx" target="_blank" rel="noopener">看原文講義（線上檢視）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：列出 Ripl 與 PicPlayPost 兩款行動影音製作 App 的定位與投影片編號（Celeste Ng, 2017 年 8 月）。</p>
+<p><strong>重點</strong>
+1. <strong>Ripl</strong>：用於製作動態照片影片（create animated photo video）。
+2. <strong>PicPlayPost</strong>：用於合併影片與照片（merge video and photos）。
+3. 第 2–9 頁僅標註「Ripl (1)～(8)」、第 10–18 頁僅標註「PicPlayPost (1)～(9)」，所有操作畫面截圖與步驟細節均未見於文字檔（未確認）。</p>
+<p><strong>名詞中英對照</strong>：動態照片影片 Animated photo video</p></div></details>
+<details class="item" id="w06-28"><summary><span class="t">Video, Photo &amp; Whiteboard Editor（2024 Video photo whboard editors (online)）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+<details class="item" id="w06-29"><summary><span class="t">pdf for students（2024 Video photo whboard editors）</span><span class="flag"></span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/resources/DM%20Campaign%20n%20Content%20marketing/2024%20Video%20photo%20whboard%20editors.pdf" target="_blank" rel="noopener">看原文講義（PDF）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p><strong>一行主題</strong>：彙整免費影片剪輯器、圖片編輯器、白板動畫工具、免費圖庫與線上設計課程清單（Celeste Ng, 2021 年 12 月更新，檔名標示 2024）。</p>
+<p><strong>重點</strong>
+1. <strong>免費影片編輯器</strong>：Microsoft Video Editor、Microsoft Clipchamp、ACDSee Photo Studio、PowerDirector、CapCut、DaVinci Resolve、Kapwing、Shotcut、Lightworks、Hitfilm Express。
+2. <strong>免費圖片編輯器</strong>：GIMP（Desktop only）、Paint.net（Windows only）、Photoshop Express（Mac/PC/iOS/Android）、Canva（線上）、Photopea（線上）、Pixlr / Pixlr E（Mac/PC/iOS/Android）、Fotor；另有去背（移除背景成透明）與移除多餘空白之教學連結。
+3. <strong>白板動畫工具（Whiteboards）</strong>：<strong>Doodly</strong>、Mango Animate 及相關 YouTube 教學資源。
+4. <strong>免費圖庫（Free photos）</strong>：Stocksnap、Kaboompics、Freeimages、Canva Free Photos、Burst (Shopify)、Unsplash、Pexels、Pixabay；另附線上設計／攝影／電影學習平台 Skillshare。
+5. 原簡報多處圖片顯示「The picture can't be displayed」，各工具介面截圖與詳細功能說明均未確認。</p>
+<p><strong>名詞中英對照</strong>：影片編輯器 Video Editor；圖片編輯器 Photo Editor；白板動畫 Whiteboard；去背／透明背景 Remove background / Transparent</p></div></details>
+<details class="item" id="w06-30"><summary><span class="t">AI Multimedia Tools（3 2023 AI Multimedia Tools (online)）</span><span class="flag">需密碼</span></summary><div class="body"><p class="src"><a class="btn" href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">教材（需密碼）</a> <span class="ai">AI 輔助整理，僅供參考，以原文講義為準</span></p><p class="thin">這份是教材，需要密碼，線上看不了，沒有整理內容；要用的話到原站下載。</p></div></details>
+</section>
+<footer>學生自製的讀書輔助，不是課程官方網站。內容整理自老師課程網站上的講義，版權屬原作者；以原文講義和老師上課說明為準。</footer>
+</main>
+<script>
+const q = document.getElementById('q');
+q.addEventListener('input', () => {
+  const v = q.value.trim().toLowerCase();
+  for (const d of document.querySelectorAll('.item')) {
+    const hit = !v || d.textContent.toLowerCase().includes(v);
+    d.classList.toggle('hide', !hit);
+    if (v && hit) d.open = true;
+  }
+  for (const g of document.querySelectorAll('.grp'))
+    g.classList.toggle('hide', !g.querySelector('.item:not(.hide)'));
+});
+</script>
+</body>
+</html>

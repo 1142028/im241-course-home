@@ -36,7 +36,7 @@ p{margin:0}
 .top nav a{flex:none;text-decoration:none;padding:10px 10px;border-radius:6px;font-size:15px}
 .top nav a:hover{background:var(--panel)}
 </style>
-<p class="note">學生改版提案，非官方頁面。內容整理自課程網站、Portal、Padlet 與 Teams（2026/12/23）。各處說法不一致的地方標成「待確認」。日期與期限以 Portal 課綱和老師公告為準。</p>
+<p class="note">學生改版提案，非官方頁面。內容整理自課程網站、Portal、Padlet 與 Teams（2026/12/23）。日期與期限以 Portal 課綱和老師公告為準。</p>
 <header class="top"><div class="wrap">
   <b>IM241 數位行銷實務</b>
   <nav aria-label="頁內導覽"><a href="#now">本週</a><a href="#where">交件地點</a><a href="#weeks">週次表</a><a href="#rules">規則與評分</a><a href="#links">連結</a></nav>
@@ -147,12 +147,11 @@ td:first-child{font-weight:700}
 <section class="band weeks" id="weeks"><div class="wrap">
   <h2>18 週週次表</h2>
   <p class="lead">日期取自 Portal 官方課綱（每週三），主題以投影片頁為準。這週會自動標紅框。每週的教材都做成按鈕。</p>
-  <p class="phnote">PowerPoint、Word 講義會用微軟線上檢視器打開，不用下載。標<span class="btn ph" aria-hidden="true">教材<small>需密碼</small></span>的檔案需要密碼，線上看不了，會連到<a href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">原課程網站</a>，從那裡下載。虛線「待補」按鈕是還沒搬過來的連結。</p>
+  <p class="phnote">PowerPoint、Word 講義會用微軟線上檢視器打開，不用下載。標<span class="btn ph" aria-hidden="true">教材<small>需密碼</small></span>的檔案需要密碼，線上看不了，會連到<a href="http://celesteng.mis.yzu.edu.tw/im241/slides.htm" target="_blank" rel="noopener">原課程網站</a>，從那裡下載。</p>
   <div class="filters" role="group" aria-label="篩選週次">
     <button id="fAll" data-f="all" aria-pressed="true">全部</button>
     <button id="fDue" data-f="due" aria-pressed="false">有要交的週</button>
     <button id="fNext" data-f="next" aria-pressed="false">從本週開始</button>
-    <button id="fWarn" data-f="warn" aria-pressed="false">待確認</button>
   </div>
   <div class="tools">
     <label class="search"><span>搜尋週次</span><input id="q" type="search" placeholder="輸入關鍵字，例如 SEO、Padlet、小考" autocomplete="off"></label>
@@ -216,7 +215,7 @@ td:first-child{font-weight:700}
   <div class="lgrid" id="infoGrid"></div>
   <div class="foot">
     <p>往年資料（2018–2025 的專題說明、範本與舊教材）不放在這一頁，需要時到原課程網站的 Group project 頁查看。</p>
-    <p>怎麼更新：週次、交件地點、期限都放在一份 Google 試算表，一週一列。在格子裡改字、貼網址，重新整理網頁就會更新，不用碰程式碼。按鈕網址留空，就會顯示成「待補」按鈕。</p>
+    <p>怎麼更新：週次、交件地點、期限都放在一份 Google 試算表，一週一列。在格子裡改字、貼網址，重新整理網頁就會更新，不用碰程式碼。按鈕網址留空，那顆按鈕就不會顯示。</p>
   </div>
 </div></section>
 
@@ -260,7 +259,7 @@ const viaViewer = u => {
   if (LOCKED.includes(u.split('/').pop())) return {href: SITE + 'slides.htm', lock: true};
   return {href: 'https://view.officeapps.live.com/op/view.aspx?src=' + encodeURIComponent(u), lock: false};
 };
-// 每週按鈕：['按鈕文字', '網址']；網址留空 '' 會顯示成「待補」按鈕，之後填進網址即可
+// 每週按鈕：['按鈕文字', '網址']；網址留空 '' 就不顯示這顆按鈕，之後填進網址即可
 const COURSE = {
   start: [2026, 9, 9],           // 第 1 週上課日（週三）
   links: [
@@ -289,12 +288,12 @@ const COURSE = {
   where: [
     ['心得報告（四題，每題 100 字內）', 'Portal 上傳＋紙本交到教室', '2026/12/23 17:00', '兩邊都要交'],
     ['期末報告初稿', '課堂上給老師檢查', '2026/12/23 上課', '內容：全家報告＋Padlet 所有作業'],
-    ['Web APP、e-Shop、品牌故事影片連結', 'Google 文件（每組一列）', '第 16 週', '投影片頁也寫要貼 Padlet，但 Padlet 沒有對應欄位，待確認'],
+    ['Web APP、e-Shop、品牌故事影片連結', 'Google 文件（每組一列）', '第 16 週', '投影片頁也寫要貼 Padlet'],
     ['每週小組作業', 'Padlet 各組欄位', '各週上課前', '老師的週次說明在第一欄'],
-    ['期末報告正式版', '待確認', '第 18 週（2027/1/6）', '只有 Portal 課綱寫第 18 週交，課程網站沒寫'],
+    ['期末報告正式版', '依老師公告', '第 18 週（2027/1/6）', 'Portal 課綱寫第 18 週交'],
     ['自學報告（參與度被評為 LOW 者）', '第 18 週當面交', '2027/1/6', '名單尚未公布，有問題 12/23 前問老師']
   ],
-  // weeks：w 週次（跨週寫 [起,迄]）、t 主題、en 英文、todo 要交、res 教材、warn 待確認
+  // weeks：w 週次（跨週寫 [起,迄]）、t 主題、en 英文、todo 要交、res 教材、warn 備註（不顯示）
   weeks: [
     {w: [1], t: '課程介紹、競賽說明', en: 'Introduction to the Course; Competition guidelines', todo: ['分組並建立團隊名單（Padlet Assignment 1）'], res: [['課程簡介', SITE + 'An%20Intro%20W1/2025%20Celeste%20DM%20Course%20Framework%20online.pptx'], ['競賽說明', L.comp], ['分組（Padlet）', L.padlet]]},
     {w: [2], t: '數位行銷概論', en: 'Digital Marketing', todo: ['問題探索與門市觀察：完成第一、二章（Padlet）', '至少 10 份訪談或 30 份問卷'], res: [['中文重點（試做）', 'w02.html'], ['講義', SITE + 'ppt%20files/2024%20Celeste%20Ng%20Digital%20Marketing%20online.pptx'], ['重點整理', I.dm], ['作業（Padlet）', L.padlet]]},
@@ -318,7 +317,7 @@ const COURSE = {
   deadlines: [
     {at: [2026, 12, 23, 17, 0], t: '心得報告', w: 'Portal 上傳＋紙本'},
     {at: [2026, 12, 23, 14, 10], t: '期末報告初稿檢查、課堂小考', w: '1109 教室'},
-    {at: [2027, 1, 6, 14, 10], t: '期末報告正式版（待確認）', w: '只有 Portal 課綱寫第 18 週'},
+    {at: [2027, 1, 6, 14, 10], t: '期末報告正式版', w: 'Portal 課綱寫第 18 週'},
     {at: [2027, 1, 6, 14, 10], t: '自學報告（LOW 名單）', w: '當面交，名單未公布'}
   ]
 };
@@ -353,7 +352,6 @@ if (cur < 1) {
   $('wkDate').textContent = '第 ' + cur + ' 週 · ' + ymd(dateOf(cur)) + '（三）· ' + wk.en;
   const items = wk.todo.map(t => '<li>' + esc(t) + '</li>');
   if (wk.due) items.unshift('<li><b>' + esc(wk.due) + '</b></li>');
-  if (wk.warn) items.push('<li><small>待確認：' + esc(wk.warn) + '</small></li>');
   $('wkTodo').innerHTML = items.join('') || '<li>這週沒有要交的作業。</li>';
 }
 };
@@ -384,7 +382,7 @@ const drawWhere = () => $('whereRows').innerHTML = COURSE.where.map(r => '<tr>' 
 /* 週次表 */
 let filter = 'all', query = '', showPast = false;
 const opened = new Set(), closed = new Set();
-const hay = x => [x.t, x.en, x.due || '', x.warn || '', 'w' + span(x.w), ...x.todo, ...x.res.map(r => r[0])].join(' ').toLowerCase();
+const hay = x => [x.t, x.en, x.due || '', 'w' + span(x.w), ...x.todo, ...x.res.map(r => r[0])].join(' ').toLowerCase();
 const drawWeeks = () => {
   const q = query.trim().toLowerCase();
   const list = COURSE.weeks.filter(x =>
@@ -399,10 +397,10 @@ const drawWeeks = () => {
     const tag = s === 'now' ? '<span class="tag">本週</span>' : '';
     const todo = x.todo.length ? '<ul>' + x.todo.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul>' : '';
     const due = x.due ? '<p class="due"><b>期限</b>：' + esc(x.due) + '</p>' : '';
-    const warn = x.warn ? '<p class="warn">待確認：' + esc(x.warn) + '</p>' : '';
+    const warn = '';
     const res = x.res.map(([t, u]) => u
       ? (() => { const v = viaViewer(u); const label = v.lock ? (/^講義/.test(t) ? t.replace(/^講義/, '教材') : '教材：' + t) : t; return '<a class="btn" href="' + esc(v.href) + '" target="_blank" rel="noopener" aria-label="' + esc(label) + (v.lock ? '：需密碼，連到原站投影片頁下載' : '') + '（開新分頁）">' + esc(label) + (v.lock ? '<small>需密碼</small>' : '') + '</a>'; })()
-      : '<span class="btn ph" role="note" aria-label="' + esc(t) + '：連結待補，尚未放上" title="連結待補，尚未放上">' + esc(t) + '<small>待補</small></span>').join('');
+      : '').join('');
     const key = span(x.w);
     const folded = s === 'past' && !q && (showPast ? closed.has(key) : !opened.has(key));
     if (folded)
